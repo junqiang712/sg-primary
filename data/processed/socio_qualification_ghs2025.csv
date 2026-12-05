@@ -1,0 +1,211 @@
+planning_area,category,value,source
+Ang Mo Kio,Total,132200,ghs2025
+Bedok,Total,218400,ghs2025
+Bishan,Total,70000,ghs2025
+Bukit Batok,Total,139800,ghs2025
+Bukit Merah,Total,109900,ghs2025
+Bukit Panjang,Total,111900,ghs2025
+Bukit Timah,Total,56500,ghs2025
+Choa Chu Kang,Total,151500,ghs2025
+Clementi,Total,85100,ghs2025
+Geylang,Total,103100,ghs2025
+Hougang,Total,181600,ghs2025
+Jurong East,Total,62700,ghs2025
+Jurong West,Total,211000,ghs2025
+Kallang,Total,83000,ghs2025
+Marine Parade,Total,38800,ghs2025
+Novena,Total,39300,ghs2025
+Outram,Total,9700,ghs2025
+Pasir Ris,Total,114000,ghs2025
+Punggol,Total,149900,ghs2025
+Queenstown,Total,84800,ghs2025
+Sembawang,Total,84400,ghs2025
+Sengkang,Total,216300,ghs2025
+Serangoon,Total,92900,ghs2025
+Tampines,Total,240000,ghs2025
+Tanglin,Total,15800,ghs2025
+Tengah,Total,13800,ghs2025
+Toa Payoh,Total,112200,ghs2025
+Woodlands,Total,196600,ghs2025
+Yishun,Total,175500,ghs2025
+Others,Total,33400,ghs2025
+Ang Mo Kio,BelowSecondary,37800,ghs2025
+Bedok,BelowSecondary,43400,ghs2025
+Bishan,BelowSecondary,9900,ghs2025
+Bukit Batok,BelowSecondary,27200,ghs2025
+Bukit Merah,BelowSecondary,27700,ghs2025
+Bukit Panjang,BelowSecondary,24000,ghs2025
+Bukit Timah,BelowSecondary,3300,ghs2025
+Choa Chu Kang,BelowSecondary,25200,ghs2025
+Clementi,BelowSecondary,18100,ghs2025
+Geylang,BelowSecondary,22800,ghs2025
+Hougang,BelowSecondary,39200,ghs2025
+Jurong East,BelowSecondary,16300,ghs2025
+Jurong West,BelowSecondary,50800,ghs2025
+Kallang,BelowSecondary,19000,ghs2025
+Marine Parade,BelowSecondary,6900,ghs2025
+Novena,BelowSecondary,5600,ghs2025
+Outram,BelowSecondary,2700,ghs2025
+Pasir Ris,BelowSecondary,16600,ghs2025
+Punggol,BelowSecondary,20700,ghs2025
+Queenstown,BelowSecondary,19600,ghs2025
+Sembawang,BelowSecondary,14100,ghs2025
+Sengkang,BelowSecondary,36600,ghs2025
+Serangoon,BelowSecondary,16000,ghs2025
+Tampines,BelowSecondary,46400,ghs2025
+Tanglin,BelowSecondary,100,ghs2025
+Tengah,BelowSecondary,900,ghs2025
+Toa Payoh,BelowSecondary,22600,ghs2025
+Woodlands,BelowSecondary,42500,ghs2025
+Yishun,BelowSecondary,44700,ghs2025
+Others,BelowSecondary,3300,ghs2025
+Ang Mo Kio,Secondary,20700,ghs2025
+Bedok,Secondary,31000,ghs2025
+Bishan,Secondary,9900,ghs2025
+Bukit Batok,Secondary,20000,ghs2025
+Bukit Merah,Secondary,16400,ghs2025
+Bukit Panjang,Secondary,17800,ghs2025
+Bukit Timah,Secondary,4300,ghs2025
+Choa Chu Kang,Secondary,23700,ghs2025
+Clementi,Secondary,10300,ghs2025
+Geylang,Secondary,15500,ghs2025
+Hougang,Secondary,28600,ghs2025
+Jurong East,Secondary,9400,ghs2025
+Jurong West,Secondary,34100,ghs2025
+Kallang,Secondary,9900,ghs2025
+Marine Parade,Secondary,4600,ghs2025
+Novena,Secondary,4100,ghs2025
+Outram,Secondary,1500,ghs2025
+Pasir Ris,Secondary,18100,ghs2025
+Punggol,Secondary,18100,ghs2025
+Queenstown,Secondary,10500,ghs2025
+Sembawang,Secondary,11800,ghs2025
+Sengkang,Secondary,32600,ghs2025
+Serangoon,Secondary,12100,ghs2025
+Tampines,Secondary,39000,ghs2025
+Tanglin,Secondary,800,ghs2025
+Tengah,Secondary,1900,ghs2025
+Toa Payoh,Secondary,15700,ghs2025
+Woodlands,Secondary,33900,ghs2025
+Yishun,Secondary,28400,ghs2025
+Others,Secondary,3100,ghs2025
+Ang Mo Kio,Post_Secondary_Non_Tertiary,12900,ghs2025
+Bedok,Post_Secondary_Non_Tertiary,26900,ghs2025
+Bishan,Post_Secondary_Non_Tertiary,5400,ghs2025
+Bukit Batok,Post_Secondary_Non_Tertiary,15800,ghs2025
+Bukit Merah,Post_Secondary_Non_Tertiary,10400,ghs2025
+Bukit Panjang,Post_Secondary_Non_Tertiary,14700,ghs2025
+Bukit Timah,Post_Secondary_Non_Tertiary,3500,ghs2025
+Choa Chu Kang,Post_Secondary_Non_Tertiary,18900,ghs2025
+Clementi,Post_Secondary_Non_Tertiary,6300,ghs2025
+Geylang,Post_Secondary_Non_Tertiary,12200,ghs2025
+Hougang,Post_Secondary_Non_Tertiary,19200,ghs2025
+Jurong East,Post_Secondary_Non_Tertiary,7900,ghs2025
+Jurong West,Post_Secondary_Non_Tertiary,28900,ghs2025
+Kallang,Post_Secondary_Non_Tertiary,8200,ghs2025
+Marine Parade,Post_Secondary_Non_Tertiary,3100,ghs2025
+Novena,Post_Secondary_Non_Tertiary,3400,ghs2025
+Outram,Post_Secondary_Non_Tertiary,1000,ghs2025
+Pasir Ris,Post_Secondary_Non_Tertiary,12700,ghs2025
+Punggol,Post_Secondary_Non_Tertiary,17800,ghs2025
+Queenstown,Post_Secondary_Non_Tertiary,6000,ghs2025
+Sembawang,Post_Secondary_Non_Tertiary,9700,ghs2025
+Sengkang,Post_Secondary_Non_Tertiary,22000,ghs2025
+Serangoon,Post_Secondary_Non_Tertiary,9100,ghs2025
+Tampines,Post_Secondary_Non_Tertiary,26800,ghs2025
+Tanglin,Post_Secondary_Non_Tertiary,500,ghs2025
+Tengah,Post_Secondary_Non_Tertiary,1300,ghs2025
+Toa Payoh,Post_Secondary_Non_Tertiary,11600,ghs2025
+Woodlands,Post_Secondary_Non_Tertiary,26300,ghs2025
+Yishun,Post_Secondary_Non_Tertiary,25600,ghs2025
+Others,Post_Secondary_Non_Tertiary,1400,ghs2025
+Ang Mo Kio,PolytechnicDiploma,12100,ghs2025
+Bedok,PolytechnicDiploma,17200,ghs2025
+Bishan,PolytechnicDiploma,5600,ghs2025
+Bukit Batok,PolytechnicDiploma,14200,ghs2025
+Bukit Merah,PolytechnicDiploma,8400,ghs2025
+Bukit Panjang,PolytechnicDiploma,11400,ghs2025
+Bukit Timah,PolytechnicDiploma,3000,ghs2025
+Choa Chu Kang,PolytechnicDiploma,19200,ghs2025
+Clementi,PolytechnicDiploma,6500,ghs2025
+Geylang,PolytechnicDiploma,7400,ghs2025
+Hougang,PolytechnicDiploma,15600,ghs2025
+Jurong East,PolytechnicDiploma,6400,ghs2025
+Jurong West,PolytechnicDiploma,24100,ghs2025
+Kallang,PolytechnicDiploma,6000,ghs2025
+Marine Parade,PolytechnicDiploma,2000,ghs2025
+Novena,PolytechnicDiploma,2500,ghs2025
+Outram,PolytechnicDiploma,500,ghs2025
+Pasir Ris,PolytechnicDiploma,13800,ghs2025
+Punggol,PolytechnicDiploma,20900,ghs2025
+Queenstown,PolytechnicDiploma,5300,ghs2025
+Sembawang,PolytechnicDiploma,11900,ghs2025
+Sengkang,PolytechnicDiploma,28800,ghs2025
+Serangoon,PolytechnicDiploma,9300,ghs2025
+Tampines,PolytechnicDiploma,28900,ghs2025
+Tanglin,PolytechnicDiploma,300,ghs2025
+Tengah,PolytechnicDiploma,2200,ghs2025
+Toa Payoh,PolytechnicDiploma,8200,ghs2025
+Woodlands,PolytechnicDiploma,27300,ghs2025
+Yishun,PolytechnicDiploma,18500,ghs2025
+Others,PolytechnicDiploma,1500,ghs2025
+Ang Mo Kio,ProfessionalQualificationandOtherDiploma,9400,ghs2025
+Bedok,ProfessionalQualificationandOtherDiploma,15500,ghs2025
+Bishan,ProfessionalQualificationandOtherDiploma,4900,ghs2025
+Bukit Batok,ProfessionalQualificationandOtherDiploma,10600,ghs2025
+Bukit Merah,ProfessionalQualificationandOtherDiploma,8000,ghs2025
+Bukit Panjang,ProfessionalQualificationandOtherDiploma,7900,ghs2025
+Bukit Timah,ProfessionalQualificationandOtherDiploma,2400,ghs2025
+Choa Chu Kang,ProfessionalQualificationandOtherDiploma,11600,ghs2025
+Clementi,ProfessionalQualificationandOtherDiploma,5300,ghs2025
+Geylang,ProfessionalQualificationandOtherDiploma,7600,ghs2025
+Hougang,ProfessionalQualificationandOtherDiploma,13200,ghs2025
+Jurong East,ProfessionalQualificationandOtherDiploma,5400,ghs2025
+Jurong West,ProfessionalQualificationandOtherDiploma,15100,ghs2025
+Kallang,ProfessionalQualificationandOtherDiploma,6100,ghs2025
+Marine Parade,ProfessionalQualificationandOtherDiploma,2600,ghs2025
+Novena,ProfessionalQualificationandOtherDiploma,1800,ghs2025
+Outram,ProfessionalQualificationandOtherDiploma,600,ghs2025
+Pasir Ris,ProfessionalQualificationandOtherDiploma,9600,ghs2025
+Punggol,ProfessionalQualificationandOtherDiploma,14400,ghs2025
+Queenstown,ProfessionalQualificationandOtherDiploma,5800,ghs2025
+Sembawang,ProfessionalQualificationandOtherDiploma,7400,ghs2025
+Sengkang,ProfessionalQualificationandOtherDiploma,18800,ghs2025
+Serangoon,ProfessionalQualificationandOtherDiploma,6400,ghs2025
+Tampines,ProfessionalQualificationandOtherDiploma,16700,ghs2025
+Tanglin,ProfessionalQualificationandOtherDiploma,900,ghs2025
+Tengah,ProfessionalQualificationandOtherDiploma,1400,ghs2025
+Toa Payoh,ProfessionalQualificationandOtherDiploma,8800,ghs2025
+Woodlands,ProfessionalQualificationandOtherDiploma,17300,ghs2025
+Yishun,ProfessionalQualificationandOtherDiploma,13400,ghs2025
+Others,ProfessionalQualificationandOtherDiploma,2800,ghs2025
+Ang Mo Kio,University,39300,ghs2025
+Bedok,University,84300,ghs2025
+Bishan,University,34400,ghs2025
+Bukit Batok,University,52100,ghs2025
+Bukit Merah,University,38900,ghs2025
+Bukit Panjang,University,36000,ghs2025
+Bukit Timah,University,40100,ghs2025
+Choa Chu Kang,University,52900,ghs2025
+Clementi,University,38500,ghs2025
+Geylang,University,37700,ghs2025
+Hougang,University,65700,ghs2025
+Jurong East,University,17300,ghs2025
+Jurong West,University,58000,ghs2025
+Kallang,University,33700,ghs2025
+Marine Parade,University,19600,ghs2025
+Novena,University,21800,ghs2025
+Outram,University,3400,ghs2025
+Pasir Ris,University,43300,ghs2025
+Punggol,University,58000,ghs2025
+Queenstown,University,37600,ghs2025
+Sembawang,University,29400,ghs2025
+Sengkang,University,77600,ghs2025
+Serangoon,University,40000,ghs2025
+Tampines,University,82200,ghs2025
+Tanglin,University,13200,ghs2025
+Tengah,University,6100,ghs2025
+Toa Payoh,University,45400,ghs2025
+Woodlands,University,49400,ghs2025
+Yishun,University,45000,ghs2025
+Others,University,21200,ghs2025

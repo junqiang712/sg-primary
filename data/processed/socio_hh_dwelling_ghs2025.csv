@@ -1,0 +1,241 @@
+planning_area,category,value,source
+Ang Mo Kio,Total1,61900,ghs2025
+Bedok,Total1,98100,ghs2025
+Bishan,Total1,30100,ghs2025
+Bukit Batok,Total1,63500,ghs2025
+Bukit Merah,Total1,52700,ghs2025
+Bukit Panjang,Total1,47700,ghs2025
+Bukit Timah,Total1,27000,ghs2025
+Choa Chu Kang,Total1,62900,ghs2025
+Clementi,Total1,39500,ghs2025
+Geylang,Total1,49000,ghs2025
+Hougang,Total1,79400,ghs2025
+Jurong East,Total1,26400,ghs2025
+Jurong West,Total1,88700,ghs2025
+Kallang,Total1,39200,ghs2025
+Marine Parade,Total1,18400,ghs2025
+Novena,Total1,19300,ghs2025
+Outram,Total1,5100,ghs2025
+Pasir Ris,Total1,47200,ghs2025
+Punggol,Total1,68800,ghs2025
+Queenstown,Total1,40100,ghs2025
+Sembawang,Total1,37500,ghs2025
+Sengkang,Total1,95900,ghs2025
+Serangoon,Total1,40200,ghs2025
+Tampines,Total1,103500,ghs2025
+Tanglin,Total1,8300,ghs2025
+Tengah,Total1,7300,ghs2025
+Toa Payoh,Total1,52800,ghs2025
+Woodlands,Total1,81900,ghs2025
+Yishun,Total1,78100,ghs2025
+Others,Total1,16600,ghs2025
+Ang Mo Kio,HDBDwellings_Total,52200,ghs2025
+Bedok,HDBDwellings_Total,63100,ghs2025
+Bishan,HDBDwellings_Total,20000,ghs2025
+Bukit Batok,HDBDwellings_Total,50200,ghs2025
+Bukit Merah,HDBDwellings_Total,46500,ghs2025
+Bukit Panjang,HDBDwellings_Total,39900,ghs2025
+Bukit Timah,HDBDwellings_Total,2300,ghs2025
+Choa Chu Kang,HDBDwellings_Total,53800,ghs2025
+Clementi,HDBDwellings_Total,27600,ghs2025
+Geylang,HDBDwellings_Total,36100,ghs2025
+Hougang,HDBDwellings_Total,57800,ghs2025
+Jurong East,HDBDwellings_Total,23800,ghs2025
+Jurong West,HDBDwellings_Total,80700,ghs2025
+Kallang,HDBDwellings_Total,30200,ghs2025
+Marine Parade,HDBDwellings_Total,8900,ghs2025
+Novena,HDBDwellings_Total,7900,ghs2025
+Outram,HDBDwellings_Total,4900,ghs2025
+Pasir Ris,HDBDwellings_Total,29700,ghs2025
+Punggol,HDBDwellings_Total,60300,ghs2025
+Queenstown,HDBDwellings_Total,31600,ghs2025
+Sembawang,HDBDwellings_Total,31600,ghs2025
+Sengkang,HDBDwellings_Total,80200,ghs2025
+Serangoon,HDBDwellings_Total,22000,ghs2025
+Tampines,HDBDwellings_Total,87500,ghs2025
+Tanglin,HDBDwellings_Total,100,ghs2025
+Tengah,HDBDwellings_Total,7300,ghs2025
+Toa Payoh,HDBDwellings_Total,43800,ghs2025
+Woodlands,HDBDwellings_Total,75500,ghs2025
+Yishun,HDBDwellings_Total,68900,ghs2025
+Others,HDBDwellings_Total,3700,ghs2025
+Ang Mo Kio,HDBDwellings_HDB1_and2_RoomFlats2,5700,ghs2025
+Bedok,HDBDwellings_HDB1_and2_RoomFlats2,5600,ghs2025
+Bishan,HDBDwellings_HDB1_and2_RoomFlats2,700,ghs2025
+Bukit Batok,HDBDwellings_HDB1_and2_RoomFlats2,5500,ghs2025
+Bukit Merah,HDBDwellings_HDB1_and2_RoomFlats2,8200,ghs2025
+Bukit Panjang,HDBDwellings_HDB1_and2_RoomFlats2,2300,ghs2025
+Bukit Timah,HDBDwellings_HDB1_and2_RoomFlats2,100,ghs2025
+Choa Chu Kang,HDBDwellings_HDB1_and2_RoomFlats2,2800,ghs2025
+Clementi,HDBDwellings_HDB1_and2_RoomFlats2,1200,ghs2025
+Geylang,HDBDwellings_HDB1_and2_RoomFlats2,5200,ghs2025
+Hougang,HDBDwellings_HDB1_and2_RoomFlats2,3600,ghs2025
+Jurong East,HDBDwellings_HDB1_and2_RoomFlats2,1300,ghs2025
+Jurong West,HDBDwellings_HDB1_and2_RoomFlats2,4300,ghs2025
+Kallang,HDBDwellings_HDB1_and2_RoomFlats2,5400,ghs2025
+Marine Parade,HDBDwellings_HDB1_and2_RoomFlats2,1900,ghs2025
+Novena,HDBDwellings_HDB1_and2_RoomFlats2,900,ghs2025
+Outram,HDBDwellings_HDB1_and2_RoomFlats2,1900,ghs2025
+Pasir Ris,HDBDwellings_HDB1_and2_RoomFlats2,700,ghs2025
+Punggol,HDBDwellings_HDB1_and2_RoomFlats2,9000,ghs2025
+Queenstown,HDBDwellings_HDB1_and2_RoomFlats2,4100,ghs2025
+Sembawang,HDBDwellings_HDB1_and2_RoomFlats2,4200,ghs2025
+Sengkang,HDBDwellings_HDB1_and2_RoomFlats2,8200,ghs2025
+Serangoon,HDBDwellings_HDB1_and2_RoomFlats2,600,ghs2025
+Tampines,HDBDwellings_HDB1_and2_RoomFlats2,3800,ghs2025
+Tanglin,HDBDwellings_HDB1_and2_RoomFlats2,0,ghs2025
+Tengah,HDBDwellings_HDB1_and2_RoomFlats2,2600,ghs2025
+Toa Payoh,HDBDwellings_HDB1_and2_RoomFlats2,5600,ghs2025
+Woodlands,HDBDwellings_HDB1_and2_RoomFlats2,6200,ghs2025
+Yishun,HDBDwellings_HDB1_and2_RoomFlats2,6600,ghs2025
+Others,HDBDwellings_HDB1_and2_RoomFlats2,300,ghs2025
+Ang Mo Kio,HDBDwellings_HDB3_RoomFlats,25100,ghs2025
+Bedok,HDBDwellings_HDB3_RoomFlats,21900,ghs2025
+Bishan,HDBDwellings_HDB3_RoomFlats,2300,ghs2025
+Bukit Batok,HDBDwellings_HDB3_RoomFlats,12300,ghs2025
+Bukit Merah,HDBDwellings_HDB3_RoomFlats,14300,ghs2025
+Bukit Panjang,HDBDwellings_HDB3_RoomFlats,4500,ghs2025
+Bukit Timah,HDBDwellings_HDB3_RoomFlats,400,ghs2025
+Choa Chu Kang,HDBDwellings_HDB3_RoomFlats,2500,ghs2025
+Clementi,HDBDwellings_HDB3_RoomFlats,11700,ghs2025
+Geylang,HDBDwellings_HDB3_RoomFlats,13200,ghs2025
+Hougang,HDBDwellings_HDB3_RoomFlats,10200,ghs2025
+Jurong East,HDBDwellings_HDB3_RoomFlats,7000,ghs2025
+Jurong West,HDBDwellings_HDB3_RoomFlats,13100,ghs2025
+Kallang,HDBDwellings_HDB3_RoomFlats,11000,ghs2025
+Marine Parade,HDBDwellings_HDB3_RoomFlats,3400,ghs2025
+Novena,HDBDwellings_HDB3_RoomFlats,3000,ghs2025
+Outram,HDBDwellings_HDB3_RoomFlats,1500,ghs2025
+Pasir Ris,HDBDwellings_HDB3_RoomFlats,300,ghs2025
+Punggol,HDBDwellings_HDB3_RoomFlats,6400,ghs2025
+Queenstown,HDBDwellings_HDB3_RoomFlats,12800,ghs2025
+Sembawang,HDBDwellings_HDB3_RoomFlats,1900,ghs2025
+Sengkang,HDBDwellings_HDB3_RoomFlats,5300,ghs2025
+Serangoon,HDBDwellings_HDB3_RoomFlats,4800,ghs2025
+Tampines,HDBDwellings_HDB3_RoomFlats,16000,ghs2025
+Tanglin,HDBDwellings_HDB3_RoomFlats,0,ghs2025
+Tengah,HDBDwellings_HDB3_RoomFlats,400,ghs2025
+Toa Payoh,HDBDwellings_HDB3_RoomFlats,16700,ghs2025
+Woodlands,HDBDwellings_HDB3_RoomFlats,7100,ghs2025
+Yishun,HDBDwellings_HDB3_RoomFlats,16300,ghs2025
+Others,HDBDwellings_HDB3_RoomFlats,1900,ghs2025
+Ang Mo Kio,HDBDwellings_HDB4_RoomFlats,14800,ghs2025
+Bedok,HDBDwellings_HDB4_RoomFlats,22400,ghs2025
+Bishan,HDBDwellings_HDB4_RoomFlats,9400,ghs2025
+Bukit Batok,HDBDwellings_HDB4_RoomFlats,20700,ghs2025
+Bukit Merah,HDBDwellings_HDB4_RoomFlats,15500,ghs2025
+Bukit Panjang,HDBDwellings_HDB4_RoomFlats,19200,ghs2025
+Bukit Timah,HDBDwellings_HDB4_RoomFlats,900,ghs2025
+Choa Chu Kang,HDBDwellings_HDB4_RoomFlats,25900,ghs2025
+Clementi,HDBDwellings_HDB4_RoomFlats,9700,ghs2025
+Geylang,HDBDwellings_HDB4_RoomFlats,13300,ghs2025
+Hougang,HDBDwellings_HDB4_RoomFlats,27900,ghs2025
+Jurong East,HDBDwellings_HDB4_RoomFlats,8200,ghs2025
+Jurong West,HDBDwellings_HDB4_RoomFlats,32400,ghs2025
+Kallang,HDBDwellings_HDB4_RoomFlats,9700,ghs2025
+Marine Parade,HDBDwellings_HDB4_RoomFlats,1800,ghs2025
+Novena,HDBDwellings_HDB4_RoomFlats,2800,ghs2025
+Outram,HDBDwellings_HDB4_RoomFlats,1100,ghs2025
+Pasir Ris,HDBDwellings_HDB4_RoomFlats,11600,ghs2025
+Punggol,HDBDwellings_HDB4_RoomFlats,25300,ghs2025
+Queenstown,HDBDwellings_HDB4_RoomFlats,10200,ghs2025
+Sembawang,HDBDwellings_HDB4_RoomFlats,12700,ghs2025
+Sengkang,HDBDwellings_HDB4_RoomFlats,34700,ghs2025
+Serangoon,HDBDwellings_HDB4_RoomFlats,10300,ghs2025
+Tampines,HDBDwellings_HDB4_RoomFlats,38300,ghs2025
+Tanglin,HDBDwellings_HDB4_RoomFlats,0,ghs2025
+Tengah,HDBDwellings_HDB4_RoomFlats,2500,ghs2025
+Toa Payoh,HDBDwellings_HDB4_RoomFlats,14400,ghs2025
+Woodlands,HDBDwellings_HDB4_RoomFlats,34200,ghs2025
+Yishun,HDBDwellings_HDB4_RoomFlats,32700,ghs2025
+Others,HDBDwellings_HDB4_RoomFlats,1300,ghs2025
+Ang Mo Kio,HDBDwellings_HDB5_RoomandExecutiveFlats,6700,ghs2025
+Bedok,HDBDwellings_HDB5_RoomandExecutiveFlats,13100,ghs2025
+Bishan,HDBDwellings_HDB5_RoomandExecutiveFlats,7600,ghs2025
+Bukit Batok,HDBDwellings_HDB5_RoomandExecutiveFlats,11600,ghs2025
+Bukit Merah,HDBDwellings_HDB5_RoomandExecutiveFlats,8500,ghs2025
+Bukit Panjang,HDBDwellings_HDB5_RoomandExecutiveFlats,13900,ghs2025
+Bukit Timah,HDBDwellings_HDB5_RoomandExecutiveFlats,900,ghs2025
+Choa Chu Kang,HDBDwellings_HDB5_RoomandExecutiveFlats,22600,ghs2025
+Clementi,HDBDwellings_HDB5_RoomandExecutiveFlats,5000,ghs2025
+Geylang,HDBDwellings_HDB5_RoomandExecutiveFlats,4500,ghs2025
+Hougang,HDBDwellings_HDB5_RoomandExecutiveFlats,16200,ghs2025
+Jurong East,HDBDwellings_HDB5_RoomandExecutiveFlats,7400,ghs2025
+Jurong West,HDBDwellings_HDB5_RoomandExecutiveFlats,31000,ghs2025
+Kallang,HDBDwellings_HDB5_RoomandExecutiveFlats,4100,ghs2025
+Marine Parade,HDBDwellings_HDB5_RoomandExecutiveFlats,1700,ghs2025
+Novena,HDBDwellings_HDB5_RoomandExecutiveFlats,1200,ghs2025
+Outram,HDBDwellings_HDB5_RoomandExecutiveFlats,400,ghs2025
+Pasir Ris,HDBDwellings_HDB5_RoomandExecutiveFlats,17100,ghs2025
+Punggol,HDBDwellings_HDB5_RoomandExecutiveFlats,19600,ghs2025
+Queenstown,HDBDwellings_HDB5_RoomandExecutiveFlats,4500,ghs2025
+Sembawang,HDBDwellings_HDB5_RoomandExecutiveFlats,12800,ghs2025
+Sengkang,HDBDwellings_HDB5_RoomandExecutiveFlats,32000,ghs2025
+Serangoon,HDBDwellings_HDB5_RoomandExecutiveFlats,6300,ghs2025
+Tampines,HDBDwellings_HDB5_RoomandExecutiveFlats,29400,ghs2025
+Tanglin,HDBDwellings_HDB5_RoomandExecutiveFlats,0,ghs2025
+Tengah,HDBDwellings_HDB5_RoomandExecutiveFlats,1700,ghs2025
+Toa Payoh,HDBDwellings_HDB5_RoomandExecutiveFlats,7100,ghs2025
+Woodlands,HDBDwellings_HDB5_RoomandExecutiveFlats,28000,ghs2025
+Yishun,HDBDwellings_HDB5_RoomandExecutiveFlats,13300,ghs2025
+Others,HDBDwellings_HDB5_RoomandExecutiveFlats,200,ghs2025
+Ang Mo Kio,CondominiumandOtherApartments,5500,ghs2025
+Bedok,CondominiumandOtherApartments,22500,ghs2025
+Bishan,CondominiumandOtherApartments,7300,ghs2025
+Bukit Batok,CondominiumandOtherApartments,11700,ghs2025
+Bukit Merah,CondominiumandOtherApartments,6000,ghs2025
+Bukit Panjang,CondominiumandOtherApartments,6800,ghs2025
+Bukit Timah,CondominiumandOtherApartments,15400,ghs2025
+Choa Chu Kang,CondominiumandOtherApartments,8500,ghs2025
+Clementi,CondominiumandOtherApartments,9700,ghs2025
+Geylang,CondominiumandOtherApartments,10900,ghs2025
+Hougang,CondominiumandOtherApartments,14600,ghs2025
+Jurong East,CondominiumandOtherApartments,2500,ghs2025
+Jurong West,CondominiumandOtherApartments,6800,ghs2025
+Kallang,CondominiumandOtherApartments,8600,ghs2025
+Marine Parade,CondominiumandOtherApartments,7200,ghs2025
+Novena,CondominiumandOtherApartments,8900,ghs2025
+Outram,CondominiumandOtherApartments,200,ghs2025
+Pasir Ris,CondominiumandOtherApartments,15300,ghs2025
+Punggol,CondominiumandOtherApartments,8400,ghs2025
+Queenstown,CondominiumandOtherApartments,7500,ghs2025
+Sembawang,CondominiumandOtherApartments,4800,ghs2025
+Sengkang,CondominiumandOtherApartments,15400,ghs2025
+Serangoon,CondominiumandOtherApartments,8100,ghs2025
+Tampines,CondominiumandOtherApartments,14300,ghs2025
+Tanglin,CondominiumandOtherApartments,6700,ghs2025
+Tengah,CondominiumandOtherApartments,0,ghs2025
+Toa Payoh,CondominiumandOtherApartments,7600,ghs2025
+Woodlands,CondominiumandOtherApartments,6100,ghs2025
+Yishun,CondominiumandOtherApartments,7300,ghs2025
+Others,CondominiumandOtherApartments,11800,ghs2025
+Ang Mo Kio,LandedProperties,4100,ghs2025
+Bedok,LandedProperties,12100,ghs2025
+Bishan,LandedProperties,2900,ghs2025
+Bukit Batok,LandedProperties,1600,ghs2025
+Bukit Merah,LandedProperties,100,ghs2025
+Bukit Panjang,LandedProperties,1100,ghs2025
+Bukit Timah,LandedProperties,9100,ghs2025
+Choa Chu Kang,LandedProperties,600,ghs2025
+Clementi,LandedProperties,1800,ghs2025
+Geylang,LandedProperties,1500,ghs2025
+Hougang,LandedProperties,6200,ghs2025
+Jurong East,LandedProperties,0,ghs2025
+Jurong West,LandedProperties,1200,ghs2025
+Kallang,LandedProperties,400,ghs2025
+Marine Parade,LandedProperties,2300,ghs2025
+Novena,LandedProperties,2500,ghs2025
+Outram,LandedProperties,0,ghs2025
+Pasir Ris,LandedProperties,2200,ghs2025
+Punggol,LandedProperties,100,ghs2025
+Queenstown,LandedProperties,1000,ghs2025
+Sembawang,LandedProperties,1100,ghs2025
+Sengkang,LandedProperties,400,ghs2025
+Serangoon,LandedProperties,10100,ghs2025
+Tampines,LandedProperties,1200,ghs2025
+Tanglin,LandedProperties,1200,ghs2025
+Tengah,LandedProperties,0,ghs2025
+Toa Payoh,LandedProperties,1400,ghs2025
+Woodlands,LandedProperties,200,ghs2025
+Yishun,LandedProperties,1700,ghs2025
+Others,LandedProperties,1000,ghs2025

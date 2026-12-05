@@ -1,0 +1,451 @@
+planning_area,category,value,source
+Ang Mo Kio,Total_Total,142400,ghs2025
+Bedok,Total_Total,237700,ghs2025
+Bishan,Total_Total,76200,ghs2025
+Bukit Batok,Total_Total,151800,ghs2025
+Bukit Merah,Total_Total,116800,ghs2025
+Bukit Panjang,Total_Total,122400,ghs2025
+Bukit Timah,Total_Total,62200,ghs2025
+Choa Chu Kang,Total_Total,167700,ghs2025
+Clementi,Total_Total,91900,ghs2025
+Geylang,Total_Total,110800,ghs2025
+Hougang,Total_Total,196600,ghs2025
+Jurong East,Total_Total,67000,ghs2025
+Jurong West,Total_Total,231300,ghs2025
+Kallang,Total_Total,88000,ghs2025
+Marine Parade,Total_Total,41300,ghs2025
+Novena,Total_Total,42800,ghs2025
+Outram,Total_Total,10100,ghs2025
+Pasir Ris,Total_Total,127100,ghs2025
+Punggol,Total_Total,165100,ghs2025
+Queenstown,Total_Total,91200,ghs2025
+Sembawang,Total_Total,93000,ghs2025
+Sengkang,Total_Total,238200,ghs2025
+Serangoon,Total_Total,100800,ghs2025
+Tampines,Total_Total,259200,ghs2025
+Tanglin,Total_Total,17300,ghs2025
+Tengah,Total_Total,14300,ghs2025
+Toa Payoh,Total_Total,119700,ghs2025
+Woodlands,Total_Total,216800,ghs2025
+Yishun,Total_Total,189500,ghs2025
+Others,Total_Total,36100,ghs2025
+Ang Mo Kio,Total_Males,65400,ghs2025
+Bedok,Total_Males,112800,ghs2025
+Bishan,Total_Males,36500,ghs2025
+Bukit Batok,Total_Males,73000,ghs2025
+Bukit Merah,Total_Males,54300,ghs2025
+Bukit Panjang,Total_Males,59600,ghs2025
+Bukit Timah,Total_Males,30400,ghs2025
+Choa Chu Kang,Total_Males,84100,ghs2025
+Clementi,Total_Males,43100,ghs2025
+Geylang,Total_Males,54000,ghs2025
+Hougang,Total_Males,93600,ghs2025
+Jurong East,Total_Males,32300,ghs2025
+Jurong West,Total_Males,113100,ghs2025
+Kallang,Total_Males,44400,ghs2025
+Marine Parade,Total_Males,18300,ghs2025
+Novena,Total_Males,20600,ghs2025
+Outram,Total_Males,5400,ghs2025
+Pasir Ris,Total_Males,62200,ghs2025
+Punggol,Total_Males,81900,ghs2025
+Queenstown,Total_Males,41900,ghs2025
+Sembawang,Total_Males,43900,ghs2025
+Sengkang,Total_Males,115600,ghs2025
+Serangoon,Total_Males,48100,ghs2025
+Tampines,Total_Males,125900,ghs2025
+Tanglin,Total_Males,8100,ghs2025
+Tengah,Total_Males,7400,ghs2025
+Toa Payoh,Total_Males,58200,ghs2025
+Woodlands,Total_Males,106300,ghs2025
+Yishun,Total_Males,90000,ghs2025
+Others,Total_Males,17100,ghs2025
+Ang Mo Kio,Total_Females,77000,ghs2025
+Bedok,Total_Females,125000,ghs2025
+Bishan,Total_Females,39600,ghs2025
+Bukit Batok,Total_Females,78800,ghs2025
+Bukit Merah,Total_Females,62500,ghs2025
+Bukit Panjang,Total_Females,62900,ghs2025
+Bukit Timah,Total_Females,31800,ghs2025
+Choa Chu Kang,Total_Females,83600,ghs2025
+Clementi,Total_Females,48700,ghs2025
+Geylang,Total_Females,56800,ghs2025
+Hougang,Total_Females,103000,ghs2025
+Jurong East,Total_Females,34600,ghs2025
+Jurong West,Total_Females,118100,ghs2025
+Kallang,Total_Females,43600,ghs2025
+Marine Parade,Total_Females,23000,ghs2025
+Novena,Total_Females,22200,ghs2025
+Outram,Total_Females,4700,ghs2025
+Pasir Ris,Total_Females,64800,ghs2025
+Punggol,Total_Females,83200,ghs2025
+Queenstown,Total_Females,49300,ghs2025
+Sembawang,Total_Females,49100,ghs2025
+Sengkang,Total_Females,122600,ghs2025
+Serangoon,Total_Females,52600,ghs2025
+Tampines,Total_Females,133300,ghs2025
+Tanglin,Total_Females,9200,ghs2025
+Tengah,Total_Females,6900,ghs2025
+Toa Payoh,Total_Females,61400,ghs2025
+Woodlands,Total_Females,110500,ghs2025
+Yishun,Total_Females,99500,ghs2025
+Others,Total_Females,19000,ghs2025
+Ang Mo Kio,LabourForce_Total_Total,88300,ghs2025
+Bedok,LabourForce_Total_Total,149400,ghs2025
+Bishan,LabourForce_Total_Total,45800,ghs2025
+Bukit Batok,LabourForce_Total_Total,104400,ghs2025
+Bukit Merah,LabourForce_Total_Total,73800,ghs2025
+Bukit Panjang,LabourForce_Total_Total,82800,ghs2025
+Bukit Timah,LabourForce_Total_Total,40400,ghs2025
+Choa Chu Kang,LabourForce_Total_Total,114900,ghs2025
+Clementi,LabourForce_Total_Total,61200,ghs2025
+Geylang,LabourForce_Total_Total,73200,ghs2025
+Hougang,LabourForce_Total_Total,133200,ghs2025
+Jurong East,LabourForce_Total_Total,43200,ghs2025
+Jurong West,LabourForce_Total_Total,158800,ghs2025
+Kallang,LabourForce_Total_Total,59700,ghs2025
+Marine Parade,LabourForce_Total_Total,25200,ghs2025
+Novena,LabourForce_Total_Total,29600,ghs2025
+Outram,LabourForce_Total_Total,7000,ghs2025
+Pasir Ris,LabourForce_Total_Total,86300,ghs2025
+Punggol,LabourForce_Total_Total,123900,ghs2025
+Queenstown,LabourForce_Total_Total,61500,ghs2025
+Sembawang,LabourForce_Total_Total,69600,ghs2025
+Sengkang,LabourForce_Total_Total,174600,ghs2025
+Serangoon,LabourForce_Total_Total,66100,ghs2025
+Tampines,LabourForce_Total_Total,177900,ghs2025
+Tanglin,LabourForce_Total_Total,11700,ghs2025
+Tengah,LabourForce_Total_Total,11800,ghs2025
+Toa Payoh,LabourForce_Total_Total,81200,ghs2025
+Woodlands,LabourForce_Total_Total,149400,ghs2025
+Yishun,LabourForce_Total_Total,130000,ghs2025
+Others,LabourForce_Total_Total,24600,ghs2025
+Ang Mo Kio,LabourForce_Total_Males,45000,ghs2025
+Bedok,LabourForce_Total_Males,78500,ghs2025
+Bishan,LabourForce_Total_Males,23800,ghs2025
+Bukit Batok,LabourForce_Total_Males,54500,ghs2025
+Bukit Merah,LabourForce_Total_Males,38000,ghs2025
+Bukit Panjang,LabourForce_Total_Males,43400,ghs2025
+Bukit Timah,LabourForce_Total_Males,22400,ghs2025
+Choa Chu Kang,LabourForce_Total_Males,62500,ghs2025
+Clementi,LabourForce_Total_Males,30400,ghs2025
+Geylang,LabourForce_Total_Males,38000,ghs2025
+Hougang,LabourForce_Total_Males,68700,ghs2025
+Jurong East,LabourForce_Total_Males,23200,ghs2025
+Jurong West,LabourForce_Total_Males,85100,ghs2025
+Kallang,LabourForce_Total_Males,32600,ghs2025
+Marine Parade,LabourForce_Total_Males,12300,ghs2025
+Novena,LabourForce_Total_Males,15300,ghs2025
+Outram,LabourForce_Total_Males,4000,ghs2025
+Pasir Ris,LabourForce_Total_Males,46200,ghs2025
+Punggol,LabourForce_Total_Males,66800,ghs2025
+Queenstown,LabourForce_Total_Males,31500,ghs2025
+Sembawang,LabourForce_Total_Males,33700,ghs2025
+Sengkang,LabourForce_Total_Males,90100,ghs2025
+Serangoon,LabourForce_Total_Males,33400,ghs2025
+Tampines,LabourForce_Total_Males,93400,ghs2025
+Tanglin,LabourForce_Total_Males,6100,ghs2025
+Tengah,LabourForce_Total_Males,6300,ghs2025
+Toa Payoh,LabourForce_Total_Males,41000,ghs2025
+Woodlands,LabourForce_Total_Males,78600,ghs2025
+Yishun,LabourForce_Total_Males,68500,ghs2025
+Others,LabourForce_Total_Males,12800,ghs2025
+Ang Mo Kio,LabourForce_Total_Females,43400,ghs2025
+Bedok,LabourForce_Total_Females,70900,ghs2025
+Bishan,LabourForce_Total_Females,22000,ghs2025
+Bukit Batok,LabourForce_Total_Females,49900,ghs2025
+Bukit Merah,LabourForce_Total_Females,35700,ghs2025
+Bukit Panjang,LabourForce_Total_Females,39500,ghs2025
+Bukit Timah,LabourForce_Total_Females,18000,ghs2025
+Choa Chu Kang,LabourForce_Total_Females,52400,ghs2025
+Clementi,LabourForce_Total_Females,30800,ghs2025
+Geylang,LabourForce_Total_Females,35100,ghs2025
+Hougang,LabourForce_Total_Females,64500,ghs2025
+Jurong East,LabourForce_Total_Females,20000,ghs2025
+Jurong West,LabourForce_Total_Females,73800,ghs2025
+Kallang,LabourForce_Total_Females,27100,ghs2025
+Marine Parade,LabourForce_Total_Females,12900,ghs2025
+Novena,LabourForce_Total_Females,14300,ghs2025
+Outram,LabourForce_Total_Females,3000,ghs2025
+Pasir Ris,LabourForce_Total_Females,40100,ghs2025
+Punggol,LabourForce_Total_Females,57100,ghs2025
+Queenstown,LabourForce_Total_Females,30000,ghs2025
+Sembawang,LabourForce_Total_Females,35900,ghs2025
+Sengkang,LabourForce_Total_Females,84500,ghs2025
+Serangoon,LabourForce_Total_Females,32700,ghs2025
+Tampines,LabourForce_Total_Females,84500,ghs2025
+Tanglin,LabourForce_Total_Females,5500,ghs2025
+Tengah,LabourForce_Total_Females,5500,ghs2025
+Toa Payoh,LabourForce_Total_Females,40100,ghs2025
+Woodlands,LabourForce_Total_Females,70800,ghs2025
+Yishun,LabourForce_Total_Females,61600,ghs2025
+Others,LabourForce_Total_Females,11800,ghs2025
+Ang Mo Kio,LabourForce_Employed_Total,86000,ghs2025
+Bedok,LabourForce_Employed_Total,144400,ghs2025
+Bishan,LabourForce_Employed_Total,44200,ghs2025
+Bukit Batok,LabourForce_Employed_Total,101400,ghs2025
+Bukit Merah,LabourForce_Employed_Total,71300,ghs2025
+Bukit Panjang,LabourForce_Employed_Total,80600,ghs2025
+Bukit Timah,LabourForce_Employed_Total,39200,ghs2025
+Choa Chu Kang,LabourForce_Employed_Total,110900,ghs2025
+Clementi,LabourForce_Employed_Total,59100,ghs2025
+Geylang,LabourForce_Employed_Total,70200,ghs2025
+Hougang,LabourForce_Employed_Total,129100,ghs2025
+Jurong East,LabourForce_Employed_Total,42200,ghs2025
+Jurong West,LabourForce_Employed_Total,152800,ghs2025
+Kallang,LabourForce_Employed_Total,57000,ghs2025
+Marine Parade,LabourForce_Employed_Total,24500,ghs2025
+Novena,LabourForce_Employed_Total,29000,ghs2025
+Outram,LabourForce_Employed_Total,6600,ghs2025
+Pasir Ris,LabourForce_Employed_Total,83600,ghs2025
+Punggol,LabourForce_Employed_Total,120100,ghs2025
+Queenstown,LabourForce_Employed_Total,59700,ghs2025
+Sembawang,LabourForce_Employed_Total,67600,ghs2025
+Sengkang,LabourForce_Employed_Total,168900,ghs2025
+Serangoon,LabourForce_Employed_Total,64100,ghs2025
+Tampines,LabourForce_Employed_Total,171900,ghs2025
+Tanglin,LabourForce_Employed_Total,11400,ghs2025
+Tengah,LabourForce_Employed_Total,11500,ghs2025
+Toa Payoh,LabourForce_Employed_Total,78400,ghs2025
+Woodlands,LabourForce_Employed_Total,144300,ghs2025
+Yishun,LabourForce_Employed_Total,125100,ghs2025
+Others,LabourForce_Employed_Total,23900,ghs2025
+Ang Mo Kio,LabourForce_Employed_Males,43600,ghs2025
+Bedok,LabourForce_Employed_Males,76300,ghs2025
+Bishan,LabourForce_Employed_Males,22900,ghs2025
+Bukit Batok,LabourForce_Employed_Males,52800,ghs2025
+Bukit Merah,LabourForce_Employed_Males,36500,ghs2025
+Bukit Panjang,LabourForce_Employed_Males,42300,ghs2025
+Bukit Timah,LabourForce_Employed_Males,21700,ghs2025
+Choa Chu Kang,LabourForce_Employed_Males,60700,ghs2025
+Clementi,LabourForce_Employed_Males,29200,ghs2025
+Geylang,LabourForce_Employed_Males,36400,ghs2025
+Hougang,LabourForce_Employed_Males,66500,ghs2025
+Jurong East,LabourForce_Employed_Males,22500,ghs2025
+Jurong West,LabourForce_Employed_Males,82200,ghs2025
+Kallang,LabourForce_Employed_Males,31300,ghs2025
+Marine Parade,LabourForce_Employed_Males,12000,ghs2025
+Novena,LabourForce_Employed_Males,14900,ghs2025
+Outram,LabourForce_Employed_Males,3700,ghs2025
+Pasir Ris,LabourForce_Employed_Males,45000,ghs2025
+Punggol,LabourForce_Employed_Males,64500,ghs2025
+Queenstown,LabourForce_Employed_Males,30500,ghs2025
+Sembawang,LabourForce_Employed_Males,32800,ghs2025
+Sengkang,LabourForce_Employed_Males,87000,ghs2025
+Serangoon,LabourForce_Employed_Males,32400,ghs2025
+Tampines,LabourForce_Employed_Males,90700,ghs2025
+Tanglin,LabourForce_Employed_Males,6100,ghs2025
+Tengah,LabourForce_Employed_Males,6200,ghs2025
+Toa Payoh,LabourForce_Employed_Males,39600,ghs2025
+Woodlands,LabourForce_Employed_Males,76600,ghs2025
+Yishun,LabourForce_Employed_Males,65800,ghs2025
+Others,LabourForce_Employed_Males,12400,ghs2025
+Ang Mo Kio,LabourForce_Employed_Females,42400,ghs2025
+Bedok,LabourForce_Employed_Females,68100,ghs2025
+Bishan,LabourForce_Employed_Females,21400,ghs2025
+Bukit Batok,LabourForce_Employed_Females,48700,ghs2025
+Bukit Merah,LabourForce_Employed_Females,34900,ghs2025
+Bukit Panjang,LabourForce_Employed_Females,38400,ghs2025
+Bukit Timah,LabourForce_Employed_Females,17500,ghs2025
+Choa Chu Kang,LabourForce_Employed_Females,50200,ghs2025
+Clementi,LabourForce_Employed_Females,29900,ghs2025
+Geylang,LabourForce_Employed_Females,33800,ghs2025
+Hougang,LabourForce_Employed_Females,62600,ghs2025
+Jurong East,LabourForce_Employed_Females,19700,ghs2025
+Jurong West,LabourForce_Employed_Females,70600,ghs2025
+Kallang,LabourForce_Employed_Females,25700,ghs2025
+Marine Parade,LabourForce_Employed_Females,12500,ghs2025
+Novena,LabourForce_Employed_Females,14100,ghs2025
+Outram,LabourForce_Employed_Females,2900,ghs2025
+Pasir Ris,LabourForce_Employed_Females,38700,ghs2025
+Punggol,LabourForce_Employed_Females,55700,ghs2025
+Queenstown,LabourForce_Employed_Females,29200,ghs2025
+Sembawang,LabourForce_Employed_Females,34800,ghs2025
+Sengkang,LabourForce_Employed_Females,81900,ghs2025
+Serangoon,LabourForce_Employed_Females,31700,ghs2025
+Tampines,LabourForce_Employed_Females,81200,ghs2025
+Tanglin,LabourForce_Employed_Females,5300,ghs2025
+Tengah,LabourForce_Employed_Females,5300,ghs2025
+Toa Payoh,LabourForce_Employed_Females,38800,ghs2025
+Woodlands,LabourForce_Employed_Females,67800,ghs2025
+Yishun,LabourForce_Employed_Females,59300,ghs2025
+Others,LabourForce_Employed_Females,11500,ghs2025
+Ang Mo Kio,LabourForce_Unemployed_Total,2300,ghs2025
+Bedok,LabourForce_Unemployed_Total,5000,ghs2025
+Bishan,LabourForce_Unemployed_Total,1600,ghs2025
+Bukit Batok,LabourForce_Unemployed_Total,3000,ghs2025
+Bukit Merah,LabourForce_Unemployed_Total,2400,ghs2025
+Bukit Panjang,LabourForce_Unemployed_Total,2200,ghs2025
+Bukit Timah,LabourForce_Unemployed_Total,1100,ghs2025
+Choa Chu Kang,LabourForce_Unemployed_Total,4000,ghs2025
+Clementi,LabourForce_Unemployed_Total,2100,ghs2025
+Geylang,LabourForce_Unemployed_Total,2900,ghs2025
+Hougang,LabourForce_Unemployed_Total,4100,ghs2025
+Jurong East,LabourForce_Unemployed_Total,1000,ghs2025
+Jurong West,LabourForce_Unemployed_Total,6000,ghs2025
+Kallang,LabourForce_Unemployed_Total,2600,ghs2025
+Marine Parade,LabourForce_Unemployed_Total,700,ghs2025
+Novena,LabourForce_Unemployed_Total,600,ghs2025
+Outram,LabourForce_Unemployed_Total,400,ghs2025
+Pasir Ris,LabourForce_Unemployed_Total,2600,ghs2025
+Punggol,LabourForce_Unemployed_Total,3700,ghs2025
+Queenstown,LabourForce_Unemployed_Total,1800,ghs2025
+Sembawang,LabourForce_Unemployed_Total,2000,ghs2025
+Sengkang,LabourForce_Unemployed_Total,5700,ghs2025
+Serangoon,LabourForce_Unemployed_Total,2000,ghs2025
+Tampines,LabourForce_Unemployed_Total,6000,ghs2025
+Tanglin,LabourForce_Unemployed_Total,300,ghs2025
+Tengah,LabourForce_Unemployed_Total,300,ghs2025
+Toa Payoh,LabourForce_Unemployed_Total,2800,ghs2025
+Woodlands,LabourForce_Unemployed_Total,5000,ghs2025
+Yishun,LabourForce_Unemployed_Total,4900,ghs2025
+Others,LabourForce_Unemployed_Total,700,ghs2025
+Ang Mo Kio,LabourForce_Unemployed_Males,1400,ghs2025
+Bedok,LabourForce_Unemployed_Males,2200,ghs2025
+Bishan,LabourForce_Unemployed_Males,1000,ghs2025
+Bukit Batok,LabourForce_Unemployed_Males,1700,ghs2025
+Bukit Merah,LabourForce_Unemployed_Males,1500,ghs2025
+Bukit Panjang,LabourForce_Unemployed_Males,1100,ghs2025
+Bukit Timah,LabourForce_Unemployed_Males,700,ghs2025
+Choa Chu Kang,LabourForce_Unemployed_Males,1900,ghs2025
+Clementi,LabourForce_Unemployed_Males,1200,ghs2025
+Geylang,LabourForce_Unemployed_Males,1600,ghs2025
+Hougang,LabourForce_Unemployed_Males,2200,ghs2025
+Jurong East,LabourForce_Unemployed_Males,700,ghs2025
+Jurong West,LabourForce_Unemployed_Males,2900,ghs2025
+Kallang,LabourForce_Unemployed_Males,1300,ghs2025
+Marine Parade,LabourForce_Unemployed_Males,300,ghs2025
+Novena,LabourForce_Unemployed_Males,400,ghs2025
+Outram,LabourForce_Unemployed_Males,300,ghs2025
+Pasir Ris,LabourForce_Unemployed_Males,1200,ghs2025
+Punggol,LabourForce_Unemployed_Males,2400,ghs2025
+Queenstown,LabourForce_Unemployed_Males,1000,ghs2025
+Sembawang,LabourForce_Unemployed_Males,900,ghs2025
+Sengkang,LabourForce_Unemployed_Males,3100,ghs2025
+Serangoon,LabourForce_Unemployed_Males,1000,ghs2025
+Tampines,LabourForce_Unemployed_Males,2700,ghs2025
+Tanglin,LabourForce_Unemployed_Males,100,ghs2025
+Tengah,LabourForce_Unemployed_Males,100,ghs2025
+Toa Payoh,LabourForce_Unemployed_Males,1400,ghs2025
+Woodlands,LabourForce_Unemployed_Males,2000,ghs2025
+Yishun,LabourForce_Unemployed_Males,2600,ghs2025
+Others,LabourForce_Unemployed_Males,400,ghs2025
+Ang Mo Kio,LabourForce_Unemployed_Females,900,ghs2025
+Bedok,LabourForce_Unemployed_Females,2800,ghs2025
+Bishan,LabourForce_Unemployed_Females,600,ghs2025
+Bukit Batok,LabourForce_Unemployed_Females,1300,ghs2025
+Bukit Merah,LabourForce_Unemployed_Females,900,ghs2025
+Bukit Panjang,LabourForce_Unemployed_Females,1100,ghs2025
+Bukit Timah,LabourForce_Unemployed_Females,500,ghs2025
+Choa Chu Kang,LabourForce_Unemployed_Females,2200,ghs2025
+Clementi,LabourForce_Unemployed_Females,900,ghs2025
+Geylang,LabourForce_Unemployed_Females,1300,ghs2025
+Hougang,LabourForce_Unemployed_Females,1800,ghs2025
+Jurong East,LabourForce_Unemployed_Females,300,ghs2025
+Jurong West,LabourForce_Unemployed_Females,3100,ghs2025
+Kallang,LabourForce_Unemployed_Females,1300,ghs2025
+Marine Parade,LabourForce_Unemployed_Females,500,ghs2025
+Novena,LabourForce_Unemployed_Females,200,ghs2025
+Outram,LabourForce_Unemployed_Females,100,ghs2025
+Pasir Ris,LabourForce_Unemployed_Females,1400,ghs2025
+Punggol,LabourForce_Unemployed_Females,1400,ghs2025
+Queenstown,LabourForce_Unemployed_Females,800,ghs2025
+Sembawang,LabourForce_Unemployed_Females,1100,ghs2025
+Sengkang,LabourForce_Unemployed_Females,2600,ghs2025
+Serangoon,LabourForce_Unemployed_Females,1000,ghs2025
+Tampines,LabourForce_Unemployed_Females,3300,ghs2025
+Tanglin,LabourForce_Unemployed_Females,200,ghs2025
+Tengah,LabourForce_Unemployed_Females,200,ghs2025
+Toa Payoh,LabourForce_Unemployed_Females,1300,ghs2025
+Woodlands,LabourForce_Unemployed_Females,3000,ghs2025
+Yishun,LabourForce_Unemployed_Females,2300,ghs2025
+Others,LabourForce_Unemployed_Females,300,ghs2025
+Ang Mo Kio,OutsidetheLabourForce_Total,54100,ghs2025
+Bedok,OutsidetheLabourForce_Total,88300,ghs2025
+Bishan,OutsidetheLabourForce_Total,30400,ghs2025
+Bukit Batok,OutsidetheLabourForce_Total,47400,ghs2025
+Bukit Merah,OutsidetheLabourForce_Total,43000,ghs2025
+Bukit Panjang,OutsidetheLabourForce_Total,39600,ghs2025
+Bukit Timah,OutsidetheLabourForce_Total,21800,ghs2025
+Choa Chu Kang,OutsidetheLabourForce_Total,52700,ghs2025
+Clementi,OutsidetheLabourForce_Total,30700,ghs2025
+Geylang,OutsidetheLabourForce_Total,37600,ghs2025
+Hougang,OutsidetheLabourForce_Total,63400,ghs2025
+Jurong East,OutsidetheLabourForce_Total,23800,ghs2025
+Jurong West,OutsidetheLabourForce_Total,72500,ghs2025
+Kallang,OutsidetheLabourForce_Total,28300,ghs2025
+Marine Parade,OutsidetheLabourForce_Total,16100,ghs2025
+Novena,OutsidetheLabourForce_Total,13200,ghs2025
+Outram,OutsidetheLabourForce_Total,3100,ghs2025
+Pasir Ris,OutsidetheLabourForce_Total,40800,ghs2025
+Punggol,OutsidetheLabourForce_Total,41200,ghs2025
+Queenstown,OutsidetheLabourForce_Total,29700,ghs2025
+Sembawang,OutsidetheLabourForce_Total,23400,ghs2025
+Sengkang,OutsidetheLabourForce_Total,63600,ghs2025
+Serangoon,OutsidetheLabourForce_Total,34700,ghs2025
+Tampines,OutsidetheLabourForce_Total,81300,ghs2025
+Tanglin,OutsidetheLabourForce_Total,5600,ghs2025
+Tengah,OutsidetheLabourForce_Total,2500,ghs2025
+Toa Payoh,OutsidetheLabourForce_Total,38500,ghs2025
+Woodlands,OutsidetheLabourForce_Total,67500,ghs2025
+Yishun,OutsidetheLabourForce_Total,59500,ghs2025
+Others,OutsidetheLabourForce_Total,11600,ghs2025
+Ang Mo Kio,OutsidetheLabourForce_Males,20400,ghs2025
+Bedok,OutsidetheLabourForce_Males,34300,ghs2025
+Bishan,OutsidetheLabourForce_Males,12700,ghs2025
+Bukit Batok,OutsidetheLabourForce_Males,18500,ghs2025
+Bukit Merah,OutsidetheLabourForce_Males,16200,ghs2025
+Bukit Panjang,OutsidetheLabourForce_Males,16200,ghs2025
+Bukit Timah,OutsidetheLabourForce_Males,8000,ghs2025
+Choa Chu Kang,OutsidetheLabourForce_Males,21500,ghs2025
+Clementi,OutsidetheLabourForce_Males,12700,ghs2025
+Geylang,OutsidetheLabourForce_Males,15900,ghs2025
+Hougang,OutsidetheLabourForce_Males,24800,ghs2025
+Jurong East,OutsidetheLabourForce_Males,9200,ghs2025
+Jurong West,OutsidetheLabourForce_Males,28100,ghs2025
+Kallang,OutsidetheLabourForce_Males,11800,ghs2025
+Marine Parade,OutsidetheLabourForce_Males,6100,ghs2025
+Novena,OutsidetheLabourForce_Males,5300,ghs2025
+Outram,OutsidetheLabourForce_Males,1400,ghs2025
+Pasir Ris,OutsidetheLabourForce_Males,16100,ghs2025
+Punggol,OutsidetheLabourForce_Males,15000,ghs2025
+Queenstown,OutsidetheLabourForce_Males,10400,ghs2025
+Sembawang,OutsidetheLabourForce_Males,10100,ghs2025
+Sengkang,OutsidetheLabourForce_Males,25500,ghs2025
+Serangoon,OutsidetheLabourForce_Males,14700,ghs2025
+Tampines,OutsidetheLabourForce_Males,32400,ghs2025
+Tanglin,OutsidetheLabourForce_Males,1900,ghs2025
+Tengah,OutsidetheLabourForce_Males,1100,ghs2025
+Toa Payoh,OutsidetheLabourForce_Males,17200,ghs2025
+Woodlands,OutsidetheLabourForce_Males,27700,ghs2025
+Yishun,OutsidetheLabourForce_Males,21600,ghs2025
+Others,OutsidetheLabourForce_Males,4400,ghs2025
+Ang Mo Kio,OutsidetheLabourForce_Females,33700,ghs2025
+Bedok,OutsidetheLabourForce_Females,54000,ghs2025
+Bishan,OutsidetheLabourForce_Females,17700,ghs2025
+Bukit Batok,OutsidetheLabourForce_Females,28800,ghs2025
+Bukit Merah,OutsidetheLabourForce_Females,26800,ghs2025
+Bukit Panjang,OutsidetheLabourForce_Females,23400,ghs2025
+Bukit Timah,OutsidetheLabourForce_Females,13800,ghs2025
+Choa Chu Kang,OutsidetheLabourForce_Females,31200,ghs2025
+Clementi,OutsidetheLabourForce_Females,18000,ghs2025
+Geylang,OutsidetheLabourForce_Females,21600,ghs2025
+Hougang,OutsidetheLabourForce_Females,38500,ghs2025
+Jurong East,OutsidetheLabourForce_Females,14700,ghs2025
+Jurong West,OutsidetheLabourForce_Females,44400,ghs2025
+Kallang,OutsidetheLabourForce_Females,16500,ghs2025
+Marine Parade,OutsidetheLabourForce_Females,10000,ghs2025
+Novena,OutsidetheLabourForce_Females,7800,ghs2025
+Outram,OutsidetheLabourForce_Females,1700,ghs2025
+Pasir Ris,OutsidetheLabourForce_Females,24700,ghs2025
+Punggol,OutsidetheLabourForce_Females,26100,ghs2025
+Queenstown,OutsidetheLabourForce_Females,19300,ghs2025
+Sembawang,OutsidetheLabourForce_Females,13200,ghs2025
+Sengkang,OutsidetheLabourForce_Females,38100,ghs2025
+Serangoon,OutsidetheLabourForce_Females,20000,ghs2025
+Tampines,OutsidetheLabourForce_Females,48800,ghs2025
+Tanglin,OutsidetheLabourForce_Females,3700,ghs2025
+Tengah,OutsidetheLabourForce_Females,1400,ghs2025
+Toa Payoh,OutsidetheLabourForce_Females,21300,ghs2025
+Woodlands,OutsidetheLabourForce_Females,39800,ghs2025
+Yishun,OutsidetheLabourForce_Females,37900,ghs2025
+Others,OutsidetheLabourForce_Females,7200,ghs2025

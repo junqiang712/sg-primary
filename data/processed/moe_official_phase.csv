@@ -1,0 +1,1074 @@
+school_name,year,phase,total_vacancies,total_applicants,balloting_required,vacancies_balloted,applicants_balloted,balloting_content_copy,remarks,date_updated,ballot_citizenship,ballot_distance,ballot_chance,source,slug
+Admiralty Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:42.832Z,,,,moe_past_page,admiralty
+Admiralty Primary School,2025,2A,60,42,False,0,0,,,2026-01-22T08:50:52.350Z,,,,moe_past_page,admiralty
+Admiralty Primary School,2025,2B,26,27,True,5,6,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:02.464Z,SC,1-2km,0.8333333333333334,moe_past_page,admiralty
+Admiralty Primary School,2025,2C,52,87,True,52,74,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:11.916Z,SC,<1km,0.7027027027027027,moe_past_page,admiralty
+Admiralty Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:23.650Z,,,,moe_past_page,admiralty
+Admiralty Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:32.805Z,,,,moe_past_page,admiralty
+Ahmad Ibrahim Primary School,2025,1,160,0,,0,0,,,2026-01-22T08:50:42.917Z,,,,moe_past_page,ahmad-ibrahim
+Ahmad Ibrahim Primary School,2025,2A,132,6,False,0,0,,,2026-01-22T08:50:52.391Z,,,,moe_past_page,ahmad-ibrahim
+Ahmad Ibrahim Primary School,2025,2B,62,1,False,0,0,,,2026-01-22T08:51:02.643Z,,,,moe_past_page,ahmad-ibrahim
+Ahmad Ibrahim Primary School,2025,2C,185,31,False,0,0,,,2026-01-22T08:51:11.959Z,,,,moe_past_page,ahmad-ibrahim
+Ahmad Ibrahim Primary School,2025,2CS,154,29,False,0,0,,,2026-01-22T08:52:23.735Z,,,,moe_past_page,ahmad-ibrahim
+Ahmad Ibrahim Primary School,2025,TOTAL,220,0,,0,0,,,2026-01-22T08:50:32.845Z,,,,moe_past_page,ahmad-ibrahim
+Ai Tong School,2025,1,240,0,,0,0,,,2026-01-22T08:50:42.966Z,,,,moe_past_page,ai-tong
+Ai Tong School,2025,2A,109,134,True,29,54,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:52.431Z,SC,>2km,0.5370370370370371,moe_past_page,ai-tong
+Ai Tong School,2025,2B,20,62,True,20,56,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:02.755Z,SC,<1km,0.35714285714285715,moe_past_page,ai-tong
+Ai Tong School,2025,2C,43,81,True,43,76,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:12.040Z,SC,<1km,0.5657894736842105,moe_past_page,ai-tong
+Ai Tong School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:23.801Z,,,,moe_past_page,ai-tong
+Ai Tong School,2025,TOTAL,300,0,,0,0,,,2026-01-22T08:50:32.928Z,,,,moe_past_page,ai-tong
+Alexandra Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:43.137Z,,,,moe_past_page,alexandra
+Alexandra Primary School,2025,2A,76,67,False,0,0,,,2026-01-22T08:50:52.471Z,,,,moe_past_page,alexandra
+Alexandra Primary School,2025,2B,23,5,False,0,0,,,2026-01-22T08:51:02.795Z,,,,moe_past_page,alexandra
+Alexandra Primary School,2025,2C,67,73,True,10,12,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:12.081Z,SC,1-2km,0.8333333333333334,moe_past_page,alexandra
+Alexandra Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:23.849Z,,,,moe_past_page,alexandra
+Alexandra Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:32.971Z,,,,moe_past_page,alexandra
+Anchor Green Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:43.229Z,,,,moe_past_page,anchor-green
+Anchor Green Primary School,2025,2A,116,21,False,0,0,,,2026-01-22T08:50:52.512Z,,,,moe_past_page,anchor-green
+Anchor Green Primary School,2025,2B,52,0,False,0,0,,,2026-01-22T08:51:02.834Z,,,,moe_past_page,anchor-green
+Anchor Green Primary School,2025,2C,155,23,False,0,0,,,2026-01-22T08:51:12.126Z,,,,moe_past_page,anchor-green
+Anchor Green Primary School,2025,2CS,132,45,False,0,0,,,2026-01-22T08:52:23.913Z,,,,moe_past_page,anchor-green
+Anchor Green Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:33.012Z,,,,moe_past_page,anchor-green
+Anderson Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:43.284Z,,,,moe_past_page,anderson
+Anderson Primary School,2025,2A,69,43,False,0,0,,,2026-01-22T08:50:52.554Z,,,,moe_past_page,anderson
+Anderson Primary School,2025,2B,29,25,False,0,0,,,2026-01-22T08:51:02.917Z,,,,moe_past_page,anderson
+Anderson Primary School,2025,2C,65,91,True,12,17,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:12.168Z,SC,1-2km,0.7058823529411765,moe_past_page,anderson
+Anderson Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:23.958Z,,,,moe_past_page,anderson
+Anderson Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:33.055Z,,,,moe_past_page,anderson
+Ang Mo Kio Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:43.328Z,,,,moe_past_page,ang-mo-kio
+Ang Mo Kio Primary School,2025,2A,78,17,False,0,0,,,2026-01-22T08:50:52.595Z,,,,moe_past_page,ang-mo-kio
+Ang Mo Kio Primary School,2025,2B,41,0,False,0,0,,,2026-01-22T08:51:02.960Z,,,,moe_past_page,ang-mo-kio
+Ang Mo Kio Primary School,2025,2C,123,36,False,0,0,,,2026-01-22T08:51:12.231Z,,,,moe_past_page,ang-mo-kio
+Ang Mo Kio Primary School,2025,2CS,88,27,False,0,0,,,2026-01-22T08:52:24.025Z,,,,moe_past_page,ang-mo-kio
+Ang Mo Kio Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:33.122Z,,,,moe_past_page,ang-mo-kio
+Anglo-Chinese School (Junior),2025,1,210,0,,0,0,,,2026-01-22T08:50:43.417Z,,,,moe_past_page,anglo-chinese-junior
+Anglo-Chinese School (Junior),2025,2A,134,104,False,0,0,,,2026-01-22T08:50:52.636Z,,,,moe_past_page,anglo-chinese-junior
+Anglo-Chinese School (Junior),2025,2B,30,61,True,30,54,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:03.005Z,SC,<1km,0.5555555555555556,moe_past_page,anglo-chinese-junior
+Anglo-Chinese School (Junior),2025,2C,61,95,True,61,83,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:12.274Z,SC,<1km,0.7349397590361446,moe_past_page,anglo-chinese-junior
+Anglo-Chinese School (Junior),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:24.080Z,,,,moe_past_page,anglo-chinese-junior
+Anglo-Chinese School (Junior),2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:33.187Z,,,,moe_past_page,anglo-chinese-junior
+Anglo-Chinese School (Primary),2025,1,180,0,,0,0,,,2026-01-22T08:50:43.462Z,,,,moe_past_page,anglo-chinese-primary
+Anglo-Chinese School (Primary),2025,2A,120,81,False,0,0,,,2026-01-22T08:50:52.718Z,,,,moe_past_page,anglo-chinese-primary
+Anglo-Chinese School (Primary),2025,2B,33,61,True,33,45,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:03.045Z,SC,<1km,0.7333333333333333,moe_past_page,anglo-chinese-primary
+Anglo-Chinese School (Primary),2025,2C,66,96,True,66,74,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:12.315Z,SC,<1km,0.8918918918918919,moe_past_page,anglo-chinese-primary
+Anglo-Chinese School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:24.119Z,,,,moe_past_page,anglo-chinese-primary
+Anglo-Chinese School (Primary),2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:33.226Z,,,,moe_past_page,anglo-chinese-primary
+Angsana Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:43.508Z,,,,moe_past_page,angsana
+Angsana Primary School,2025,2A,78,125,True,78,118,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:50:52.762Z,SC,<1km,0.6610169491525424,moe_past_page,angsana
+Angsana Primary School,2025,2B,20,1,False,0,0,,,2026-01-22T08:51:03.085Z,,,,moe_past_page,angsana
+Angsana Primary School,2025,2C,59,167,True,59,164,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:12.363Z,SC,<1km,0.3597560975609756,moe_past_page,angsana
+Angsana Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:24.202Z,,,,moe_past_page,angsana
+Angsana Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:33.264Z,,,,moe_past_page,angsana
+Beacon Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:43.552Z,,,,moe_past_page,beacon
+Beacon Primary School,2025,2A,48,1,False,0,0,,,2026-01-22T08:50:52.806Z,,,,moe_past_page,beacon
+Beacon Primary School,2025,2B,36,0,False,0,0,,,2026-01-22T08:51:03.188Z,,,,moe_past_page,beacon
+Beacon Primary School,2025,2C,107,38,False,0,0,,,2026-01-22T08:51:12.407Z,,,,moe_past_page,beacon
+Beacon Primary School,2025,2CS,69,10,False,0,0,,,2026-01-22T08:52:24.256Z,,,,moe_past_page,beacon
+Beacon Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:33.305Z,,,,moe_past_page,beacon
+Bedok Green Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:43.641Z,,,,moe_past_page,bedok-green
+Bedok Green Primary School,2025,2A,140,5,False,0,0,,,2026-01-22T08:50:52.868Z,,,,moe_past_page,bedok-green
+Bedok Green Primary School,2025,2B,65,0,False,0,0,,,2026-01-22T08:51:03.235Z,,,,moe_past_page,bedok-green
+Bedok Green Primary School,2025,2C,195,30,False,0,0,,,2026-01-22T08:51:12.449Z,,,,moe_past_page,bedok-green
+Bedok Green Primary School,2025,2CS,166,50,False,0,0,,,2026-01-22T08:52:24.301Z,,,,moe_past_page,bedok-green
+Bedok Green Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:33.344Z,,,,moe_past_page,bedok-green
+Bendemeer Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:43.691Z,,,,moe_past_page,bendemeer
+Bendemeer Primary School,2025,2A,89,17,False,0,0,,,2026-01-22T08:50:52.913Z,,,,moe_past_page,bendemeer
+Bendemeer Primary School,2025,2B,44,0,False,0,0,,,2026-01-22T08:51:03.277Z,,,,moe_past_page,bendemeer
+Bendemeer Primary School,2025,2C,133,27,False,0,0,,,2026-01-22T08:51:12.489Z,,,,moe_past_page,bendemeer
+Bendemeer Primary School,2025,2CS,107,50,False,0,0,,,2026-01-22T08:52:24.342Z,,,,moe_past_page,bendemeer
+Bendemeer Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:33.383Z,,,,moe_past_page,bendemeer
+Blangah Rise Primary School,2025,1,60,0,,0,0,,,2026-01-22T08:50:43.733Z,,,,moe_past_page,blangah-rise
+Blangah Rise Primary School,2025,2A,36,7,False,0,0,,,2026-01-22T08:50:52.953Z,,,,moe_past_page,blangah-rise
+Blangah Rise Primary School,2025,2B,30,0,False,0,0,,,2026-01-22T08:51:03.339Z,,,,moe_past_page,blangah-rise
+Blangah Rise Primary School,2025,2C,89,19,False,0,0,,,2026-01-22T08:51:12.528Z,,,,moe_past_page,blangah-rise
+Blangah Rise Primary School,2025,2CS,71,22,False,0,0,,,2026-01-22T08:52:24.384Z,,,,moe_past_page,blangah-rise
+Blangah Rise Primary School,2025,TOTAL,120,0,,0,0,,,2026-01-22T08:50:33.422Z,,,,moe_past_page,blangah-rise
+Boon Lay Garden Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:43.774Z,,,,moe_past_page,boon-lay-garden
+Boon Lay Garden Primary School,2025,2A,83,8,False,0,0,,,2026-01-22T08:50:52.993Z,,,,moe_past_page,boon-lay-garden
+Boon Lay Garden Primary School,2025,2B,45,0,False,0,0,,,2026-01-22T08:51:03.422Z,,,,moe_past_page,boon-lay-garden
+Boon Lay Garden Primary School,2025,2C,135,35,False,0,0,,,2026-01-22T08:51:12.568Z,,,,moe_past_page,boon-lay-garden
+Boon Lay Garden Primary School,2025,2CS,100,19,False,0,0,,,2026-01-22T08:52:24.434Z,,,,moe_past_page,boon-lay-garden
+Boon Lay Garden Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:33.461Z,,,,moe_past_page,boon-lay-garden
+Bukit Panjang Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:43.814Z,,,,moe_past_page,bukit-panjang
+Bukit Panjang Primary School,2025,2A,81,62,False,0,0,,,2026-01-22T08:50:53.032Z,,,,moe_past_page,bukit-panjang
+Bukit Panjang Primary School,2025,2B,26,20,False,0,0,,,2026-01-22T08:51:03.471Z,,,,moe_past_page,bukit-panjang
+Bukit Panjang Primary School,2025,2C,61,78,True,3,16,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:12.608Z,SC,1-2km,0.1875,moe_past_page,bukit-panjang
+Bukit Panjang Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:24.474Z,,,,moe_past_page,bukit-panjang
+Bukit Panjang Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:33.499Z,,,,moe_past_page,bukit-panjang
+Bukit Timah Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:43.875Z,,,,moe_past_page,bukit-timah
+Bukit Timah Primary School,2025,2A,78,6,False,0,0,,,2026-01-22T08:50:53.071Z,,,,moe_past_page,bukit-timah
+Bukit Timah Primary School,2025,2B,44,0,False,0,0,,,2026-01-22T08:51:03.510Z,,,,moe_past_page,bukit-timah
+Bukit Timah Primary School,2025,2CS,39,63,True,8,11,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:24.515Z,SC,1-2km,0.7272727272727273,moe_past_page,bukit-timah
+Bukit Timah Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:33.537Z,,,,moe_past_page,bukit-timah
+Bukit View Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:43.916Z,,,,moe_past_page,bukit-view
+Bukit View Primary School,2025,2A,148,6,False,0,0,,,2026-01-22T08:50:53.110Z,,,,moe_past_page,bukit-view
+Bukit View Primary School,2025,2B,67,0,False,0,0,,,2026-01-22T08:51:03.610Z,,,,moe_past_page,bukit-view
+Bukit View Primary School,2025,2C,202,92,False,0,0,,,2026-01-22T08:51:12.686Z,,,,moe_past_page,bukit-view
+Bukit View Primary School,2025,2CS,111,121,True,4,7,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:52:24.557Z,SC,>2km,0.5714285714285714,moe_past_page,bukit-view
+Bukit View Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:33.576Z,,,,moe_past_page,bukit-view
+CHIJ (Katong) Primary,2025,1,140,0,,0,0,,,2026-01-22T08:50:44.290Z,,,,moe_past_page,chij-katong
+CHIJ (Katong) Primary,2025,2A,87,28,False,0,0,,,2026-01-22T08:50:53.477Z,,,,moe_past_page,chij-katong
+CHIJ (Katong) Primary,2025,2B,40,12,False,0,0,,,2026-01-22T08:51:04.103Z,,,,moe_past_page,chij-katong
+CHIJ (Katong) Primary,2025,2C,107,71,False,0,0,,,2026-01-22T08:51:13.029Z,,,,moe_past_page,chij-katong
+CHIJ (Katong) Primary,2025,2CS,36,50,True,14,17,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:52:25.055Z,SC,>2km,0.8235294117647058,moe_past_page,chij-katong
+CHIJ (Katong) Primary,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:33.910Z,,,,moe_past_page,chij-katong
+CHIJ (Kellock),2025,1,120,0,,0,0,,,2026-01-22T08:50:44.352Z,,,,moe_past_page,chij-kellock
+CHIJ (Kellock),2025,2A,80,14,False,0,0,,,2026-01-22T08:50:53.521Z,,,,moe_past_page,chij-kellock
+CHIJ (Kellock),2025,2B,42,6,False,0,0,,,2026-01-22T08:51:04.167Z,,,,moe_past_page,chij-kellock
+CHIJ (Kellock),2025,2C,123,57,False,0,0,,,2026-01-22T08:51:13.070Z,,,,moe_past_page,chij-kellock
+CHIJ (Kellock),2025,2CS,66,39,False,0,0,,,2026-01-22T08:52:25.096Z,,,,moe_past_page,chij-kellock
+CHIJ (Kellock),2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:33.970Z,,,,moe_past_page,chij-kellock
+CHIJ Our Lady Queen of Peace,2025,1,120,0,,0,0,,,2026-01-22T08:50:44.519Z,,,,moe_past_page,chij-our-lady-queen-of-peace
+CHIJ Our Lady Queen of Peace,2025,2A,87,8,False,0,0,,,2026-01-22T08:50:53.817Z,,,,moe_past_page,chij-our-lady-queen-of-peace
+CHIJ Our Lady Queen of Peace,2025,2B,46,7,False,0,0,,,2026-01-22T08:51:04.336Z,,,,moe_past_page,chij-our-lady-queen-of-peace
+CHIJ Our Lady Queen of Peace,2025,2C,132,89,False,0,0,,,2026-01-22T08:51:13.188Z,,,,moe_past_page,chij-our-lady-queen-of-peace
+CHIJ Our Lady Queen of Peace,2025,2CS,43,41,False,0,0,,,2026-01-22T08:52:25.281Z,,,,moe_past_page,chij-our-lady-queen-of-peace
+CHIJ Our Lady Queen of Peace,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:34.206Z,,,,moe_past_page,chij-our-lady-queen-of-peace
+CHIJ Our Lady of Good Counsel,2025,1,90,0,,0,0,,,2026-01-22T08:50:44.424Z,,,,moe_past_page,chij-our-lady-of-good-counsel
+CHIJ Our Lady of Good Counsel,2025,2A,53,12,False,0,0,,,2026-01-22T08:50:53.566Z,,,,moe_past_page,chij-our-lady-of-good-counsel
+CHIJ Our Lady of Good Counsel,2025,2B,34,9,False,0,0,,,2026-01-22T08:51:04.228Z,,,,moe_past_page,chij-our-lady-of-good-counsel
+CHIJ Our Lady of Good Counsel,2025,2C,93,44,False,0,0,,,2026-01-22T08:51:13.110Z,,,,moe_past_page,chij-our-lady-of-good-counsel
+CHIJ Our Lady of Good Counsel,2025,2CS,49,44,False,0,0,,,2026-01-22T08:52:25.151Z,,,,moe_past_page,chij-our-lady-of-good-counsel
+CHIJ Our Lady of Good Counsel,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:34.015Z,,,,moe_past_page,chij-our-lady-of-good-counsel
+CHIJ Our Lady of the Nativity,2025,1,180,0,,0,0,,,2026-01-22T08:50:44.468Z,,,,moe_past_page,chij-our-lady-of-the-nativity
+CHIJ Our Lady of the Nativity,2025,2A,120,27,False,0,0,,,2026-01-22T08:50:53.612Z,,,,moe_past_page,chij-our-lady-of-the-nativity
+CHIJ Our Lady of the Nativity,2025,2B,51,37,False,0,0,,,2026-01-22T08:51:04.272Z,,,,moe_past_page,chij-our-lady-of-the-nativity
+CHIJ Our Lady of the Nativity,2025,2C,116,131,True,22,26,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:51:13.148Z,SC,>2km,0.8461538461538461,moe_past_page,chij-our-lady-of-the-nativity
+CHIJ Our Lady of the Nativity,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:25.206Z,,,,moe_past_page,chij-our-lady-of-the-nativity
+CHIJ Our Lady of the Nativity,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:34.122Z,,,,moe_past_page,chij-our-lady-of-the-nativity
+CHIJ Primary (Toa Payoh),2025,1,150,0,,0,0,,,2026-01-22T08:50:44.567Z,,,,moe_past_page,chij-toa-payoh
+CHIJ Primary (Toa Payoh),2025,2A,92,78,False,0,0,,,2026-01-22T08:50:53.890Z,,,,moe_past_page,chij-toa-payoh
+CHIJ Primary (Toa Payoh),2025,2B,25,56,True,25,33,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:04.381Z,SC,<1km,0.7575757575757576,moe_past_page,chij-toa-payoh
+CHIJ Primary (Toa Payoh),2025,2C,49,77,True,49,59,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:13.228Z,SC,<1km,0.8305084745762712,moe_past_page,chij-toa-payoh
+CHIJ Primary (Toa Payoh),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:25.376Z,,,,moe_past_page,chij-toa-payoh
+CHIJ Primary (Toa Payoh),2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:34.253Z,,,,moe_past_page,chij-toa-payoh
+CHIJ St. Nicholas Girls' School (Primary),2025,1,150,0,,0,0,,,2026-01-22T08:50:44.740Z,,,,moe_past_page,chij-st-nicholas-girls
+CHIJ St. Nicholas Girls' School (Primary),2025,2A,86,117,True,17,48,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:53.967Z,SC,>2km,0.3541666666666667,moe_past_page,chij-st-nicholas-girls
+CHIJ St. Nicholas Girls' School (Primary),2025,2B,20,48,True,20,38,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:04.420Z,SC,<1km,0.5263157894736842,moe_past_page,chij-st-nicholas-girls
+CHIJ St. Nicholas Girls' School (Primary),2025,2C,41,71,True,41,66,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:13.268Z,SC,<1km,0.6212121212121212,moe_past_page,chij-st-nicholas-girls
+CHIJ St. Nicholas Girls' School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:25.446Z,,,,moe_past_page,chij-st-nicholas-girls
+CHIJ St. Nicholas Girls' School (Primary),2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:34.293Z,,,,moe_past_page,chij-st-nicholas-girls
+Canberra Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:43.959Z,,,,moe_past_page,canberra
+Canberra Primary School,2025,2A,61,16,False,0,0,,,2026-01-22T08:50:53.153Z,,,,moe_past_page,canberra
+Canberra Primary School,2025,2B,35,18,False,0,0,,,2026-01-22T08:51:03.659Z,,,,moe_past_page,canberra
+Canberra Primary School,2025,2C,87,105,True,87,92,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:12.726Z,SC,<1km,0.9456521739130435,moe_past_page,canberra
+Canberra Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:24.698Z,,,,moe_past_page,canberra
+Canberra Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:33.615Z,,,,moe_past_page,canberra
+Canossa Catholic Primary School,2025,1,60,0,,0,0,,,2026-01-22T08:50:44.014Z,,,,moe_past_page,canossa-catholic
+Canossa Catholic Primary School,2025,2A,19,6,False,0,0,,,2026-01-22T08:50:53.215Z,,,,moe_past_page,canossa-catholic
+Canossa Catholic Primary School,2025,2B,24,14,False,0,0,,,2026-01-22T08:51:03.700Z,,,,moe_past_page,canossa-catholic
+Canossa Catholic Primary School,2025,2C,60,34,False,0,0,,,2026-01-22T08:51:12.766Z,,,,moe_past_page,canossa-catholic
+Canossa Catholic Primary School,2025,2CS,26,44,True,15,25,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:24.791Z,SC,1-2km,0.6,moe_past_page,canossa-catholic
+Canossa Catholic Primary School,2025,TOTAL,120,0,,0,0,,,2026-01-22T08:50:33.653Z,,,,moe_past_page,canossa-catholic
+Cantonment Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:44.061Z,,,,moe_past_page,cantonment
+Cantonment Primary School,2025,2A,61,5,False,0,0,,,2026-01-22T08:50:53.258Z,,,,moe_past_page,cantonment
+Cantonment Primary School,2025,2B,39,0,False,0,0,,,2026-01-22T08:51:03.760Z,,,,moe_past_page,cantonment
+Cantonment Primary School,2025,2C,116,29,False,0,0,,,2026-01-22T08:51:12.806Z,,,,moe_past_page,cantonment
+Cantonment Primary School,2025,2CS,87,22,False,0,0,,,2026-01-22T08:52:24.843Z,,,,moe_past_page,cantonment
+Cantonment Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:33.691Z,,,,moe_past_page,cantonment
+Casuarina Primary School,2025,1,100,0,,0,0,,,2026-01-22T08:50:44.112Z,,,,moe_past_page,casuarina
+Casuarina Primary School,2025,2A,42,38,False,0,0,,,2026-01-22T08:50:53.300Z,,,,moe_past_page,casuarina
+Casuarina Primary School,2025,2B,21,0,False,0,0,,,2026-01-22T08:51:03.822Z,,,,moe_past_page,casuarina
+Casuarina Primary School,2025,2C,64,30,False,0,0,,,2026-01-22T08:51:12.845Z,,,,moe_past_page,casuarina
+Casuarina Primary School,2025,2CS,34,15,False,0,0,,,2026-01-22T08:52:24.884Z,,,,moe_past_page,casuarina
+Casuarina Primary School,2025,TOTAL,160,0,,0,0,,,2026-01-22T08:50:33.749Z,,,,moe_past_page,casuarina
+Catholic High School (Primary),2025,1,180,0,,0,0,,,2026-01-22T08:50:44.158Z,,,,moe_past_page,catholic-high
+Catholic High School (Primary),2025,2A,94,141,True,37,45,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:50:53.343Z,SC,1-2km,0.8222222222222222,moe_past_page,catholic-high
+Catholic High School (Primary),2025,2B,20,35,True,20,28,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:03.860Z,SC,<1km,0.7142857142857143,moe_past_page,catholic-high
+Catholic High School (Primary),2025,2C,40,72,True,40,68,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:12.908Z,SC,<1km,0.5882352941176471,moe_past_page,catholic-high
+Catholic High School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:24.927Z,,,,moe_past_page,catholic-high
+Catholic High School (Primary),2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:33.792Z,,,,moe_past_page,catholic-high
+Cedar Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:44.204Z,,,,moe_past_page,cedar
+Cedar Primary School,2025,2A,119,36,False,0,0,,,2026-01-22T08:50:53.382Z,,,,moe_past_page,cedar
+Cedar Primary School,2025,2B,48,0,False,0,0,,,2026-01-22T08:51:03.899Z,,,,moe_past_page,cedar
+Cedar Primary School,2025,2C,146,57,False,0,0,,,2026-01-22T08:51:12.948Z,,,,moe_past_page,cedar
+Cedar Primary School,2025,2CS,89,107,True,7,22,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:52:24.970Z,SC,>2km,0.3181818181818182,moe_past_page,cedar
+Cedar Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:33.832Z,,,,moe_past_page,cedar
+Changkat Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:44.247Z,,,,moe_past_page,changkat
+Changkat Primary School,2025,2A,171,12,False,0,0,,,2026-01-22T08:50:53.428Z,,,,moe_past_page,changkat
+Changkat Primary School,2025,2B,74,1,False,0,0,,,2026-01-22T08:51:03.941Z,,,,moe_past_page,changkat
+Changkat Primary School,2025,2C,220,42,False,0,0,,,2026-01-22T08:51:12.989Z,,,,moe_past_page,changkat
+Changkat Primary School,2025,2CS,178,10,False,0,0,,,2026-01-22T08:52:25.013Z,,,,moe_past_page,changkat
+Changkat Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:33.871Z,,,,moe_past_page,changkat
+Chongfu School,2025,1,240,0,,0,0,,,2026-01-22T08:50:44.795Z,,,,moe_past_page,chongfu
+Chongfu School,2025,2A,98,120,True,27,47,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:54.018Z,SC,>2km,0.574468085106383,moe_past_page,chongfu
+Chongfu School,2025,2B,20,39,True,20,38,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:04.461Z,SC,<1km,0.5263157894736842,moe_past_page,chongfu
+Chongfu School,2025,2C,40,138,True,40,124,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:13.329Z,SC,<1km,0.3225806451612903,moe_past_page,chongfu
+Chongfu School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:25.496Z,,,,moe_past_page,chongfu
+Chongfu School,2025,TOTAL,300,0,,0,0,,,2026-01-22T08:50:34.353Z,,,,moe_past_page,chongfu
+Chongzheng Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:44.841Z,,,,moe_past_page,chongzheng
+Chongzheng Primary School,2025,2A,110,38,False,0,0,,,2026-01-22T08:50:54.064Z,,,,moe_past_page,chongzheng
+Chongzheng Primary School,2025,2B,44,10,False,0,0,,,2026-01-22T08:51:04.500Z,,,,moe_past_page,chongzheng
+Chongzheng Primary School,2025,2C,125,127,False,0,0,"No balloting was conducted. Places were offered to all Singapore Citizen children, and Permanent Resident children residing within 1km of the school.",,2026-01-22T08:51:13.498Z,SC,<1km,,moe_past_page,chongzheng
+Chongzheng Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:25.543Z,,,,moe_past_page,chongzheng
+Chongzheng Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:34.395Z,,,,moe_past_page,chongzheng
+Chua Chu Kang Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:44.883Z,,,,moe_past_page,chua-chu-kang
+Chua Chu Kang Primary School,2025,2A,78,47,False,0,0,,,2026-01-22T08:50:54.114Z,,,,moe_past_page,chua-chu-kang
+Chua Chu Kang Primary School,2025,2B,30,16,False,0,0,,,2026-01-22T08:51:04.538Z,,,,moe_past_page,chua-chu-kang
+Chua Chu Kang Primary School,2025,2C,77,152,True,77,135,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:13.563Z,SC,<1km,0.5703703703703704,moe_past_page,chua-chu-kang
+Chua Chu Kang Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:25.587Z,,,,moe_past_page,chua-chu-kang
+Chua Chu Kang Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:34.434Z,,,,moe_past_page,chua-chu-kang
+Clementi Primary School,2025,1,260,0,,0,0,,,2026-01-22T08:50:44.934Z,,,,moe_past_page,clementi
+Clementi Primary School,2025,2A,183,13,False,0,0,,,2026-01-22T08:50:54.201Z,,,,moe_past_page,clementi
+Clementi Primary School,2025,2B,77,0,False,0,0,,,2026-01-22T08:51:04.577Z,,,,moe_past_page,clementi
+Clementi Primary School,2025,2C,231,86,False,0,0,,,2026-01-22T08:51:13.605Z,,,,moe_past_page,clementi
+Clementi Primary School,2025,2CS,145,136,False,0,0,,,2026-01-22T08:52:25.632Z,,,,moe_past_page,clementi
+Clementi Primary School,2025,TOTAL,320,0,,0,0,,,2026-01-22T08:50:34.471Z,,,,moe_past_page,clementi
+Compassvale Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:44.996Z,,,,moe_past_page,compassvale
+Compassvale Primary School,2025,2A,72,17,False,0,0,,,2026-01-22T08:50:54.263Z,,,,moe_past_page,compassvale
+Compassvale Primary School,2025,2B,38,19,False,0,0,,,2026-01-22T08:51:04.615Z,,,,moe_past_page,compassvale
+Compassvale Primary School,2025,2C,96,112,True,96,102,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:13.644Z,SC,<1km,0.9411764705882353,moe_past_page,compassvale
+Compassvale Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:25.674Z,,,,moe_past_page,compassvale
+Compassvale Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:34.512Z,,,,moe_past_page,compassvale
+Concord Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:45.048Z,,,,moe_past_page,concord
+Concord Primary School,2025,2A,44,18,False,0,0,,,2026-01-22T08:50:54.353Z,,,,moe_past_page,concord
+Concord Primary School,2025,2B,29,1,False,0,0,,,2026-01-22T08:51:04.722Z,,,,moe_past_page,concord
+Concord Primary School,2025,2C,86,96,True,1,10,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:51:13.682Z,PR,<1km,0.1,moe_past_page,concord
+Concord Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:25.718Z,,,,moe_past_page,concord
+Concord Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:34.550Z,,,,moe_past_page,concord
+Corporation Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:45.220Z,,,,moe_past_page,corporation
+Corporation Primary School,2025,2A,60,11,False,0,0,,,2026-01-22T08:50:54.454Z,,,,moe_past_page,corporation
+Corporation Primary School,2025,2B,36,0,False,0,0,,,2026-01-22T08:51:04.768Z,,,,moe_past_page,corporation
+Corporation Primary School,2025,2C,109,23,False,0,0,,,2026-01-22T08:51:13.725Z,,,,moe_past_page,corporation
+Corporation Primary School,2025,2CS,86,18,False,0,0,,,2026-01-22T08:52:25.800Z,,,,moe_past_page,corporation
+Corporation Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:34.587Z,,,,moe_past_page,corporation
+Dazhong Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:45.261Z,,,,moe_past_page,dazhong
+Dazhong Primary School,2025,2A,68,49,False,0,0,,,2026-01-22T08:50:54.513Z,,,,moe_past_page,dazhong
+Dazhong Primary School,2025,2B,26,0,False,0,0,,,2026-01-22T08:51:04.807Z,,,,moe_past_page,dazhong
+Dazhong Primary School,2025,2C,80,72,False,0,0,,,2026-01-22T08:51:13.785Z,,,,moe_past_page,dazhong
+Dazhong Primary School,2025,2CS,9,21,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:25.849Z,SC,<1km,,moe_past_page,dazhong
+Dazhong Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:34.626Z,,,,moe_past_page,dazhong
+De La Salle School,2025,1,180,0,,0,0,,,2026-01-22T08:50:45.300Z,,,,moe_past_page,de-la-salle
+De La Salle School,2025,2A,105,11,False,0,0,,,2026-01-22T08:50:54.583Z,,,,moe_past_page,de-la-salle
+De La Salle School,2025,2B,51,12,False,0,0,,,2026-01-22T08:51:04.846Z,,,,moe_past_page,de-la-salle
+De La Salle School,2025,2C,143,114,False,0,0,,,2026-01-22T08:51:13.827Z,,,,moe_past_page,de-la-salle
+De La Salle School,2025,2CS,29,47,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 2km of the school.,,2026-01-22T08:52:25.896Z,SC,<2km,,moe_past_page,de-la-salle
+De La Salle School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:34.665Z,,,,moe_past_page,de-la-salle
+East Spring Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:45.340Z,,,,moe_past_page,east-spring
+East Spring Primary School,2025,2A,127,22,False,0,0,,,2026-01-22T08:50:54.641Z,,,,moe_past_page,east-spring
+East Spring Primary School,2025,2B,55,0,False,0,0,,,2026-01-22T08:51:04.885Z,,,,moe_past_page,east-spring
+East Spring Primary School,2025,2C,165,55,False,0,0,,,2026-01-22T08:51:13.867Z,,,,moe_past_page,east-spring
+East Spring Primary School,2025,2CS,111,18,False,0,0,,,2026-01-22T08:52:25.985Z,,,,moe_past_page,east-spring
+East Spring Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:34.751Z,,,,moe_past_page,east-spring
+Edgefield Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:45.379Z,,,,moe_past_page,edgefield
+Edgefield Primary School,2025,2A,122,5,False,0,0,,,2026-01-22T08:50:54.737Z,,,,moe_past_page,edgefield
+Edgefield Primary School,2025,2B,59,0,False,0,0,,,2026-01-22T08:51:04.925Z,,,,moe_past_page,edgefield
+Edgefield Primary School,2025,2C,178,26,False,0,0,,,2026-01-22T08:51:13.908Z,,,,moe_past_page,edgefield
+Edgefield Primary School,2025,2CS,152,39,False,0,0,,,2026-01-22T08:52:26.044Z,,,,moe_past_page,edgefield
+Edgefield Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:34.818Z,,,,moe_past_page,edgefield
+Elias Park Primary School,2025,1,100,0,,0,0,,,2026-01-22T08:50:45.419Z,,,,moe_past_page,elias-park
+Elias Park Primary School,2025,2A,27,21,False,0,0,,,2026-01-22T08:50:54.795Z,,,,moe_past_page,elias-park
+Elias Park Primary School,2025,2B,22,0,False,0,0,,,2026-01-22T08:51:04.966Z,,,,moe_past_page,elias-park
+Elias Park Primary School,2025,2C,66,115,True,66,101,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:13.969Z,SC,<1km,0.6534653465346535,moe_past_page,elias-park
+Elias Park Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:26.091Z,,,,moe_past_page,elias-park
+Elias Park Primary School,2025,TOTAL,160,0,,0,0,,,2026-01-22T08:50:34.889Z,,,,moe_past_page,elias-park
+Endeavour Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:45.459Z,,,,moe_past_page,endeavour
+Endeavour Primary School,2025,2A,119,5,False,0,0,,,2026-01-22T08:50:54.919Z,,,,moe_past_page,endeavour
+Endeavour Primary School,2025,2B,58,0,False,0,0,,,2026-01-22T08:51:05.006Z,,,,moe_past_page,endeavour
+Endeavour Primary School,2025,2C,174,68,False,0,0,,,2026-01-22T08:51:14.011Z,,,,moe_past_page,endeavour
+Endeavour Primary School,2025,2CS,106,66,False,0,0,,,2026-01-22T08:52:26.167Z,,,,moe_past_page,endeavour
+Endeavour Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:34.963Z,,,,moe_past_page,endeavour
+Evergreen Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:45.497Z,,,,moe_past_page,evergreen
+Evergreen Primary School,2025,2A,46,6,False,0,0,,,2026-01-22T08:50:55.066Z,,,,moe_past_page,evergreen
+Evergreen Primary School,2025,2B,33,0,False,0,0,,,2026-01-22T08:51:05.067Z,,,,moe_past_page,evergreen
+Evergreen Primary School,2025,2C,100,68,False,0,0,,,2026-01-22T08:51:14.052Z,,,,moe_past_page,evergreen
+Evergreen Primary School,2025,2CS,32,26,False,0,0,,,2026-01-22T08:52:26.219Z,,,,moe_past_page,evergreen
+Evergreen Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:35.013Z,,,,moe_past_page,evergreen
+Fairfield Methodist School (Primary),2025,1,210,0,,0,0,,,2026-01-22T08:50:45.537Z,,,,moe_past_page,fairfield-methodist
+Fairfield Methodist School (Primary),2025,2A,97,103,True,41,46,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:55.122Z,SC,>2km,0.8913043478260869,moe_past_page,fairfield-methodist
+Fairfield Methodist School (Primary),2025,2B,20,30,True,20,21,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:05.132Z,SC,<1km,0.9523809523809523,moe_past_page,fairfield-methodist
+Fairfield Methodist School (Primary),2025,2C,42,70,True,42,47,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:14.092Z,SC,<1km,0.8936170212765957,moe_past_page,fairfield-methodist
+Fairfield Methodist School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:26.517Z,,,,moe_past_page,fairfield-methodist
+Fairfield Methodist School (Primary),2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:35.065Z,,,,moe_past_page,fairfield-methodist
+Farrer Park Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:45.579Z,,,,moe_past_page,farrer-park
+Farrer Park Primary School,2025,2A,81,13,False,0,0,,,2026-01-22T08:50:55.215Z,,,,moe_past_page,farrer-park
+Farrer Park Primary School,2025,2B,43,0,False,0,0,,,2026-01-22T08:51:05.196Z,,,,moe_past_page,farrer-park
+Farrer Park Primary School,2025,2C,129,24,False,0,0,,,2026-01-22T08:51:14.133Z,,,,moe_past_page,farrer-park
+Farrer Park Primary School,2025,2CS,105,65,False,0,0,,,2026-01-22T08:52:26.570Z,,,,moe_past_page,farrer-park
+Farrer Park Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:35.111Z,,,,moe_past_page,farrer-park
+Fengshan Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:45.618Z,,,,moe_past_page,fengshan
+Fengshan Primary School,2025,2A,58,51,False,0,0,,,2026-01-22T08:50:55.269Z,,,,moe_past_page,fengshan
+Fengshan Primary School,2025,2B,23,0,False,0,0,,,2026-01-22T08:51:05.259Z,,,,moe_past_page,fengshan
+Fengshan Primary School,2025,2C,69,93,True,9,15,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:16.497Z,SC,1-2km,0.6,moe_past_page,fengshan
+Fengshan Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:26.612Z,,,,moe_past_page,fengshan
+Fengshan Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:35.158Z,,,,moe_past_page,fengshan
+Fern Green Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:45.659Z,,,,moe_past_page,fern-green
+Fern Green Primary School,2025,2A,125,32,False,0,0,,,2026-01-22T08:50:55.321Z,,,,moe_past_page,fern-green
+Fern Green Primary School,2025,2B,51,0,False,0,0,,,2026-01-22T08:51:05.299Z,,,,moe_past_page,fern-green
+Fern Green Primary School,2025,2C,153,85,False,0,0,,,2026-01-22T08:52:16.617Z,,,,moe_past_page,fern-green
+Fern Green Primary School,2025,2CS,68,40,False,0,0,,,2026-01-22T08:52:26.654Z,,,,moe_past_page,fern-green
+Fern Green Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:35.245Z,,,,moe_past_page,fern-green
+Fernvale Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:45.699Z,,,,moe_past_page,fernvale
+Fernvale Primary School,2025,2A,117,20,False,0,0,,,2026-01-22T08:50:55.442Z,,,,moe_past_page,fernvale
+Fernvale Primary School,2025,2B,52,1,False,0,0,,,2026-01-22T08:51:05.343Z,,,,moe_past_page,fernvale
+Fernvale Primary School,2025,2C,156,72,False,0,0,,,2026-01-22T08:52:16.698Z,,,,moe_past_page,fernvale
+Fernvale Primary School,2025,2CS,85,38,False,0,0,,,2026-01-22T08:52:26.741Z,,,,moe_past_page,fernvale
+Fernvale Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:35.314Z,,,,moe_past_page,fernvale
+First Toa Payoh Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:45.737Z,,,,moe_past_page,first-toa-payoh
+First Toa Payoh Primary School,2025,2A,98,8,False,0,0,,,2026-01-22T08:50:55.493Z,,,,moe_past_page,first-toa-payoh
+First Toa Payoh Primary School,2025,2B,50,0,False,0,0,,,2026-01-22T08:51:05.561Z,,,,moe_past_page,first-toa-payoh
+First Toa Payoh Primary School,2025,2C,151,10,False,0,0,,,2026-01-22T08:52:16.744Z,,,,moe_past_page,first-toa-payoh
+First Toa Payoh Primary School,2025,2CS,141,32,False,0,0,,,2026-01-22T08:52:26.782Z,,,,moe_past_page,first-toa-payoh
+First Toa Payoh Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:35.358Z,,,,moe_past_page,first-toa-payoh
+Frontier Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:45.776Z,,,,moe_past_page,frontier
+Frontier Primary School,2025,2A,66,78,True,66,68,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:50:55.563Z,SC,<1km,0.9705882352941176,moe_past_page,frontier
+Frontier Primary School,2025,2B,20,23,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 2km of the school.,,2026-01-22T08:51:05.608Z,SC,<2km,,moe_past_page,frontier
+Frontier Primary School,2025,2C,40,66,True,40,53,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:16.794Z,SC,<1km,0.7547169811320755,moe_past_page,frontier
+Frontier Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:26.823Z,,,,moe_past_page,frontier
+Frontier Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:35.401Z,,,,moe_past_page,frontier
+Fuchun Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:45.817Z,,,,moe_past_page,fuchun
+Fuchun Primary School,2025,2A,51,17,False,0,0,,,2026-01-22T08:50:55.619Z,,,,moe_past_page,fuchun
+Fuchun Primary School,2025,2B,31,0,False,0,0,,,2026-01-22T08:51:05.651Z,,,,moe_past_page,fuchun
+Fuchun Primary School,2025,2C,94,47,False,0,0,,,2026-01-22T08:52:16.896Z,,,,moe_past_page,fuchun
+Fuchun Primary School,2025,2CS,48,3,False,0,0,,,2026-01-22T08:52:26.863Z,,,,moe_past_page,fuchun
+Fuchun Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:35.621Z,,,,moe_past_page,fuchun
+Fuhua Primary School,2025,1,160,0,,0,0,,,2026-01-22T08:50:45.879Z,,,,moe_past_page,fuhua
+Fuhua Primary School,2025,2A,85,28,False,0,0,,,2026-01-22T08:50:55.691Z,,,,moe_past_page,fuhua
+Fuhua Primary School,2025,2B,39,0,False,0,0,,,2026-01-22T08:51:05.691Z,,,,moe_past_page,fuhua
+Fuhua Primary School,2025,2C,119,31,False,0,0,,,2026-01-22T08:52:17.002Z,,,,moe_past_page,fuhua
+Fuhua Primary School,2025,2CS,88,22,False,0,0,,,2026-01-22T08:52:26.905Z,,,,moe_past_page,fuhua
+Fuhua Primary School,2025,TOTAL,220,0,,0,0,,,2026-01-22T08:50:35.722Z,,,,moe_past_page,fuhua
+Gan Eng Seng Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:45.922Z,,,,moe_past_page,gan-eng-seng
+Gan Eng Seng Primary School,2025,2A,62,7,False,0,0,,,2026-01-22T08:50:55.737Z,,,,moe_past_page,gan-eng-seng
+Gan Eng Seng Primary School,2025,2B,39,0,False,0,0,,,2026-01-22T08:51:05.751Z,,,,moe_past_page,gan-eng-seng
+Gan Eng Seng Primary School,2025,2C,116,17,False,0,0,,,2026-01-22T08:52:17.054Z,,,,moe_past_page,gan-eng-seng
+Gan Eng Seng Primary School,2025,2CS,100,8,False,0,0,,,2026-01-22T08:52:26.960Z,,,,moe_past_page,gan-eng-seng
+Gan Eng Seng Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:35.807Z,,,,moe_past_page,gan-eng-seng
+Geylang Methodist School (Primary),2025,1,210,0,,0,0,,,2026-01-22T08:50:45.961Z,,,,moe_past_page,geylang-methodist
+Geylang Methodist School (Primary),2025,2A,113,31,False,0,0,,,2026-01-22T08:50:55.783Z,,,,moe_past_page,geylang-methodist
+Geylang Methodist School (Primary),2025,2B,47,4,False,0,0,,,2026-01-22T08:51:05.843Z,,,,moe_past_page,geylang-methodist
+Geylang Methodist School (Primary),2025,2C,138,138,False,0,0,,,2026-01-22T08:52:17.101Z,,,,moe_past_page,geylang-methodist
+Geylang Methodist School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.023Z,,,,moe_past_page,geylang-methodist
+Geylang Methodist School (Primary),2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:35.903Z,,,,moe_past_page,geylang-methodist
+Gongshang Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:45.999Z,,,,moe_past_page,gongshang
+Gongshang Primary School,2025,2A,67,203,True,67,124,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:50:55.835Z,SC,<1km,0.5403225806451613,moe_past_page,gongshang
+Gongshang Primary School,2025,2B,20,17,False,0,0,,,2026-01-22T08:51:05.889Z,,,,moe_past_page,gongshang
+Gongshang Primary School,2025,2C,44,117,True,44,106,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:17.148Z,SC,<1km,0.41509433962264153,moe_past_page,gongshang
+Gongshang Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.091Z,,,,moe_past_page,gongshang
+Gongshang Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:35.975Z,,,,moe_past_page,gongshang
+Greendale Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:46.039Z,,,,moe_past_page,greendale
+Greendale Primary School,2025,2A,86,18,False,0,0,,,2026-01-22T08:50:55.884Z,,,,moe_past_page,greendale
+Greendale Primary School,2025,2B,43,0,False,0,0,,,2026-01-22T08:51:05.930Z,,,,moe_past_page,greendale
+Greendale Primary School,2025,2C,128,24,False,0,0,,,2026-01-22T08:52:17.192Z,,,,moe_past_page,greendale
+Greendale Primary School,2025,2CS,104,31,False,0,0,,,2026-01-22T08:52:27.149Z,,,,moe_past_page,greendale
+Greendale Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:36.028Z,,,,moe_past_page,greendale
+Greenridge Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:46.077Z,,,,moe_past_page,greenridge
+Greenridge Primary School,2025,2A,41,14,False,0,0,,,2026-01-22T08:50:55.936Z,,,,moe_past_page,greenridge
+Greenridge Primary School,2025,2B,29,1,False,0,0,,,2026-01-22T08:51:05.971Z,,,,moe_past_page,greenridge
+Greenridge Primary School,2025,2C,87,27,False,0,0,,,2026-01-22T08:52:17.236Z,,,,moe_past_page,greenridge
+Greenridge Primary School,2025,2CS,60,5,False,0,0,,,2026-01-22T08:52:27.202Z,,,,moe_past_page,greenridge
+Greenridge Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:36.074Z,,,,moe_past_page,greenridge
+Greenwood Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:46.116Z,,,,moe_past_page,greenwood
+Greenwood Primary School,2025,2A,41,10,False,0,0,,,2026-01-22T08:50:55.984Z,,,,moe_past_page,greenwood
+Greenwood Primary School,2025,2B,30,0,False,0,0,,,2026-01-22T08:51:06.011Z,,,,moe_past_page,greenwood
+Greenwood Primary School,2025,2C,91,75,False,0,0,,,2026-01-22T08:52:17.281Z,,,,moe_past_page,greenwood
+Greenwood Primary School,2025,2CS,16,22,False,0,0,No balloting was conducted. Places were offered to all Singapore Citizen children.,,2026-01-22T08:52:27.280Z,SC,,,moe_past_page,greenwood
+Greenwood Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:36.120Z,,,,moe_past_page,greenwood
+Haig Girls' School,2025,1,130,0,,0,0,,,2026-01-22T08:50:46.155Z,,,,moe_past_page,haig-girls
+Haig Girls' School,2025,2A,79,23,False,0,0,,,2026-01-22T08:50:56.034Z,,,,moe_past_page,haig-girls
+Haig Girls' School,2025,2B,39,20,False,0,0,,,2026-01-22T08:51:06.050Z,,,,moe_past_page,haig-girls
+Haig Girls' School,2025,2C,98,83,False,0,0,,,2026-01-22T08:52:17.323Z,,,,moe_past_page,haig-girls
+Haig Girls' School,2025,2CS,15,29,True,9,16,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:27.327Z,SC,1-2km,0.5625,moe_past_page,haig-girls
+Haig Girls' School,2025,TOTAL,190,0,,0,0,,,2026-01-22T08:50:36.188Z,,,,moe_past_page,haig-girls
+Henry Park Primary School,2025,1,240,0,,0,0,,,2026-01-22T08:50:46.195Z,,,,moe_past_page,henry-park
+Henry Park Primary School,2025,2A,131,99,False,0,0,,,2026-01-22T08:50:56.083Z,,,,moe_past_page,henry-park
+Henry Park Primary School,2025,2B,31,31,False,0,0,,,2026-01-22T08:51:06.090Z,,,,moe_past_page,henry-park
+Henry Park Primary School,2025,2C,63,93,True,63,76,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:17.365Z,SC,<1km,0.8289473684210527,moe_past_page,henry-park
+Henry Park Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.373Z,,,,moe_past_page,henry-park
+Henry Park Primary School,2025,TOTAL,300,0,,0,0,,,2026-01-22T08:50:36.424Z,,,,moe_past_page,henry-park
+Holy Innocents' Primary School,2025,1,210,0,,0,0,,,2026-01-22T08:50:46.309Z,,,,moe_past_page,holy-innocents
+Holy Innocents' Primary School,2025,2A,107,102,False,0,0,,,2026-01-22T08:50:56.133Z,,,,moe_past_page,holy-innocents
+Holy Innocents' Primary School,2025,2B,22,44,True,22,36,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:06.173Z,SC,<1km,0.6111111111111112,moe_past_page,holy-innocents
+Holy Innocents' Primary School,2025,2C,45,110,True,45,96,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:17.407Z,SC,<1km,0.46875,moe_past_page,holy-innocents
+Holy Innocents' Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.416Z,,,,moe_past_page,holy-innocents
+Holy Innocents' Primary School,2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:36.476Z,,,,moe_past_page,holy-innocents
+Hong Wen School,2025,1,150,0,,0,0,,,2026-01-22T08:50:46.352Z,,,,moe_past_page,hong-wen
+Hong Wen School,2025,2A,62,38,False,0,0,,,2026-01-22T08:50:56.183Z,,,,moe_past_page,hong-wen
+Hong Wen School,2025,2B,28,23,False,0,0,,,2026-01-22T08:51:06.241Z,,,,moe_past_page,hong-wen
+Hong Wen School,2025,2C,62,153,True,62,137,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:17.450Z,SC,<1km,0.45255474452554745,moe_past_page,hong-wen
+Hong Wen School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.460Z,,,,moe_past_page,hong-wen
+Hong Wen School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:36.514Z,,,,moe_past_page,hong-wen
+Horizon Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:46.404Z,,,,moe_past_page,horizon
+Horizon Primary School,2025,2A,86,87,True,6,7,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:50:56.233Z,PR,<1km,0.8571428571428571,moe_past_page,horizon
+Horizon Primary School,2025,2B,20,11,False,0,0,,,2026-01-22T08:51:06.281Z,,,,moe_past_page,horizon
+Horizon Primary School,2025,2C,50,79,True,50,74,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:17.538Z,SC,<1km,0.6756756756756757,moe_past_page,horizon
+Horizon Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.505Z,,,,moe_past_page,horizon
+Horizon Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:36.554Z,,,,moe_past_page,horizon
+Hougang Primary School,2025,1,130,0,,0,0,,,2026-01-22T08:50:46.447Z,,,,moe_past_page,hougang
+Hougang Primary School,2025,2A,66,13,False,0,0,,,2026-01-22T08:50:56.286Z,,,,moe_past_page,hougang
+Hougang Primary School,2025,2B,38,16,False,0,0,,,2026-01-22T08:51:06.325Z,,,,moe_past_page,hougang
+Hougang Primary School,2025,2C,98,115,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:17.586Z,SC,<1km,,moe_past_page,hougang
+Hougang Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.550Z,,,,moe_past_page,hougang
+Hougang Primary School,2025,TOTAL,190,0,,0,0,,,2026-01-22T08:50:36.593Z,,,,moe_past_page,hougang
+Huamin Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:46.485Z,,,,moe_past_page,huamin
+Huamin Primary School,2025,2A,67,83,True,67,76,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:50:56.342Z,SC,<1km,0.881578947368421,moe_past_page,huamin
+Huamin Primary School,2025,2B,20,2,False,0,0,,,2026-01-22T08:51:06.370Z,,,,moe_past_page,huamin
+Huamin Primary School,2025,2C,58,86,True,58,73,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:17.633Z,SC,<1km,0.7945205479452054,moe_past_page,huamin
+Huamin Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.598Z,,,,moe_past_page,huamin
+Huamin Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:36.634Z,,,,moe_past_page,huamin
+Innova Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:46.527Z,,,,moe_past_page,innova
+Innova Primary School,2025,2A,59,10,False,0,0,,,2026-01-22T08:50:56.548Z,,,,moe_past_page,innova
+Innova Primary School,2025,2B,36,4,False,0,0,,,2026-01-22T08:51:06.410Z,,,,moe_past_page,innova
+Innova Primary School,2025,2C,105,77,False,0,0,,,2026-01-22T08:52:17.678Z,,,,moe_past_page,innova
+Innova Primary School,2025,2CS,28,8,False,0,0,,,2026-01-22T08:52:27.642Z,,,,moe_past_page,innova
+Innova Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:36.675Z,,,,moe_past_page,innova
+Jiemin Primary School,2025,1,130,0,,0,0,,,2026-01-22T08:50:46.591Z,,,,moe_past_page,jiemin
+Jiemin Primary School,2025,2A,55,14,False,0,0,,,2026-01-22T08:50:56.629Z,,,,moe_past_page,jiemin
+Jiemin Primary School,2025,2B,34,0,False,0,0,,,2026-01-22T08:51:06.452Z,,,,moe_past_page,jiemin
+Jiemin Primary School,2025,2C,101,38,False,0,0,,,2026-01-22T08:52:17.775Z,,,,moe_past_page,jiemin
+Jiemin Primary School,2025,2CS,63,23,False,0,0,,,2026-01-22T08:52:27.685Z,,,,moe_past_page,jiemin
+Jiemin Primary School,2025,TOTAL,190,0,,0,0,,,2026-01-22T08:50:36.718Z,,,,moe_past_page,jiemin
+Jing Shan Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:46.656Z,,,,moe_past_page,jing-shan
+Jing Shan Primary School,2025,2A,46,48,True,1,3,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:50:56.708Z,PR,<1km,0.3333333333333333,moe_past_page,jing-shan
+Jing Shan Primary School,2025,2B,20,0,False,0,0,,,2026-01-22T08:51:06.491Z,,,,moe_past_page,jing-shan
+Jing Shan Primary School,2025,2C,60,50,False,0,0,,,2026-01-22T08:52:17.827Z,,,,moe_past_page,jing-shan
+Jing Shan Primary School,2025,2CS,10,9,False,0,0,,,2026-01-22T08:52:27.780Z,,,,moe_past_page,jing-shan
+Jing Shan Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:36.760Z,,,,moe_past_page,jing-shan
+Junyuan Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:46.723Z,,,,moe_past_page,junyuan
+Junyuan Primary School,2025,2A,120,96,False,0,0,,,2026-01-22T08:50:56.767Z,,,,moe_past_page,junyuan
+Junyuan Primary School,2025,2B,28,0,False,0,0,,,2026-01-22T08:51:06.530Z,,,,moe_past_page,junyuan
+Junyuan Primary School,2025,2C,85,91,True,1,4,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:52:17.873Z,PR,<1km,0.25,moe_past_page,junyuan
+Junyuan Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:27.924Z,,,,moe_past_page,junyuan
+Junyuan Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:36.803Z,,,,moe_past_page,junyuan
+Jurong Primary School,2025,1,160,0,,0,0,,,2026-01-22T08:50:46.768Z,,,,moe_past_page,jurong
+Jurong Primary School,2025,2A,82,21,False,0,0,,,2026-01-22T08:50:56.816Z,,,,moe_past_page,jurong
+Jurong Primary School,2025,2B,40,0,False,0,0,,,2026-01-22T08:51:06.569Z,,,,moe_past_page,jurong
+Jurong Primary School,2025,2C,121,48,False,0,0,,,2026-01-22T08:52:17.917Z,,,,moe_past_page,jurong
+Jurong Primary School,2025,2CS,73,39,False,0,0,,,2026-01-22T08:52:28.013Z,,,,moe_past_page,jurong
+Jurong Primary School,2025,TOTAL,220,0,,0,0,,,2026-01-22T08:50:37.020Z,,,,moe_past_page,jurong
+Jurong West Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:46.810Z,,,,moe_past_page,jurong-west
+Jurong West Primary School,2025,2A,48,59,True,1,3,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:56.886Z,SC,>2km,0.3333333333333333,moe_past_page,jurong-west
+Jurong West Primary School,2025,2B,20,1,False,0,0,,,2026-01-22T08:51:06.609Z,,,,moe_past_page,jurong-west
+Jurong West Primary School,2025,2C,59,77,True,5,21,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:52:18.093Z,PR,<1km,0.23809523809523808,moe_past_page,jurong-west
+Jurong West Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:28.063Z,,,,moe_past_page,jurong-west
+Jurong West Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:37.065Z,,,,moe_past_page,jurong-west
+Keming Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:46.874Z,,,,moe_past_page,keming
+Keming Primary School,2025,2A,96,58,False,0,0,,,2026-01-22T08:50:56.933Z,,,,moe_past_page,keming
+Keming Primary School,2025,2B,33,21,False,0,0,,,2026-01-22T08:51:06.649Z,,,,moe_past_page,keming
+Keming Primary School,2025,2C,77,125,True,77,110,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:18.166Z,SC,<1km,0.7,moe_past_page,keming
+Keming Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:28.108Z,,,,moe_past_page,keming
+Keming Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:37.107Z,,,,moe_past_page,keming
+Kheng Cheng School,2025,1,180,0,,0,0,,,2026-01-22T08:50:46.920Z,,,,moe_past_page,kheng-cheng
+Kheng Cheng School,2025,2A,113,12,False,0,0,,,2026-01-22T08:50:56.975Z,,,,moe_past_page,kheng-cheng
+Kheng Cheng School,2025,2B,54,1,False,0,0,,,2026-01-22T08:51:06.690Z,,,,moe_past_page,kheng-cheng
+Kheng Cheng School,2025,2C,162,173,True,10,17,Conducted for: Permanent Resident children residing between 1km and 2km of the school.,,2026-01-22T08:52:18.218Z,PR,1-2km,0.5882352941176471,moe_past_page,kheng-cheng
+Kheng Cheng School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:28.152Z,,,,moe_past_page,kheng-cheng
+Kheng Cheng School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:37.168Z,,,,moe_past_page,kheng-cheng
+Kong Hwa School,2025,1,210,0,,0,0,,,2026-01-22T08:50:46.958Z,,,,moe_past_page,kong-hwa
+Kong Hwa School,2025,2A,97,84,False,0,0,,,2026-01-22T08:50:57.062Z,,,,moe_past_page,kong-hwa
+Kong Hwa School,2025,2B,24,49,True,24,44,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:06.730Z,SC,<1km,0.5454545454545454,moe_past_page,kong-hwa
+Kong Hwa School,2025,2C,49,118,True,49,112,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:18.265Z,SC,<1km,0.4375,moe_past_page,kong-hwa
+Kong Hwa School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:28.203Z,,,,moe_past_page,kong-hwa
+Kong Hwa School,2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:37.210Z,,,,moe_past_page,kong-hwa
+Kuo Chuan Presbyterian Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:46.998Z,,,,moe_past_page,kuo-chuan-presbyterian
+Kuo Chuan Presbyterian Primary School,2025,2A,78,50,False,0,0,,,2026-01-22T08:50:57.132Z,,,,moe_past_page,kuo-chuan-presbyterian
+Kuo Chuan Presbyterian Primary School,2025,2B,30,32,False,0,0,No balloting was conducted. Places were offered to all Singapore Citizen children.,,2026-01-22T08:51:06.774Z,SC,,,moe_past_page,kuo-chuan-presbyterian
+Kuo Chuan Presbyterian Primary School,2025,2C,59,113,True,59,94,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:18.310Z,SC,<1km,0.6276595744680851,moe_past_page,kuo-chuan-presbyterian
+Kuo Chuan Presbyterian Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:28.291Z,,,,moe_past_page,kuo-chuan-presbyterian
+Kuo Chuan Presbyterian Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:37.249Z,,,,moe_past_page,kuo-chuan-presbyterian
+Lakeside Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:47.038Z,,,,moe_past_page,lakeside
+Lakeside Primary School,2025,2A,92,21,False,0,0,,,2026-01-22T08:50:57.197Z,,,,moe_past_page,lakeside
+Lakeside Primary School,2025,2B,44,1,False,0,0,,,2026-01-22T08:51:06.820Z,,,,moe_past_page,lakeside
+Lakeside Primary School,2025,2C,130,97,False,0,0,,,2026-01-22T08:52:18.356Z,,,,moe_past_page,lakeside
+Lakeside Primary School,2025,2CS,33,42,True,5,10,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:28.341Z,SC,1-2km,0.5,moe_past_page,lakeside
+Lakeside Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:37.289Z,,,,moe_past_page,lakeside
+Lianhua Primary School,2025,1,260,0,,0,0,,,2026-01-22T08:50:47.076Z,,,,moe_past_page,lianhua
+Lianhua Primary School,2025,2A,197,15,False,0,0,,,2026-01-22T08:50:57.239Z,,,,moe_past_page,lianhua
+Lianhua Primary School,2025,2B,81,0,False,0,0,,,2026-01-22T08:51:06.915Z,,,,moe_past_page,lianhua
+Lianhua Primary School,2025,2C,242,26,False,0,0,,,2026-01-22T08:52:18.402Z,,,,moe_past_page,lianhua
+Lianhua Primary School,2025,2CS,216,42,False,0,0,,,2026-01-22T08:52:28.409Z,,,,moe_past_page,lianhua
+Lianhua Primary School,2025,TOTAL,320,0,,0,0,,,2026-01-22T08:50:37.331Z,,,,moe_past_page,lianhua
+Maha Bodhi School,2025,1,270,0,,0,0,,,2026-01-22T08:50:47.115Z,,,,moe_past_page,maha-bodhi
+Maha Bodhi School,2025,2A,131,121,False,0,0,,,2026-01-22T08:50:57.280Z,,,,moe_past_page,maha-bodhi
+Maha Bodhi School,2025,2B,23,46,True,3,19,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:07.030Z,SC,1-2km,0.15789473684210525,moe_past_page,maha-bodhi
+Maha Bodhi School,2025,2C,49,125,True,49,98,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:18.451Z,SC,<1km,0.5,moe_past_page,maha-bodhi
+Maha Bodhi School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:28.449Z,,,,moe_past_page,maha-bodhi
+Maha Bodhi School,2025,TOTAL,330,0,,0,0,,,2026-01-22T08:50:37.379Z,,,,moe_past_page,maha-bodhi
+Maris Stella High School (Primary),2025,1,210,0,,0,0,,,2026-01-22T08:50:47.154Z,,,,moe_past_page,maris-stella-high
+Maris Stella High School (Primary),2025,2A,132,100,False,0,0,,,2026-01-22T08:50:57.320Z,,,,moe_past_page,maris-stella-high
+Maris Stella High School (Primary),2025,2B,31,53,True,31,44,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:07.070Z,SC,<1km,0.7045454545454546,moe_past_page,maris-stella-high
+Maris Stella High School (Primary),2025,2C,62,124,True,62,115,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:18.499Z,SC,<1km,0.5391304347826087,moe_past_page,maris-stella-high
+Maris Stella High School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.120Z,,,,moe_past_page,maris-stella-high
+Maris Stella High School (Primary),2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:37.443Z,,,,moe_past_page,maris-stella-high
+Marsiling Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:47.193Z,,,,moe_past_page,marsiling
+Marsiling Primary School,2025,2A,54,10,False,0,0,,,2026-01-22T08:50:57.362Z,,,,moe_past_page,marsiling
+Marsiling Primary School,2025,2B,35,0,False,0,0,,,2026-01-22T08:51:07.109Z,,,,moe_past_page,marsiling
+Marsiling Primary School,2025,2C,104,99,False,0,0,,,2026-01-22T08:52:18.547Z,,,,moe_past_page,marsiling
+Marsiling Primary School,2025,2CS,5,8,True,1,3,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:51:58.167Z,SC,>2km,0.3333333333333333,moe_past_page,marsiling
+Marsiling Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:37.496Z,,,,moe_past_page,marsiling
+Marymount Convent School,2025,1,180,0,,0,0,,,2026-01-22T08:50:47.232Z,,,,moe_past_page,marymount-convent
+Marymount Convent School,2025,2A,156,7,False,0,0,,,2026-01-22T08:50:57.405Z,,,,moe_past_page,marymount-convent
+Marymount Convent School,2025,2B,70,3,False,0,0,,,2026-01-22T08:51:07.149Z,,,,moe_past_page,marymount-convent
+Marymount Convent School,2025,2C,206,55,False,0,0,,,2026-01-22T08:52:18.597Z,,,,moe_past_page,marymount-convent
+Marymount Convent School,2025,2CS,151,138,False,0,0,,,2026-01-22T08:51:58.209Z,,,,moe_past_page,marymount-convent
+Marymount Convent School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:37.538Z,,,,moe_past_page,marymount-convent
+Mayflower Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:47.293Z,,,,moe_past_page,mayflower
+Mayflower Primary School,2025,2A,56,25,False,0,0,,,2026-01-22T08:50:57.447Z,,,,moe_past_page,mayflower
+Mayflower Primary School,2025,2B,30,0,False,0,0,,,2026-01-22T08:51:07.190Z,,,,moe_past_page,mayflower
+Mayflower Primary School,2025,2C,91,26,False,0,0,,,2026-01-22T08:52:18.724Z,,,,moe_past_page,mayflower
+Mayflower Primary School,2025,2CS,66,37,False,0,0,,,2026-01-22T08:51:58.251Z,,,,moe_past_page,mayflower
+Mayflower Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:37.579Z,,,,moe_past_page,mayflower
+Mee Toh School,2025,1,240,0,,0,0,,,2026-01-22T08:50:47.332Z,,,,moe_past_page,mee-toh
+Mee Toh School,2025,2A,124,28,False,0,0,,,2026-01-22T08:50:57.488Z,,,,moe_past_page,mee-toh
+Mee Toh School,2025,2B,52,37,False,0,0,,,2026-01-22T08:51:07.230Z,,,,moe_past_page,mee-toh
+Mee Toh School,2025,2C,119,153,True,119,142,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:18.799Z,SC,<1km,0.8380281690140845,moe_past_page,mee-toh
+Mee Toh School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.297Z,,,,moe_past_page,mee-toh
+Mee Toh School,2025,TOTAL,300,0,,0,0,,,2026-01-22T08:50:37.620Z,,,,moe_past_page,mee-toh
+Meridian Primary School,2025,1,160,0,,0,0,,,2026-01-22T08:50:47.375Z,,,,moe_past_page,meridian
+Meridian Primary School,2025,2A,113,29,False,0,0,,,2026-01-22T08:50:57.530Z,,,,moe_past_page,meridian
+Meridian Primary School,2025,2B,48,0,False,0,0,,,2026-01-22T08:51:07.268Z,,,,moe_past_page,meridian
+Meridian Primary School,2025,2C,146,29,False,0,0,,,2026-01-22T08:52:18.849Z,,,,moe_past_page,meridian
+Meridian Primary School,2025,2CS,117,12,False,0,0,,,2026-01-22T08:51:58.341Z,,,,moe_past_page,meridian
+Meridian Primary School,2025,TOTAL,220,0,,0,0,,,2026-01-22T08:50:37.661Z,,,,moe_past_page,meridian
+Methodist Girls' School (Primary),2025,1,150,0,,0,0,,,2026-01-22T08:50:47.422Z,,,,moe_past_page,methodist-girls
+Methodist Girls' School (Primary),2025,2A,95,88,False,0,0,,,2026-01-22T08:50:57.572Z,,,,moe_past_page,methodist-girls
+Methodist Girls' School (Primary),2025,2B,22,54,True,22,35,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:07.307Z,SC,<1km,0.6285714285714286,moe_past_page,methodist-girls
+Methodist Girls' School (Primary),2025,2C,45,78,True,45,54,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:18.892Z,SC,<1km,0.8333333333333334,moe_past_page,methodist-girls
+Methodist Girls' School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.383Z,,,,moe_past_page,methodist-girls
+Methodist Girls' School (Primary),2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:37.700Z,,,,moe_past_page,methodist-girls
+Montfort Junior School,2025,1,90,0,,0,0,,,2026-01-22T08:50:47.482Z,,,,moe_past_page,montfort-junior
+Montfort Junior School,2025,2A,68,6,False,0,0,,,2026-01-22T08:50:57.616Z,,,,moe_past_page,montfort-junior
+Montfort Junior School,2025,2B,41,5,False,0,0,,,2026-01-22T08:51:07.347Z,,,,moe_past_page,montfort-junior
+Montfort Junior School,2025,2C,118,11,False,0,0,,,2026-01-22T08:52:18.933Z,,,,moe_past_page,montfort-junior
+Montfort Junior School,2025,2CS,107,26,False,0,0,,,2026-01-22T08:51:58.426Z,,,,moe_past_page,montfort-junior
+Montfort Junior School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:37.740Z,,,,moe_past_page,montfort-junior
+Nan Chiau Primary School,2025,1,240,0,,0,0,,,2026-01-22T08:50:47.525Z,,,,moe_past_page,nan-chiau
+Nan Chiau Primary School,2025,2A,105,38,False,0,0,,,2026-01-22T08:50:57.660Z,,,,moe_past_page,nan-chiau
+Nan Chiau Primary School,2025,2B,42,102,True,42,99,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:07.412Z,SC,<1km,0.42424242424242425,moe_past_page,nan-chiau
+Nan Chiau Primary School,2025,2C,85,269,True,85,259,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:18.977Z,SC,<1km,0.3281853281853282,moe_past_page,nan-chiau
+Nan Chiau Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.469Z,,,,moe_past_page,nan-chiau
+Nan Chiau Primary School,2025,TOTAL,300,0,,0,0,,,2026-01-22T08:50:37.782Z,,,,moe_past_page,nan-chiau
+Nan Hua Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:47.562Z,,,,moe_past_page,nan-hua
+Nan Hua Primary School,2025,2A,61,102,True,4,13,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:50:57.701Z,SC,1-2km,0.3076923076923077,moe_past_page,nan-hua
+Nan Hua Primary School,2025,2B,21,40,True,21,40,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:07.496Z,SC,<1km,0.525,moe_past_page,nan-hua
+Nan Hua Primary School,2025,2C,41,166,True,41,159,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:19.031Z,SC,<1km,0.2578616352201258,moe_past_page,nan-hua
+Nan Hua Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.524Z,,,,moe_past_page,nan-hua
+Nan Hua Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:37.844Z,,,,moe_past_page,nan-hua
+Nanyang Primary School,2025,1,330,0,,0,0,,,2026-01-22T08:50:47.619Z,,,,moe_past_page,nanyang
+Nanyang Primary School,2025,2A,144,177,True,31,64,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:57.809Z,SC,>2km,0.484375,moe_past_page,nanyang
+Nanyang Primary School,2025,2B,20,53,True,20,53,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:07.538Z,SC,<1km,0.37735849056603776,moe_past_page,nanyang
+Nanyang Primary School,2025,2C,42,63,True,42,60,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:19.075Z,SC,<1km,0.7,moe_past_page,nanyang
+Nanyang Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.566Z,,,,moe_past_page,nanyang
+Nanyang Primary School,2025,TOTAL,390,0,,0,0,,,2026-01-22T08:50:37.885Z,,,,moe_past_page,nanyang
+Naval Base Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:47.661Z,,,,moe_past_page,naval-base
+Naval Base Primary School,2025,2A,56,59,True,1,2,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:57.854Z,SC,>2km,0.5,moe_past_page,naval-base
+Naval Base Primary School,2025,2B,20,1,False,0,0,,,2026-01-22T08:51:07.577Z,,,,moe_past_page,naval-base
+Naval Base Primary School,2025,2C,60,64,True,2,5,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:52:19.118Z,PR,<1km,0.4,moe_past_page,naval-base
+Naval Base Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.608Z,,,,moe_past_page,naval-base
+Naval Base Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:37.926Z,,,,moe_past_page,naval-base
+New Town Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:47.840Z,,,,moe_past_page,new-town
+New Town Primary School,2025,2A,122,3,False,0,0,,,2026-01-22T08:50:57.901Z,,,,moe_past_page,new-town
+New Town Primary School,2025,2B,60,1,False,0,0,,,2026-01-22T08:51:07.617Z,,,,moe_past_page,new-town
+New Town Primary School,2025,2C,178,21,False,0,0,,,2026-01-22T08:52:19.185Z,,,,moe_past_page,new-town
+New Town Primary School,2025,2CS,157,41,False,0,0,,,2026-01-22T08:51:58.647Z,,,,moe_past_page,new-town
+New Town Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:37.965Z,,,,moe_past_page,new-town
+Ngee Ann Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:47.930Z,,,,moe_past_page,ngee-ann
+Ngee Ann Primary School,2025,2A,94,27,False,0,0,,,2026-01-22T08:50:58.022Z,,,,moe_past_page,ngee-ann
+Ngee Ann Primary School,2025,2B,42,2,False,0,0,,,2026-01-22T08:51:07.656Z,,,,moe_past_page,ngee-ann
+Ngee Ann Primary School,2025,2C,127,148,True,5,16,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:52:19.224Z,PR,<1km,0.3125,moe_past_page,ngee-ann
+Ngee Ann Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.686Z,,,,moe_past_page,ngee-ann
+Ngee Ann Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:38.004Z,,,,moe_past_page,ngee-ann
+North Spring Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:48.019Z,,,,moe_past_page,north-spring
+North Spring Primary School,2025,2A,71,11,False,0,0,,,2026-01-22T08:50:58.116Z,,,,moe_past_page,north-spring
+North Spring Primary School,2025,2B,40,0,False,0,0,,,2026-01-22T08:51:07.696Z,,,,moe_past_page,north-spring
+North Spring Primary School,2025,2C,120,41,False,0,0,,,2026-01-22T08:52:19.264Z,,,,moe_past_page,north-spring
+North Spring Primary School,2025,2CS,79,25,False,0,0,,,2026-01-22T08:51:58.772Z,,,,moe_past_page,north-spring
+North Spring Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:38.064Z,,,,moe_past_page,north-spring
+North View Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:48.068Z,,,,moe_past_page,north-view
+North View Primary School,2025,2A,71,74,False,0,0,No balloting was conducted. Places were offered to all Singapore Citizen children.,,2026-01-22T08:50:58.156Z,SC,,,moe_past_page,north-view
+North View Primary School,2025,2B,20,1,False,0,0,,,2026-01-22T08:51:07.734Z,,,,moe_past_page,north-view
+North View Primary School,2025,2C,60,109,True,60,101,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:19.305Z,SC,<1km,0.594059405940594,moe_past_page,north-view
+North View Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.820Z,,,,moe_past_page,north-view
+North View Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:38.104Z,,,,moe_past_page,north-view
+North Vista Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:48.109Z,,,,moe_past_page,north-vista
+North Vista Primary School,2025,2A,108,32,False,0,0,,,2026-01-22T08:50:58.195Z,,,,moe_past_page,north-vista
+North Vista Primary School,2025,2B,45,0,False,0,0,,,2026-01-22T08:51:07.800Z,,,,moe_past_page,north-vista
+North Vista Primary School,2025,2C,136,35,False,0,0,,,2026-01-22T08:52:19.350Z,,,,moe_past_page,north-vista
+North Vista Primary School,2025,2CS,101,34,False,0,0,,,2026-01-22T08:51:58.933Z,,,,moe_past_page,north-vista
+North Vista Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:38.145Z,,,,moe_past_page,north-vista
+Northland Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:48.150Z,,,,moe_past_page,northland
+Northland Primary School,2025,2A,70,76,True,12,18,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:58.239Z,SC,>2km,0.6666666666666666,moe_past_page,northland
+Northland Primary School,2025,2B,20,29,True,20,28,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:07.849Z,SC,<1km,0.7142857142857143,moe_past_page,northland
+Northland Primary School,2025,2C,41,142,True,41,127,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:19.401Z,SC,<1km,0.3228346456692913,moe_past_page,northland
+Northland Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:58.978Z,,,,moe_past_page,northland
+Northland Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:38.197Z,,,,moe_past_page,northland
+Northoaks Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:48.209Z,,,,moe_past_page,northoaks
+Northoaks Primary School,2025,2A,152,11,False,0,0,,,2026-01-22T08:50:58.278Z,,,,moe_past_page,northoaks
+Northoaks Primary School,2025,2B,67,0,False,0,0,,,2026-01-22T08:51:07.938Z,,,,moe_past_page,northoaks
+Northoaks Primary School,2025,2C,201,10,False,0,0,,,2026-01-22T08:52:19.454Z,,,,moe_past_page,northoaks
+Northoaks Primary School,2025,2CS,191,7,False,0,0,,,2026-01-22T08:51:59.022Z,,,,moe_past_page,northoaks
+Northoaks Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:38.247Z,,,,moe_past_page,northoaks
+Northshore Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:48.252Z,,,,moe_past_page,northshore
+Northshore Primary School,2025,2A,86,59,False,0,0,,,2026-01-22T08:50:58.317Z,,,,moe_past_page,northshore
+Northshore Primary School,2025,2B,29,1,False,0,0,,,2026-01-22T08:51:07.983Z,,,,moe_past_page,northshore
+Northshore Primary School,2025,2C,86,128,True,86,128,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:19.495Z,SC,<1km,0.671875,moe_past_page,northshore
+Northshore Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:59.062Z,,,,moe_past_page,northshore
+Northshore Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:38.317Z,,,,moe_past_page,northshore
+Oasis Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:48.318Z,,,,moe_past_page,oasis
+Oasis Primary School,2025,2A,80,35,False,0,0,,,2026-01-22T08:50:58.378Z,,,,moe_past_page,oasis
+Oasis Primary School,2025,2B,35,0,False,0,0,,,2026-01-22T08:51:08.031Z,,,,moe_past_page,oasis
+Oasis Primary School,2025,2C,105,59,False,0,0,,,2026-01-22T08:52:19.536Z,,,,moe_past_page,oasis
+Oasis Primary School,2025,2CS,46,52,True,16,19,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:59.102Z,SC,1-2km,0.8421052631578947,moe_past_page,oasis
+Oasis Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:38.357Z,,,,moe_past_page,oasis
+Opera Estate Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:48.384Z,,,,moe_past_page,opera-estate
+Opera Estate Primary School,2025,2A,58,14,False,0,0,,,2026-01-22T08:50:58.433Z,,,,moe_past_page,opera-estate
+Opera Estate Primary School,2025,2B,35,0,False,0,0,,,2026-01-22T08:51:08.081Z,,,,moe_past_page,opera-estate
+Opera Estate Primary School,2025,2C,104,83,False,0,0,,,2026-01-22T08:52:19.578Z,,,,moe_past_page,opera-estate
+Opera Estate Primary School,2025,2CS,21,36,True,12,13,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:59.145Z,SC,1-2km,0.9230769230769231,moe_past_page,opera-estate
+Opera Estate Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:38.396Z,,,,moe_past_page,opera-estate
+Palm View Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:48.424Z,,,,moe_past_page,palm-view
+Palm View Primary School,2025,2A,106,1,False,0,0,,,2026-01-22T08:50:58.475Z,,,,moe_past_page,palm-view
+Palm View Primary School,2025,2B,55,0,False,0,0,,,2026-01-22T08:51:08.129Z,,,,moe_past_page,palm-view
+Palm View Primary School,2025,2C,165,84,False,0,0,,,2026-01-22T08:52:19.619Z,,,,moe_past_page,palm-view
+Palm View Primary School,2025,2CS,82,59,False,0,0,,,2026-01-22T08:51:59.191Z,,,,moe_past_page,palm-view
+Palm View Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:38.434Z,,,,moe_past_page,palm-view
+Park View Primary School,2025,1,130,0,,0,0,,,2026-01-22T08:50:48.494Z,,,,moe_past_page,park-view
+Park View Primary School,2025,2A,60,10,False,0,0,,,2026-01-22T08:50:58.543Z,,,,moe_past_page,park-view
+Park View Primary School,2025,2B,37,0,False,0,0,,,2026-01-22T08:51:08.174Z,,,,moe_past_page,park-view
+Park View Primary School,2025,2C,110,42,False,0,0,,,2026-01-22T08:52:19.818Z,,,,moe_past_page,park-view
+Park View Primary School,2025,2CS,68,46,False,0,0,,,2026-01-22T08:51:59.233Z,,,,moe_past_page,park-view
+Park View Primary School,2025,TOTAL,190,0,,0,0,,,2026-01-22T08:50:38.477Z,,,,moe_past_page,park-view
+Pasir Ris Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:48.558Z,,,,moe_past_page,pasir-ris
+Pasir Ris Primary School,2025,2A,42,47,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 2km of the school.,,2026-01-22T08:50:58.591Z,SC,<2km,,moe_past_page,pasir-ris
+Pasir Ris Primary School,2025,2B,20,19,False,0,0,,,2026-01-22T08:51:08.222Z,,,,moe_past_page,pasir-ris
+Pasir Ris Primary School,2025,2C,41,59,True,41,47,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:19.875Z,SC,<1km,0.8723404255319149,moe_past_page,pasir-ris
+Pasir Ris Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:59.319Z,,,,moe_past_page,pasir-ris
+Pasir Ris Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:38.594Z,,,,moe_past_page,pasir-ris
+Paya Lebar Methodist Girls' School (Primary),2025,1,210,0,,0,0,,,2026-01-22T08:50:48.596Z,,,,moe_past_page,paya-lebar-methodist-girls
+Paya Lebar Methodist Girls' School (Primary),2025,2A,135,64,False,0,0,,,2026-01-22T08:50:58.639Z,,,,moe_past_page,paya-lebar-methodist-girls
+Paya Lebar Methodist Girls' School (Primary),2025,2B,44,46,True,19,20,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:51:08.308Z,SC,>2km,0.95,moe_past_page,paya-lebar-methodist-girls
+Paya Lebar Methodist Girls' School (Primary),2025,2C,89,110,True,4,24,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:19.919Z,SC,1-2km,0.16666666666666666,moe_past_page,paya-lebar-methodist-girls
+Paya Lebar Methodist Girls' School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:59.440Z,,,,moe_past_page,paya-lebar-methodist-girls
+Paya Lebar Methodist Girls' School (Primary),2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:38.635Z,,,,moe_past_page,paya-lebar-methodist-girls
+Pei Chun Public School,2025,1,240,0,,0,0,,,2026-01-22T08:50:48.636Z,,,,moe_past_page,pei-chun-public
+Pei Chun Public School,2025,2A,111,119,True,42,50,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:58.685Z,SC,>2km,0.84,moe_past_page,pei-chun-public
+Pei Chun Public School,2025,2B,21,32,True,21,32,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:08.348Z,SC,<1km,0.65625,moe_past_page,pei-chun-public
+Pei Chun Public School,2025,2C,45,94,True,45,94,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:19.963Z,SC,<1km,0.4787234042553192,moe_past_page,pei-chun-public
+Pei Chun Public School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:59.487Z,,,,moe_past_page,pei-chun-public
+Pei Chun Public School,2025,TOTAL,300,0,,0,0,,,2026-01-22T08:50:38.697Z,,,,moe_past_page,pei-chun-public
+Pei Hwa Presbyterian Primary School,2025,1,164,0,,0,0,,,2026-01-22T08:50:48.738Z,,,,moe_past_page,pei-hwa-presbyterian
+Pei Hwa Presbyterian Primary School,2025,2A,53,120,True,53,56,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:50:58.729Z,SC,<1km,0.9464285714285714,moe_past_page,pei-hwa-presbyterian
+Pei Hwa Presbyterian Primary School,2025,2B,20,51,True,20,35,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:08.435Z,SC,<1km,0.5714285714285714,moe_past_page,pei-hwa-presbyterian
+Pei Hwa Presbyterian Primary School,2025,2C,41,84,True,41,69,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.010Z,SC,<1km,0.5942028985507246,moe_past_page,pei-hwa-presbyterian
+Pei Hwa Presbyterian Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:59.544Z,,,,moe_past_page,pei-hwa-presbyterian
+Pei Hwa Presbyterian Primary School,2025,TOTAL,224,0,,0,0,,,2026-01-22T08:50:38.738Z,,,,moe_past_page,pei-hwa-presbyterian
+Pei Tong Primary School,2025,1,260,0,,0,0,,,2026-01-22T08:50:48.784Z,,,,moe_past_page,pei-tong
+Pei Tong Primary School,2025,2A,186,28,False,0,0,,,2026-01-22T08:50:58.770Z,,,,moe_past_page,pei-tong
+Pei Tong Primary School,2025,2B,73,0,False,0,0,,,2026-01-22T08:51:08.636Z,,,,moe_past_page,pei-tong
+Pei Tong Primary School,2025,2C,220,30,False,0,0,,,2026-01-22T08:52:20.071Z,,,,moe_past_page,pei-tong
+Pei Tong Primary School,2025,2CS,190,37,False,0,0,,,2026-01-22T08:51:59.589Z,,,,moe_past_page,pei-tong
+Pei Tong Primary School,2025,TOTAL,320,0,,0,0,,,2026-01-22T08:50:38.777Z,,,,moe_past_page,pei-tong
+Peiying Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:48.823Z,,,,moe_past_page,peiying
+Peiying Primary School,2025,2A,66,21,False,0,0,,,2026-01-22T08:50:58.811Z,,,,moe_past_page,peiying
+Peiying Primary School,2025,2B,35,0,False,0,0,,,2026-01-22T08:51:08.688Z,,,,moe_past_page,peiying
+Peiying Primary School,2025,2C,105,53,False,0,0,,,2026-01-22T08:52:20.115Z,,,,moe_past_page,peiying
+Peiying Primary School,2025,2CS,52,67,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 2km of the school.,,2026-01-22T08:51:59.642Z,SC,<2km,,moe_past_page,peiying
+Peiying Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:38.839Z,,,,moe_past_page,peiying
+Pioneer Primary School,2025,1,290,0,,0,0,,,2026-01-22T08:50:48.883Z,,,,moe_past_page,pioneer
+Pioneer Primary School,2025,2A,290,12,False,0,0,,,2026-01-22T08:50:58.854Z,,,,moe_past_page,pioneer
+Pioneer Primary School,2025,2B,113,6,False,0,0,,,2026-01-22T08:51:08.750Z,,,,moe_past_page,pioneer
+Pioneer Primary School,2025,2C,332,194,False,0,0,,,2026-01-22T08:52:20.159Z,,,,moe_past_page,pioneer
+Pioneer Primary School,2025,2CS,140,73,False,0,0,,,2026-01-22T08:51:59.937Z,,,,moe_past_page,pioneer
+Pioneer Primary School,2025,TOTAL,350,0,,0,0,,,2026-01-22T08:50:38.907Z,,,,moe_past_page,pioneer
+Poi Ching School,2025,1,220,0,,0,0,,,2026-01-22T08:50:48.927Z,,,,moe_past_page,poi-ching
+Poi Ching School,2025,2A,105,25,False,0,0,,,2026-01-22T08:50:58.896Z,,,,moe_past_page,poi-ching
+Poi Ching School,2025,2B,47,42,False,0,0,,,2026-01-22T08:51:08.794Z,,,,moe_past_page,poi-ching
+Poi Ching School,2025,2C,99,212,True,99,200,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.225Z,SC,<1km,0.495,moe_past_page,poi-ching
+Poi Ching School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:51:59.998Z,,,,moe_past_page,poi-ching
+Poi Ching School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:38.964Z,,,,moe_past_page,poi-ching
+Princess Elizabeth Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:48.965Z,,,,moe_past_page,princess-elizabeth
+Princess Elizabeth Primary School,2025,2A,52,145,True,52,110,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:50:58.986Z,SC,<1km,0.4727272727272727,moe_past_page,princess-elizabeth
+Princess Elizabeth Primary School,2025,2B,20,28,True,20,22,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:08.835Z,SC,<1km,0.9090909090909091,moe_past_page,princess-elizabeth
+Princess Elizabeth Primary School,2025,2C,41,232,True,41,193,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.264Z,SC,<1km,0.21243523316062177,moe_past_page,princess-elizabeth
+Princess Elizabeth Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.068Z,,,,moe_past_page,princess-elizabeth
+Princess Elizabeth Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:39.022Z,,,,moe_past_page,princess-elizabeth
+Punggol Cove Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:49.003Z,,,,moe_past_page,punggol-cove
+Punggol Cove Primary School,2025,2A,101,36,False,0,0,,,2026-01-22T08:50:59.093Z,,,,moe_past_page,punggol-cove
+Punggol Cove Primary School,2025,2B,42,0,False,0,0,,,2026-01-22T08:51:08.875Z,,,,moe_past_page,punggol-cove
+Punggol Cove Primary School,2025,2C,126,26,False,0,0,,,2026-01-22T08:52:20.304Z,,,,moe_past_page,punggol-cove
+Punggol Cove Primary School,2025,2CS,101,67,False,0,0,,,2026-01-22T08:52:00.114Z,,,,moe_past_page,punggol-cove
+Punggol Cove Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:39.064Z,,,,moe_past_page,punggol-cove
+Punggol Green Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:49.042Z,,,,moe_past_page,punggol-green
+Punggol Green Primary School,2025,2A,63,76,True,63,72,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:50:59.139Z,SC,<1km,0.875,moe_past_page,punggol-green
+Punggol Green Primary School,2025,2B,20,3,False,0,0,,,2026-01-22T08:51:08.916Z,,,,moe_past_page,punggol-green
+Punggol Green Primary School,2025,2C,58,118,True,58,114,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.344Z,SC,<1km,0.5087719298245614,moe_past_page,punggol-green
+Punggol Green Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.162Z,,,,moe_past_page,punggol-green
+Punggol Green Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:39.104Z,,,,moe_past_page,punggol-green
+Punggol Primary School,2025,1,130,0,,0,0,,,2026-01-22T08:50:49.081Z,,,,moe_past_page,punggol
+Punggol Primary School,2025,2A,60,61,True,5,6,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:50:59.182Z,PR,<1km,0.8333333333333334,moe_past_page,punggol
+Punggol Primary School,2025,2B,20,3,False,0,0,,,2026-01-22T08:51:08.957Z,,,,moe_past_page,punggol
+Punggol Primary School,2025,2C,59,75,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.384Z,SC,<1km,,moe_past_page,punggol
+Punggol Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.208Z,,,,moe_past_page,punggol
+Punggol Primary School,2025,TOTAL,190,0,,0,0,,,2026-01-22T08:50:39.144Z,,,,moe_past_page,punggol
+Punggol View Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:49.123Z,,,,moe_past_page,punggol-view
+Punggol View Primary School,2025,2A,88,71,False,0,0,,,2026-01-22T08:50:59.227Z,,,,moe_past_page,punggol-view
+Punggol View Primary School,2025,2B,26,0,False,0,0,,,2026-01-22T08:51:08.997Z,,,,moe_past_page,punggol-view
+Punggol View Primary School,2025,2C,77,56,False,0,0,,,2026-01-22T08:52:20.423Z,,,,moe_past_page,punggol-view
+Punggol View Primary School,2025,2CS,21,47,True,21,28,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:00.259Z,SC,<1km,0.75,moe_past_page,punggol-view
+Punggol View Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:39.183Z,,,,moe_past_page,punggol-view
+Qifa Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:49.317Z,,,,moe_past_page,qifa
+Qifa Primary School,2025,2A,118,37,False,0,0,,,2026-01-22T08:50:59.270Z,,,,moe_past_page,qifa
+Qifa Primary School,2025,2B,47,12,False,0,0,,,2026-01-22T08:51:09.038Z,,,,moe_past_page,qifa
+Qifa Primary School,2025,2C,131,148,True,9,11,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:52:20.463Z,SC,>2km,0.8181818181818182,moe_past_page,qifa
+Qifa Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.351Z,,,,moe_past_page,qifa
+Qifa Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:39.223Z,,,,moe_past_page,qifa
+Qihua Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:49.364Z,,,,moe_past_page,qihua
+Qihua Primary School,2025,2A,69,17,False,0,0,,,2026-01-22T08:50:59.342Z,,,,moe_past_page,qihua
+Qihua Primary School,2025,2B,37,0,False,0,0,,,2026-01-22T08:51:09.099Z,,,,moe_past_page,qihua
+Qihua Primary School,2025,2C,112,52,False,0,0,,,2026-01-22T08:52:20.504Z,,,,moe_past_page,qihua
+Qihua Primary School,2025,2CS,61,1,False,0,0,,,2026-01-22T08:52:00.449Z,,,,moe_past_page,qihua
+Qihua Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:39.265Z,,,,moe_past_page,qihua
+Queenstown Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:49.402Z,,,,moe_past_page,queenstown
+Queenstown Primary School,2025,2A,61,17,False,0,0,,,2026-01-22T08:50:59.394Z,,,,moe_past_page,queenstown
+Queenstown Primary School,2025,2B,35,0,False,0,0,,,2026-01-22T08:51:09.140Z,,,,moe_past_page,queenstown
+Queenstown Primary School,2025,2C,105,115,True,8,12,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:52:20.544Z,PR,<1km,0.6666666666666666,moe_past_page,queenstown
+Queenstown Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.497Z,,,,moe_past_page,queenstown
+Queenstown Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:39.305Z,,,,moe_past_page,queenstown
+Radin Mas Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:49.442Z,,,,moe_past_page,radin-mas
+Radin Mas Primary School,2025,2A,63,54,False,0,0,,,2026-01-22T08:50:59.438Z,,,,moe_past_page,radin-mas
+Radin Mas Primary School,2025,2B,23,22,False,0,0,,,2026-01-22T08:51:09.178Z,,,,moe_past_page,radin-mas
+Radin Mas Primary School,2025,2C,47,96,True,47,56,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.586Z,SC,<1km,0.8392857142857143,moe_past_page,radin-mas
+Radin Mas Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.547Z,,,,moe_past_page,radin-mas
+Radin Mas Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:39.348Z,,,,moe_past_page,radin-mas
+Raffles Girls' Primary School,2025,1,210,0,,0,0,,,2026-01-22T08:50:49.480Z,,,,moe_past_page,raffles-girls
+Raffles Girls' Primary School,2025,2A,150,64,False,0,0,,,2026-01-22T08:50:59.483Z,,,,moe_past_page,raffles-girls
+Raffles Girls' Primary School,2025,2B,49,31,False,0,0,,,2026-01-22T08:51:09.233Z,,,,moe_past_page,raffles-girls
+Raffles Girls' Primary School,2025,2C,115,143,True,17,36,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:52:20.627Z,SC,>2km,0.4722222222222222,moe_past_page,raffles-girls
+Raffles Girls' Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.597Z,,,,moe_past_page,raffles-girls
+Raffles Girls' Primary School,2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:39.420Z,,,,moe_past_page,raffles-girls
+Red Swastika School,2025,1,180,0,,0,0,,,2026-01-22T08:50:49.520Z,,,,moe_past_page,red-swastika
+Red Swastika School,2025,2A,95,110,True,27,42,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:50:59.690Z,SC,>2km,0.6428571428571429,moe_past_page,red-swastika
+Red Swastika School,2025,2B,20,42,True,20,38,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:09.285Z,SC,<1km,0.5263157894736842,moe_past_page,red-swastika
+Red Swastika School,2025,2C,41,93,True,41,87,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.667Z,SC,<1km,0.47126436781609193,moe_past_page,red-swastika
+Red Swastika School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.649Z,,,,moe_past_page,red-swastika
+Red Swastika School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:39.464Z,,,,moe_past_page,red-swastika
+River Valley Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:49.558Z,,,,moe_past_page,river-valley
+River Valley Primary School,2025,2A,79,34,False,0,0,,,2026-01-22T08:50:59.762Z,,,,moe_past_page,river-valley
+River Valley Primary School,2025,2B,35,14,False,0,0,,,2026-01-22T08:51:09.325Z,,,,moe_past_page,river-valley
+River Valley Primary School,2025,2C,94,94,False,0,0,,,2026-01-22T08:52:20.706Z,,,,moe_past_page,river-valley
+River Valley Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.692Z,,,,moe_past_page,river-valley
+River Valley Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:39.508Z,,,,moe_past_page,river-valley
+Riverside Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:49.637Z,,,,moe_past_page,riverside
+Riverside Primary School,2025,2A,50,69,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 2km of the school.,,2026-01-22T08:50:59.854Z,SC,<2km,,moe_past_page,riverside
+Riverside Primary School,2025,2B,20,6,False,0,0,,,2026-01-22T08:51:09.365Z,,,,moe_past_page,riverside
+Riverside Primary School,2025,2C,54,79,True,54,71,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.744Z,SC,<1km,0.7605633802816901,moe_past_page,riverside
+Riverside Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.737Z,,,,moe_past_page,riverside
+Riverside Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:39.555Z,,,,moe_past_page,riverside
+Rivervale Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:49.697Z,,,,moe_past_page,rivervale
+Rivervale Primary School,2025,2A,73,20,False,0,0,,,2026-01-22T08:50:59.902Z,,,,moe_past_page,rivervale
+Rivervale Primary School,2025,2B,38,17,False,0,0,,,2026-01-22T08:51:09.408Z,,,,moe_past_page,rivervale
+Rivervale Primary School,2025,2C,96,111,True,96,98,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.786Z,SC,<1km,0.9795918367346939,moe_past_page,rivervale
+Rivervale Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.781Z,,,,moe_past_page,rivervale
+Rivervale Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:39.622Z,,,,moe_past_page,rivervale
+Rosyth School,2025,1,210,0,,0,0,,,2026-01-22T08:50:49.738Z,,,,moe_past_page,rosyth
+Rosyth School,2025,2A,76,110,True,29,35,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:50:59.944Z,SC,1-2km,0.8285714285714286,moe_past_page,rosyth
+Rosyth School,2025,2B,20,31,True,20,29,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:09.448Z,SC,<1km,0.6896551724137931,moe_past_page,rosyth
+Rosyth School,2025,2C,42,132,True,42,122,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.832Z,SC,<1km,0.3442622950819672,moe_past_page,rosyth
+Rosyth School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.876Z,,,,moe_past_page,rosyth
+Rosyth School,2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:39.672Z,,,,moe_past_page,rosyth
+Rulang Primary School,2025,1,210,0,,0,0,,,2026-01-22T08:50:49.777Z,,,,moe_past_page,rulang
+Rulang Primary School,2025,2A,71,102,True,29,39,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:50:59.987Z,SC,1-2km,0.7435897435897436,moe_past_page,rulang
+Rulang Primary School,2025,2B,20,30,True,20,28,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:09.488Z,SC,<1km,0.7142857142857143,moe_past_page,rulang
+Rulang Primary School,2025,2C,40,98,True,40,85,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.885Z,SC,<1km,0.47058823529411764,moe_past_page,rulang
+Rulang Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:00.966Z,,,,moe_past_page,rulang
+Rulang Primary School,2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:39.737Z,,,,moe_past_page,rulang
+Sembawang Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:49.815Z,,,,moe_past_page,sembawang
+Sembawang Primary School,2025,2A,65,50,False,0,0,,,2026-01-22T08:51:00.034Z,,,,moe_past_page,sembawang
+Sembawang Primary School,2025,2B,25,0,False,0,0,,,2026-01-22T08:51:09.527Z,,,,moe_past_page,sembawang
+Sembawang Primary School,2025,2C,75,107,True,75,83,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:20.927Z,SC,<1km,0.9036144578313253,moe_past_page,sembawang
+Sembawang Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:01.017Z,,,,moe_past_page,sembawang
+Sembawang Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:39.811Z,,,,moe_past_page,sembawang
+Seng Kang Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:49.853Z,,,,moe_past_page,seng-kang
+Seng Kang Primary School,2025,2A,76,11,False,0,0,,,2026-01-22T08:51:00.087Z,,,,moe_past_page,seng-kang
+Seng Kang Primary School,2025,2B,42,0,False,0,0,,,2026-01-22T08:51:09.566Z,,,,moe_past_page,seng-kang
+Seng Kang Primary School,2025,2C,127,11,False,0,0,,,2026-01-22T08:52:20.968Z,,,,moe_past_page,seng-kang
+Seng Kang Primary School,2025,2CS,117,23,False,0,0,,,2026-01-22T08:52:01.162Z,,,,moe_past_page,seng-kang
+Seng Kang Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:39.857Z,,,,moe_past_page,seng-kang
+Sengkang Green Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:49.891Z,,,,moe_past_page,sengkang-green
+Sengkang Green Primary School,2025,2A,95,119,True,95,108,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:00.154Z,SC,<1km,0.8796296296296297,moe_past_page,sengkang-green
+Sengkang Green Primary School,2025,2B,20,15,False,0,0,,,2026-01-22T08:51:09.606Z,,,,moe_past_page,sengkang-green
+Sengkang Green Primary School,2025,2C,48,84,True,48,80,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:21.009Z,SC,<1km,0.6,moe_past_page,sengkang-green
+Sengkang Green Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:01.220Z,,,,moe_past_page,sengkang-green
+Sengkang Green Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:39.906Z,,,,moe_past_page,sengkang-green
+Shuqun Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:49.930Z,,,,moe_past_page,shuqun
+Shuqun Primary School,2025,2A,57,111,True,57,64,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:00.236Z,SC,<1km,0.890625,moe_past_page,shuqun
+Shuqun Primary School,2025,2B,20,20,False,0,0,,,2026-01-22T08:51:09.644Z,,,,moe_past_page,shuqun
+Shuqun Primary School,2025,2C,41,79,True,41,54,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:21.049Z,SC,<1km,0.7592592592592593,moe_past_page,shuqun
+Shuqun Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:01.272Z,,,,moe_past_page,shuqun
+Shuqun Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:39.953Z,,,,moe_past_page,shuqun
+Si Ling Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:49.969Z,,,,moe_past_page,si-ling
+Si Ling Primary School,2025,2A,66,9,False,0,0,,,2026-01-22T08:51:00.275Z,,,,moe_past_page,si-ling
+Si Ling Primary School,2025,2B,39,0,False,0,0,,,2026-01-22T08:51:09.708Z,,,,moe_past_page,si-ling
+Si Ling Primary School,2025,2C,118,26,False,0,0,,,2026-01-22T08:52:21.087Z,,,,moe_past_page,si-ling
+Si Ling Primary School,2025,2CS,92,4,False,0,0,,,2026-01-22T08:52:01.488Z,,,,moe_past_page,si-ling
+Si Ling Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:39.999Z,,,,moe_past_page,si-ling
+Singapore Chinese Girls' Primary School,2025,1,132,0,,0,0,,,2026-01-22T08:50:50.009Z,,,,moe_past_page,singapore-chinese-girls
+Singapore Chinese Girls' Primary School,2025,2A,75,99,True,31,54,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:51:00.316Z,SC,>2km,0.5740740740740741,moe_past_page,singapore-chinese-girls
+Singapore Chinese Girls' Primary School,2025,2B,20,27,True,20,26,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:09.773Z,SC,<1km,0.7692307692307693,moe_past_page,singapore-chinese-girls
+Singapore Chinese Girls' Primary School,2025,2C,41,58,True,41,55,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:21.126Z,SC,<1km,0.7454545454545455,moe_past_page,singapore-chinese-girls
+Singapore Chinese Girls' Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:01.593Z,,,,moe_past_page,singapore-chinese-girls
+Singapore Chinese Girls' Primary School,2025,TOTAL,192,0,,0,0,,,2026-01-22T08:50:40.041Z,,,,moe_past_page,singapore-chinese-girls
+South View Primary School,2025,1,210,0,,0,0,,,2026-01-22T08:50:50.048Z,,,,moe_past_page,south-view
+South View Primary School,2025,2A,66,191,True,66,152,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:00.362Z,SC,<1km,0.4342105263157895,moe_past_page,south-view
+South View Primary School,2025,2B,20,26,True,20,25,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:09.814Z,SC,<1km,0.8,moe_past_page,south-view
+South View Primary School,2025,2C,41,155,True,41,146,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:21.214Z,SC,<1km,0.2808219178082192,moe_past_page,south-view
+South View Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:01.681Z,,,,moe_past_page,south-view
+South View Primary School,2025,TOTAL,270,0,,0,0,,,2026-01-22T08:50:40.095Z,,,,moe_past_page,south-view
+Springdale Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:50.087Z,,,,moe_past_page,springdale
+Springdale Primary School,2025,2A,72,41,False,0,0,,,2026-01-22T08:51:00.405Z,,,,moe_past_page,springdale
+Springdale Primary School,2025,2B,30,0,False,0,0,,,2026-01-22T08:51:09.854Z,,,,moe_past_page,springdale
+Springdale Primary School,2025,2C,92,66,False,0,0,,,2026-01-22T08:52:21.261Z,,,,moe_past_page,springdale
+Springdale Primary School,2025,2CS,26,48,True,26,45,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:01.737Z,SC,<1km,0.5777777777777777,moe_past_page,springdale
+Springdale Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:40.254Z,,,,moe_past_page,springdale
+St Andrew's Junior School,2025,1,180,0,,0,0,,,2026-01-22T08:50:50.126Z,,,,moe_past_page,st-andrew-junior
+St Andrew's Junior School,2025,2A,132,76,False,0,0,,,2026-01-22T08:51:00.443Z,,,,moe_past_page,st-andrew-junior
+St Andrew's Junior School,2025,2B,39,33,False,0,0,,,2026-01-22T08:51:09.894Z,,,,moe_past_page,st-andrew-junior
+St Andrew's Junior School,2025,2C,84,104,True,84,85,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:21.306Z,SC,<1km,0.9882352941176471,moe_past_page,st-andrew-junior
+St Andrew's Junior School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:01.812Z,,,,moe_past_page,st-andrew-junior
+St Andrew's Junior School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:40.304Z,,,,moe_past_page,st-andrew-junior
+St. Anthony's Canossian Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:50.229Z,,,,moe_past_page,st-anthony-canossian
+St. Anthony's Canossian Primary School,2025,2A,117,11,False,0,0,,,2026-01-22T08:51:00.483Z,,,,moe_past_page,st-anthony-canossian
+St. Anthony's Canossian Primary School,2025,2B,55,3,False,0,0,,,2026-01-22T08:51:09.932Z,,,,moe_past_page,st-anthony-canossian
+St. Anthony's Canossian Primary School,2025,2C,164,33,False,0,0,,,2026-01-22T08:52:21.429Z,,,,moe_past_page,st-anthony-canossian
+St. Anthony's Canossian Primary School,2025,2CS,131,50,False,0,0,,,2026-01-22T08:52:01.863Z,,,,moe_past_page,st-anthony-canossian
+St. Anthony's Canossian Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:40.349Z,,,,moe_past_page,st-anthony-canossian
+St. Anthony's Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:50.275Z,,,,moe_past_page,st-anthony
+St. Anthony's Primary School,2025,2A,102,45,False,0,0,,,2026-01-22T08:51:00.522Z,,,,moe_past_page,st-anthony
+St. Anthony's Primary School,2025,2B,39,34,False,0,0,,,2026-01-22T08:51:09.971Z,,,,moe_past_page,st-anthony
+St. Anthony's Primary School,2025,2C,85,124,True,11,43,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:21.508Z,SC,1-2km,0.2558139534883721,moe_past_page,st-anthony
+St. Anthony's Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:01.950Z,,,,moe_past_page,st-anthony
+St. Anthony's Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:40.415Z,,,,moe_past_page,st-anthony
+St. Gabriel's Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:50.314Z,,,,moe_past_page,st-gabriel
+St. Gabriel's Primary School,2025,2A,58,18,False,0,0,,,2026-01-22T08:51:00.564Z,,,,moe_past_page,st-gabriel
+St. Gabriel's Primary School,2025,2B,33,18,False,0,0,,,2026-01-22T08:51:10.011Z,,,,moe_past_page,st-gabriel
+St. Gabriel's Primary School,2025,2C,82,70,False,0,0,,,2026-01-22T08:52:21.554Z,,,,moe_past_page,st-gabriel
+St. Gabriel's Primary School,2025,2CS,12,33,True,4,13,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:02.000Z,SC,1-2km,0.3076923076923077,moe_past_page,st-gabriel
+St. Gabriel's Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:40.465Z,,,,moe_past_page,st-gabriel
+St. Hilda's Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:50.353Z,,,,moe_past_page,st-hilda
+St. Hilda's Primary School,2025,2A,91,91,False,0,0,,,2026-01-22T08:51:00.625Z,,,,moe_past_page,st-hilda
+St. Hilda's Primary School,2025,2B,20,29,True,20,25,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:10.051Z,SC,<1km,0.8,moe_past_page,st-hilda
+St. Hilda's Primary School,2025,2C,43,136,True,43,113,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:21.593Z,SC,<1km,0.3805309734513274,moe_past_page,st-hilda
+St. Hilda's Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:02.089Z,,,,moe_past_page,st-hilda
+St. Hilda's Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:40.510Z,,,,moe_past_page,st-hilda
+St. Joseph's Institution Junior,2025,1,180,0,,0,0,,,2026-01-22T08:50:50.412Z,,,,moe_past_page,st-joseph-institution-junior
+St. Joseph's Institution Junior,2025,2A,117,61,False,0,0,,,2026-01-22T08:51:00.667Z,,,,moe_past_page,st-joseph-institution-junior
+St. Joseph's Institution Junior,2025,2B,39,77,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:10.199Z,SC,<1km,,moe_past_page,st-joseph-institution-junior
+St. Joseph's Institution Junior,2025,2C,78,115,True,25,37,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:21.666Z,SC,1-2km,0.6756756756756757,moe_past_page,st-joseph-institution-junior
+St. Joseph's Institution Junior,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:02.205Z,,,,moe_past_page,st-joseph-institution-junior
+St. Joseph's Institution Junior,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:40.580Z,,,,moe_past_page,st-joseph-institution-junior
+St. Margaret's School (Primary),2025,1,132,0,,0,0,,,2026-01-22T08:50:50.453Z,,,,moe_past_page,st-margaret
+St. Margaret's School (Primary),2025,2A,91,24,False,0,0,,,2026-01-22T08:51:00.705Z,,,,moe_past_page,st-margaret
+St. Margaret's School (Primary),2025,2B,42,15,False,0,0,,,2026-01-22T08:51:10.240Z,,,,moe_past_page,st-margaret
+St. Margaret's School (Primary),2025,2C,113,125,False,0,0,No balloting was conducted. Places were offered to all Singapore Citizen children.,,2026-01-22T08:52:21.708Z,SC,,,moe_past_page,st-margaret
+St. Margaret's School (Primary),2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:02.248Z,,,,moe_past_page,st-margaret
+St. Margaret's School (Primary),2025,TOTAL,192,0,,0,0,,,2026-01-22T08:50:40.655Z,,,,moe_past_page,st-margaret
+St. Stephen's School,2025,1,180,0,,0,0,,,2026-01-22T08:50:50.534Z,,,,moe_past_page,st-stephen
+St. Stephen's School,2025,2A,146,13,False,0,0,,,2026-01-22T08:51:00.744Z,,,,moe_past_page,st-stephen
+St. Stephen's School,2025,2B,64,11,False,0,0,,,2026-01-22T08:51:10.281Z,,,,moe_past_page,st-stephen
+St. Stephen's School,2025,2C,183,74,False,0,0,,,2026-01-22T08:52:21.749Z,,,,moe_past_page,st-stephen
+St. Stephen's School,2025,2CS,109,108,False,0,0,,,2026-01-22T08:52:02.294Z,,,,moe_past_page,st-stephen
+St. Stephen's School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:40.707Z,,,,moe_past_page,st-stephen
+Tampines North Primary School,2025,1,260,0,,0,0,,,2026-01-22T08:50:50.694Z,,,,moe_past_page,tampines-north
+Tampines North Primary School,2025,2A,153,22,False,0,0,,,2026-01-22T08:51:00.823Z,,,,moe_past_page,tampines-north
+Tampines North Primary School,2025,2B,64,0,False,0,0,,,2026-01-22T08:51:10.323Z,,,,moe_past_page,tampines-north
+Tampines North Primary School,2025,2C,191,60,False,0,0,,,2026-01-22T08:52:21.811Z,,,,moe_past_page,tampines-north
+Tampines North Primary School,2025,2CS,131,142,True,57,58,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:02.340Z,SC,1-2km,0.9827586206896551,moe_past_page,tampines-north
+Tampines North Primary School,2025,TOTAL,320,0,,0,0,,,2026-01-22T08:50:40.751Z,,,,moe_past_page,tampines-north
+Tampines Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:50.738Z,,,,moe_past_page,tampines
+Tampines Primary School,2025,2A,126,54,False,0,0,,,2026-01-22T08:51:00.866Z,,,,moe_past_page,tampines
+Tampines Primary School,2025,2B,44,2,False,0,0,,,2026-01-22T08:51:10.364Z,,,,moe_past_page,tampines
+Tampines Primary School,2025,2C,131,84,False,0,0,,,2026-01-22T08:52:21.853Z,,,,moe_past_page,tampines
+Tampines Primary School,2025,2CS,47,111,True,11,65,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:02.420Z,SC,1-2km,0.16923076923076924,moe_past_page,tampines
+Tampines Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:40.797Z,,,,moe_past_page,tampines
+Tanjong Katong Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:50.782Z,,,,moe_past_page,tanjong-katong
+Tanjong Katong Primary School,2025,2A,59,104,True,2,32,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:51:00.926Z,SC,>2km,0.0625,moe_past_page,tanjong-katong
+Tanjong Katong Primary School,2025,2B,20,9,False,0,0,,,2026-01-22T08:51:10.403Z,,,,moe_past_page,tanjong-katong
+Tanjong Katong Primary School,2025,2C,53,83,True,13,23,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:21.890Z,SC,1-2km,0.5652173913043478,moe_past_page,tanjong-katong
+Tanjong Katong Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:02.501Z,,,,moe_past_page,tanjong-katong
+Tanjong Katong Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:40.863Z,,,,moe_past_page,tanjong-katong
+Tao Nan School,2025,1,300,0,,0,0,,,2026-01-22T08:50:50.820Z,,,,moe_past_page,tao-nan
+Tao Nan School,2025,2A,122,156,True,20,54,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:51:01.031Z,SC,>2km,0.37037037037037035,moe_past_page,tao-nan
+Tao Nan School,2025,2B,20,63,True,20,57,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:10.442Z,SC,<1km,0.3508771929824561,moe_past_page,tao-nan
+Tao Nan School,2025,2C,45,81,True,45,79,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:21.929Z,SC,<1km,0.569620253164557,moe_past_page,tao-nan
+Tao Nan School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:02.563Z,,,,moe_past_page,tao-nan
+Tao Nan School,2025,TOTAL,360,0,,0,0,,,2026-01-22T08:50:40.909Z,,,,moe_past_page,tao-nan
+Teck Ghee Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:50.859Z,,,,moe_past_page,teck-ghee
+Teck Ghee Primary School,2025,2A,92,12,False,0,0,,,2026-01-22T08:51:01.126Z,,,,moe_past_page,teck-ghee
+Teck Ghee Primary School,2025,2B,47,3,False,0,0,,,2026-01-22T08:51:10.481Z,,,,moe_past_page,teck-ghee
+Teck Ghee Primary School,2025,2C,137,76,False,0,0,,,2026-01-22T08:52:21.970Z,,,,moe_past_page,teck-ghee
+Teck Ghee Primary School,2025,2CS,63,62,False,0,0,,,2026-01-22T08:52:02.631Z,,,,moe_past_page,teck-ghee
+Teck Ghee Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:40.952Z,,,,moe_past_page,teck-ghee
+Teck Whye Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:50.898Z,,,,moe_past_page,teck-whye
+Teck Whye Primary School,2025,2A,105,22,False,0,0,,,2026-01-22T08:51:01.165Z,,,,moe_past_page,teck-whye
+Teck Whye Primary School,2025,2B,48,0,False,0,0,,,2026-01-22T08:51:10.522Z,,,,moe_past_page,teck-whye
+Teck Whye Primary School,2025,2C,144,23,False,0,0,,,2026-01-22T08:52:22.013Z,,,,moe_past_page,teck-whye
+Teck Whye Primary School,2025,2CS,121,56,False,0,0,,,2026-01-22T08:52:02.682Z,,,,moe_past_page,teck-whye
+Teck Whye Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:40.994Z,,,,moe_past_page,teck-whye
+Telok Kurau Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:50.937Z,,,,moe_past_page,telok-kurau
+Telok Kurau Primary School,2025,2A,119,29,False,0,0,,,2026-01-22T08:51:01.225Z,,,,moe_past_page,telok-kurau
+Telok Kurau Primary School,2025,2B,50,0,False,0,0,,,2026-01-22T08:51:10.563Z,,,,moe_past_page,telok-kurau
+Telok Kurau Primary School,2025,2C,150,63,False,0,0,,,2026-01-22T08:52:22.057Z,,,,moe_past_page,telok-kurau
+Telok Kurau Primary School,2025,2CS,87,71,False,0,0,,,2026-01-22T08:52:02.731Z,,,,moe_past_page,telok-kurau
+Telok Kurau Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:41.040Z,,,,moe_past_page,telok-kurau
+Temasek Primary School,2025,1,140,0,,0,0,,,2026-01-22T08:50:50.976Z,,,,moe_past_page,temasek
+Temasek Primary School,2025,2A,44,122,True,44,74,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:01.268Z,SC,<1km,0.5945945945945946,moe_past_page,temasek
+Temasek Primary School,2025,2B,20,10,False,0,0,,,2026-01-22T08:51:10.604Z,,,,moe_past_page,temasek
+Temasek Primary School,2025,2C,50,103,True,50,74,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:22.099Z,SC,<1km,0.6756756756756757,moe_past_page,temasek
+Temasek Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:02.782Z,,,,moe_past_page,temasek
+Temasek Primary School,2025,TOTAL,200,0,,0,0,,,2026-01-22T08:50:41.103Z,,,,moe_past_page,temasek
+Unity Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:51.081Z,,,,moe_past_page,unity
+Unity Primary School,2025,2A,95,12,False,0,0,,,2026-01-22T08:51:01.307Z,,,,moe_past_page,unity
+Unity Primary School,2025,2B,48,0,False,0,0,,,2026-01-22T08:51:10.645Z,,,,moe_past_page,unity
+Unity Primary School,2025,2C,143,54,False,0,0,,,2026-01-22T08:52:22.144Z,,,,moe_past_page,unity
+Unity Primary School,2025,2CS,90,7,False,0,0,,,2026-01-22T08:52:02.898Z,,,,moe_past_page,unity
+Unity Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:41.145Z,,,,moe_past_page,unity
+Valour Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:51.130Z,,,,moe_past_page,valour
+Valour Primary School,2025,2A,51,52,True,7,8,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:51:01.351Z,PR,<1km,0.875,moe_past_page,valour
+Valour Primary School,2025,2B,20,3,False,0,0,,,2026-01-22T08:51:10.685Z,,,,moe_past_page,valour
+Valour Primary School,2025,2C,57,88,True,57,84,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:22.214Z,SC,<1km,0.6785714285714286,moe_past_page,valour
+Valour Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:03.035Z,,,,moe_past_page,valour
+Valour Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:41.185Z,,,,moe_past_page,valour
+Waterway Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:51.178Z,,,,moe_past_page,waterway
+Waterway Primary School,2025,2A,38,74,True,38,63,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:01.392Z,SC,<1km,0.6031746031746031,moe_past_page,waterway
+Waterway Primary School,2025,2B,20,0,False,0,0,,,2026-01-22T08:51:10.725Z,,,,moe_past_page,waterway
+Waterway Primary School,2025,2C,60,102,True,60,90,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:22.264Z,SC,<1km,0.6666666666666666,moe_past_page,waterway
+Waterway Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:03.123Z,,,,moe_past_page,waterway
+Waterway Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:41.223Z,,,,moe_past_page,waterway
+Wellington Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:51.220Z,,,,moe_past_page,wellington
+Wellington Primary School,2025,2A,77,87,True,18,21,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:01.440Z,SC,1-2km,0.8571428571428571,moe_past_page,wellington
+Wellington Primary School,2025,2B,20,21,False,0,0,No balloting was conducted. Places were offered only to Singapore Citizen children residing within 2km of the school.,,2026-01-22T08:51:10.764Z,SC,<2km,,moe_past_page,wellington
+Wellington Primary School,2025,2C,40,104,True,40,79,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:22.310Z,SC,<1km,0.5063291139240507,moe_past_page,wellington
+Wellington Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:03.170Z,,,,moe_past_page,wellington
+Wellington Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:41.288Z,,,,moe_past_page,wellington
+West Grove Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:51.260Z,,,,moe_past_page,west-grove
+West Grove Primary School,2025,2A,83,6,False,0,0,,,2026-01-22T08:51:01.482Z,,,,moe_past_page,west-grove
+West Grove Primary School,2025,2B,46,0,False,0,0,,,2026-01-22T08:51:10.806Z,,,,moe_past_page,west-grove
+West Grove Primary School,2025,2C,137,41,False,0,0,,,2026-01-22T08:52:22.348Z,,,,moe_past_page,west-grove
+West Grove Primary School,2025,2CS,96,47,False,0,0,,,2026-01-22T08:52:03.219Z,,,,moe_past_page,west-grove
+West Grove Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:41.335Z,,,,moe_past_page,west-grove
+West Spring Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:51.303Z,,,,moe_past_page,west-spring
+West Spring Primary School,2025,2A,62,60,False,0,0,,,2026-01-22T08:51:01.522Z,,,,moe_past_page,west-spring
+West Spring Primary School,2025,2B,21,1,False,0,0,,,2026-01-22T08:51:10.845Z,,,,moe_past_page,west-spring
+West Spring Primary School,2025,2C,63,40,False,0,0,,,2026-01-22T08:52:22.386Z,,,,moe_past_page,west-spring
+West Spring Primary School,2025,2CS,23,10,False,0,0,,,2026-01-22T08:52:03.267Z,,,,moe_past_page,west-spring
+West Spring Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:41.374Z,,,,moe_past_page,west-spring
+West View Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:51.345Z,,,,moe_past_page,west-view
+West View Primary School,2025,2A,39,38,False,0,0,,,2026-01-22T08:51:01.561Z,,,,moe_past_page,west-view
+West View Primary School,2025,2B,20,0,False,0,0,,,2026-01-22T08:51:10.890Z,,,,moe_past_page,west-view
+West View Primary School,2025,2C,61,32,False,0,0,,,2026-01-22T08:52:22.424Z,,,,moe_past_page,west-view
+West View Primary School,2025,2CS,29,13,False,0,0,,,2026-01-22T08:52:03.313Z,,,,moe_past_page,west-view
+West View Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:41.414Z,,,,moe_past_page,west-view
+Westwood Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:51.385Z,,,,moe_past_page,westwood
+Westwood Primary School,2025,2A,75,89,True,5,7,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:51:01.600Z,SC,1-2km,0.7142857142857143,moe_past_page,westwood
+Westwood Primary School,2025,2B,20,7,False,0,0,,,2026-01-22T08:51:10.957Z,,,,moe_past_page,westwood
+Westwood Primary School,2025,2C,53,76,True,53,58,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:22.465Z,SC,<1km,0.9137931034482759,moe_past_page,westwood
+Westwood Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:03.384Z,,,,moe_past_page,westwood
+Westwood Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:41.553Z,,,,moe_past_page,westwood
+White Sands Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:51.425Z,,,,moe_past_page,white-sands
+White Sands Primary School,2025,2A,61,17,False,0,0,,,2026-01-22T08:51:01.640Z,,,,moe_past_page,white-sands
+White Sands Primary School,2025,2B,35,2,False,0,0,,,2026-01-22T08:51:11.006Z,,,,moe_past_page,white-sands
+White Sands Primary School,2025,2C,102,79,False,0,0,,,2026-01-22T08:52:22.511Z,,,,moe_past_page,white-sands
+White Sands Primary School,2025,2CS,23,20,False,0,0,,,2026-01-22T08:52:03.437Z,,,,moe_past_page,white-sands
+White Sands Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:41.734Z,,,,moe_past_page,white-sands
+Woodgrove Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:51.464Z,,,,moe_past_page,woodgrove
+Woodgrove Primary School,2025,2A,60,18,False,0,0,,,2026-01-22T08:51:01.721Z,,,,moe_past_page,woodgrove
+Woodgrove Primary School,2025,2B,34,5,False,0,0,,,2026-01-22T08:51:11.047Z,,,,moe_past_page,woodgrove
+Woodgrove Primary School,2025,2C,98,87,False,0,0,,,2026-01-22T08:52:22.554Z,,,,moe_past_page,woodgrove
+Woodgrove Primary School,2025,2CS,11,8,False,0,0,,,2026-01-22T08:52:03.495Z,,,,moe_past_page,woodgrove
+Woodgrove Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:41.827Z,,,,moe_past_page,woodgrove
+Woodlands Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:51.502Z,,,,moe_past_page,woodlands
+Woodlands Primary School,2025,2A,59,22,False,0,0,,,2026-01-22T08:51:01.763Z,,,,moe_past_page,woodlands
+Woodlands Primary School,2025,2B,32,8,False,0,0,,,2026-01-22T08:51:11.088Z,,,,moe_past_page,woodlands
+Woodlands Primary School,2025,2C,90,87,False,0,0,,,2026-01-22T08:52:22.644Z,,,,moe_past_page,woodlands
+Woodlands Primary School,2025,2CS,3,9,True,3,6,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:03.553Z,SC,<1km,0.5,moe_past_page,woodlands
+Woodlands Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:41.901Z,,,,moe_past_page,woodlands
+Woodlands Ring Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:51.564Z,,,,moe_past_page,woodlands-ring
+Woodlands Ring Primary School,2025,2A,53,10,False,0,0,,,2026-01-22T08:51:01.822Z,,,,moe_past_page,woodlands-ring
+Woodlands Ring Primary School,2025,2B,34,0,False,0,0,,,2026-01-22T08:51:11.149Z,,,,moe_past_page,woodlands-ring
+Woodlands Ring Primary School,2025,2C,103,50,False,0,0,,,2026-01-22T08:52:22.694Z,,,,moe_past_page,woodlands-ring
+Woodlands Ring Primary School,2025,2CS,53,4,False,0,0,,,2026-01-22T08:52:03.604Z,,,,moe_past_page,woodlands-ring
+Woodlands Ring Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:41.980Z,,,,moe_past_page,woodlands-ring
+Xinghua Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:51.603Z,,,,moe_past_page,xinghua
+Xinghua Primary School,2025,2A,87,7,False,0,0,,,2026-01-22T08:51:01.865Z,,,,moe_past_page,xinghua
+Xinghua Primary School,2025,2B,47,0,False,0,0,,,2026-01-22T08:51:11.193Z,,,,moe_past_page,xinghua
+Xinghua Primary School,2025,2C,140,45,False,0,0,,,2026-01-22T08:52:22.736Z,,,,moe_past_page,xinghua
+Xinghua Primary School,2025,2CS,96,71,False,0,0,,,2026-01-22T08:52:03.653Z,,,,moe_past_page,xinghua
+Xinghua Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:42.049Z,,,,moe_past_page,xinghua
+Xingnan Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:51.642Z,,,,moe_past_page,xingnan
+Xingnan Primary School,2025,2A,54,17,False,0,0,,,2026-01-22T08:51:01.905Z,,,,moe_past_page,xingnan
+Xingnan Primary School,2025,2B,32,0,False,0,0,,,2026-01-22T08:51:11.232Z,,,,moe_past_page,xingnan
+Xingnan Primary School,2025,2C,97,47,False,0,0,,,2026-01-22T08:52:22.784Z,,,,moe_past_page,xingnan
+Xingnan Primary School,2025,2CS,51,16,False,0,0,,,2026-01-22T08:52:03.715Z,,,,moe_past_page,xingnan
+Xingnan Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:42.093Z,,,,moe_past_page,xingnan
+Xinmin Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:51.724Z,,,,moe_past_page,xinmin
+Xinmin Primary School,2025,2A,60,49,False,0,0,,,2026-01-22T08:51:01.944Z,,,,moe_past_page,xinmin
+Xinmin Primary School,2025,2B,24,19,False,0,0,,,2026-01-22T08:51:11.273Z,,,,moe_past_page,xinmin
+Xinmin Primary School,2025,2C,53,87,True,53,76,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:22.830Z,SC,<1km,0.6973684210526315,moe_past_page,xinmin
+Xinmin Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:03.775Z,,,,moe_past_page,xinmin
+Xinmin Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:42.138Z,,,,moe_past_page,xinmin
+Xishan Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:51.768Z,,,,moe_past_page,xishan
+Xishan Primary School,2025,2A,102,15,False,0,0,,,2026-01-22T08:51:01.982Z,,,,moe_past_page,xishan
+Xishan Primary School,2025,2B,49,1,False,0,0,,,2026-01-22T08:51:11.314Z,,,,moe_past_page,xishan
+Xishan Primary School,2025,2C,146,66,False,0,0,,,2026-01-22T08:52:23.019Z,,,,moe_past_page,xishan
+Xishan Primary School,2025,2CS,80,110,True,18,42,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:03.994Z,SC,1-2km,0.42857142857142855,moe_past_page,xishan
+Xishan Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:42.208Z,,,,moe_past_page,xishan
+Yangzheng Primary School,2025,1,100,0,,0,0,,,2026-01-22T08:50:51.808Z,,,,moe_past_page,yangzheng
+Yangzheng Primary School,2025,2A,36,92,True,36,51,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:51:02.022Z,SC,<1km,0.7058823529411765,moe_past_page,yangzheng
+Yangzheng Primary School,2025,2B,20,14,False,0,0,,,2026-01-22T08:51:11.354Z,,,,moe_past_page,yangzheng
+Yangzheng Primary School,2025,2C,47,98,True,47,65,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:23.117Z,SC,<1km,0.7230769230769231,moe_past_page,yangzheng
+Yangzheng Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:04.065Z,,,,moe_past_page,yangzheng
+Yangzheng Primary School,2025,TOTAL,160,0,,0,0,,,2026-01-22T08:50:42.294Z,,,,moe_past_page,yangzheng
+Yew Tee Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:51.848Z,,,,moe_past_page,yew-tee
+Yew Tee Primary School,2025,2A,92,7,False,0,0,,,2026-01-22T08:51:02.066Z,,,,moe_past_page,yew-tee
+Yew Tee Primary School,2025,2B,48,1,False,0,0,,,2026-01-22T08:51:11.415Z,,,,moe_past_page,yew-tee
+Yew Tee Primary School,2025,2C,144,68,False,0,0,,,2026-01-22T08:52:23.223Z,,,,moe_past_page,yew-tee
+Yew Tee Primary School,2025,2CS,76,51,False,0,0,,,2026-01-22T08:52:04.113Z,,,,moe_past_page,yew-tee
+Yew Tee Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:42.344Z,,,,moe_past_page,yew-tee
+Yio Chu Kang Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:51.912Z,,,,moe_past_page,yio-chu-kang
+Yio Chu Kang Primary School,2025,2A,58,9,False,0,0,,,2026-01-22T08:51:02.106Z,,,,moe_past_page,yio-chu-kang
+Yio Chu Kang Primary School,2025,2B,37,0,False,0,0,,,2026-01-22T08:51:11.456Z,,,,moe_past_page,yio-chu-kang
+Yio Chu Kang Primary School,2025,2C,110,22,False,0,0,,,2026-01-22T08:52:23.310Z,,,,moe_past_page,yio-chu-kang
+Yio Chu Kang Primary School,2025,2CS,88,66,False,0,0,,,2026-01-22T08:52:04.155Z,,,,moe_past_page,yio-chu-kang
+Yio Chu Kang Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:42.412Z,,,,moe_past_page,yio-chu-kang
+Yishun Primary School,2025,1,160,0,,0,0,,,2026-01-22T08:50:51.958Z,,,,moe_past_page,yishun
+Yishun Primary School,2025,2A,94,33,False,0,0,,,2026-01-22T08:51:02.145Z,,,,moe_past_page,yishun
+Yishun Primary School,2025,2B,40,0,False,0,0,,,2026-01-22T08:51:11.499Z,,,,moe_past_page,yishun
+Yishun Primary School,2025,2C,122,50,False,0,0,,,2026-01-22T08:52:23.351Z,,,,moe_past_page,yishun
+Yishun Primary School,2025,2CS,72,77,False,0,0,No balloting was conducted. Places were offered to all Singapore Citizen children.,,2026-01-22T08:52:04.198Z,SC,,,moe_past_page,yishun
+Yishun Primary School,2025,TOTAL,220,0,,0,0,,,2026-01-22T08:50:42.462Z,,,,moe_past_page,yishun
+Yu Neng Primary School,2025,1,120,0,,0,0,,,2026-01-22T08:50:51.998Z,,,,moe_past_page,yu-neng
+Yu Neng Primary School,2025,2A,39,60,True,1,21,Conducted for: Singapore Citizen children residing outside 2km of the school.,,2026-01-22T08:51:02.184Z,SC,>2km,0.047619047619047616,moe_past_page,yu-neng
+Yu Neng Primary School,2025,2B,20,16,False,0,0,,,2026-01-22T08:51:11.544Z,,,,moe_past_page,yu-neng
+Yu Neng Primary School,2025,2C,44,60,True,44,47,Conducted for: Singapore Citizen children residing within 1km of the school.,,2026-01-22T08:52:23.393Z,SC,<1km,0.9361702127659575,moe_past_page,yu-neng
+Yu Neng Primary School,2025,2CS,0,0,False,0,0,,No registration in Phase 2C Supplementary was conducted as all vacancies were filled by Phase 2C.,2026-01-22T08:52:04.250Z,,,,moe_past_page,yu-neng
+Yu Neng Primary School,2025,TOTAL,180,0,,0,0,,,2026-01-22T08:50:42.506Z,,,,moe_past_page,yu-neng
+Yuhua Primary School,2025,1,180,0,,0,0,,,2026-01-22T08:50:52.039Z,,,,moe_past_page,yuhua
+Yuhua Primary School,2025,2A,132,17,False,0,0,,,2026-01-22T08:51:02.244Z,,,,moe_past_page,yuhua
+Yuhua Primary School,2025,2B,58,1,False,0,0,,,2026-01-22T08:51:11.586Z,,,,moe_past_page,yuhua
+Yuhua Primary School,2025,2C,174,26,False,0,0,,,2026-01-22T08:52:23.435Z,,,,moe_past_page,yuhua
+Yuhua Primary School,2025,2CS,148,17,False,0,0,,,2026-01-22T08:52:04.293Z,,,,moe_past_page,yuhua
+Yuhua Primary School,2025,TOTAL,240,0,,0,0,,,2026-01-22T08:50:42.551Z,,,,moe_past_page,yuhua
+Yumin Primary School,2025,1,220,0,,0,0,,,2026-01-22T08:50:52.078Z,,,,moe_past_page,yumin
+Yumin Primary School,2025,2A,149,9,False,0,0,,,2026-01-22T08:51:02.288Z,,,,moe_past_page,yumin
+Yumin Primary School,2025,2B,67,0,False,0,0,,,2026-01-22T08:51:11.627Z,,,,moe_past_page,yumin
+Yumin Primary School,2025,2C,201,10,False,0,0,,,2026-01-22T08:52:23.483Z,,,,moe_past_page,yumin
+Yumin Primary School,2025,2CS,191,74,False,0,0,,,2026-01-22T08:52:04.334Z,,,,moe_past_page,yumin
+Yumin Primary School,2025,TOTAL,280,0,,0,0,,,2026-01-22T08:50:42.618Z,,,,moe_past_page,yumin
+Zhangde Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:52.205Z,,,,moe_past_page,zhangde
+Zhangde Primary School,2025,2A,38,13,False,0,0,,,2026-01-22T08:51:02.327Z,,,,moe_past_page,zhangde
+Zhangde Primary School,2025,2B,29,0,False,0,0,,,2026-01-22T08:51:11.667Z,,,,moe_past_page,zhangde
+Zhangde Primary School,2025,2C,87,74,False,0,0,,,2026-01-22T08:52:23.529Z,,,,moe_past_page,zhangde
+Zhangde Primary School,2025,2CS,13,19,True,5,6,Conducted for: Singapore Citizen children residing between 1km and 2km of the school.,,2026-01-22T08:52:04.402Z,SC,1-2km,0.8333333333333334,moe_past_page,zhangde
+Zhangde Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:42.688Z,,,,moe_past_page,zhangde
+Zhenghua Primary School,2025,1,150,0,,0,0,,,2026-01-22T08:50:52.247Z,,,,moe_past_page,zhenghua
+Zhenghua Primary School,2025,2A,67,69,True,1,3,Conducted for: Permanent Resident children residing within 1km of the school.,,2026-01-22T08:51:02.365Z,PR,<1km,0.3333333333333333,moe_past_page,zhenghua
+Zhenghua Primary School,2025,2B,20,0,False,0,0,,,2026-01-22T08:51:11.712Z,,,,moe_past_page,zhenghua
+Zhenghua Primary School,2025,2C,62,50,False,0,0,,,2026-01-22T08:52:23.571Z,,,,moe_past_page,zhenghua
+Zhenghua Primary School,2025,2CS,12,8,False,0,0,,,2026-01-22T08:52:04.446Z,,,,moe_past_page,zhenghua
+Zhenghua Primary School,2025,TOTAL,210,0,,0,0,,,2026-01-22T08:50:42.737Z,,,,moe_past_page,zhenghua
+Zhonghua Primary School,2025,1,90,0,,0,0,,,2026-01-22T08:50:52.308Z,,,,moe_past_page,zhonghua
+Zhonghua Primary School,2025,2A,75,2,False,0,0,,,2026-01-22T08:51:02.405Z,,,,moe_past_page,zhonghua
+Zhonghua Primary School,2025,2B,44,0,False,0,0,,,2026-01-22T08:51:11.835Z,,,,moe_past_page,zhonghua
+Zhonghua Primary School,2025,2C,133,8,False,0,0,,,2026-01-22T08:52:23.610Z,,,,moe_past_page,zhonghua
+Zhonghua Primary School,2025,2CS,125,36,False,0,0,,,2026-01-22T08:52:04.494Z,,,,moe_past_page,zhonghua
+Zhonghua Primary School,2025,TOTAL,150,0,,0,0,,,2026-01-22T08:50:42.784Z,,,,moe_past_page,zhonghua

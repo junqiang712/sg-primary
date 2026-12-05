@@ -1,0 +1,621 @@
+planning_area,category,value,source
+Ang Mo Kio,Total,60220,c2020
+Bedok,Total,97551,c2020
+Bishan,Total,29445,c2020
+Bukit Batok,Total,54297,c2020
+Bukit Merah,Total,59700,c2020
+Bukit Panjang,Total,43580,c2020
+Bukit Timah,Total,24612,c2020
+Choa Chu Kang,Total,58024,c2020
+Clementi,Total,33609,c2020
+Downtown Core,Total,1547,c2020
+Geylang,Total,42060,c2020
+Hougang,Total,75109,c2020
+Jurong East,Total,27213,c2020
+Jurong West,Total,83879,c2020
+Kallang,Total,40832,c2020
+Marine Parade,Total,17069,c2020
+Novena,Total,18281,c2020
+Outram,Total,8053,c2020
+Pasir Ris,Total,44799,c2020
+Punggol,Total,56166,c2020
+Queenstown,Total,37053,c2020
+River Valley,Total,3976,c2020
+Sembawang,Total,33049,c2020
+Sengkang,Total,79376,c2020
+Serangoon,Total,38086,c2020
+Tampines,Total,83681,c2020
+Tanglin,Total,7938,c2020
+Toa Payoh,Total,46880,c2020
+Woodlands,Total,78839,c2020
+Yishun,Total,75403,c2020
+Others,Total,12233,c2020
+Ang Mo Kio,NoEmployedPerson,11455,c2020
+Bedok,NoEmployedPerson,16818,c2020
+Bishan,NoEmployedPerson,4412,c2020
+Bukit Batok,NoEmployedPerson,5983,c2020
+Bukit Merah,NoEmployedPerson,12444,c2020
+Bukit Panjang,NoEmployedPerson,4389,c2020
+Bukit Timah,NoEmployedPerson,3846,c2020
+Choa Chu Kang,NoEmployedPerson,4463,c2020
+Clementi,NoEmployedPerson,5990,c2020
+Downtown Core,NoEmployedPerson,175,c2020
+Geylang,NoEmployedPerson,6991,c2020
+Hougang,NoEmployedPerson,8503,c2020
+Jurong East,NoEmployedPerson,4256,c2020
+Jurong West,NoEmployedPerson,8069,c2020
+Kallang,NoEmployedPerson,8433,c2020
+Marine Parade,NoEmployedPerson,3552,c2020
+Novena,NoEmployedPerson,2848,c2020
+Outram,NoEmployedPerson,2194,c2020
+Pasir Ris,NoEmployedPerson,3702,c2020
+Punggol,NoEmployedPerson,3531,c2020
+Queenstown,NoEmployedPerson,7776,c2020
+River Valley,NoEmployedPerson,574,c2020
+Sembawang,NoEmployedPerson,2716,c2020
+Sengkang,NoEmployedPerson,5621,c2020
+Serangoon,NoEmployedPerson,5318,c2020
+Tampines,NoEmployedPerson,9631,c2020
+Tanglin,NoEmployedPerson,1210,c2020
+Toa Payoh,NoEmployedPerson,10015,c2020
+Woodlands,NoEmployedPerson,7133,c2020
+Yishun,NoEmployedPerson,8698,c2020
+Others,NoEmployedPerson,1698,c2020
+Ang Mo Kio,Below_1_000,1563,c2020
+Bedok,Below_1_000,2203,c2020
+Bishan,Below_1_000,508,c2020
+Bukit Batok,Below_1_000,847,c2020
+Bukit Merah,Below_1_000,1899,c2020
+Bukit Panjang,Below_1_000,656,c2020
+Bukit Timah,Below_1_000,294,c2020
+Choa Chu Kang,Below_1_000,893,c2020
+Clementi,Below_1_000,804,c2020
+Downtown Core,Below_1_000,21,c2020
+Geylang,Below_1_000,1030,c2020
+Hougang,Below_1_000,1475,c2020
+Jurong East,Below_1_000,550,c2020
+Jurong West,Below_1_000,1399,c2020
+Kallang,Below_1_000,1355,c2020
+Marine Parade,Below_1_000,339,c2020
+Novena,Below_1_000,397,c2020
+Outram,Below_1_000,393,c2020
+Pasir Ris,Below_1_000,587,c2020
+Punggol,Below_1_000,877,c2020
+Queenstown,Below_1_000,774,c2020
+River Valley,Below_1_000,27,c2020
+Sembawang,Below_1_000,586,c2020
+Sengkang,Below_1_000,1276,c2020
+Serangoon,Below_1_000,496,c2020
+Tampines,Below_1_000,1389,c2020
+Tanglin,Below_1_000,71,c2020
+Toa Payoh,Below_1_000,1296,c2020
+Woodlands,Below_1_000,1293,c2020
+Yishun,Below_1_000,1551,c2020
+Others,Below_1_000,139,c2020
+Ang Mo Kio,1_000_1_999,4228,c2020
+Bedok,1_000_1_999,5278,c2020
+Bishan,1_000_1_999,983,c2020
+Bukit Batok,1_000_1_999,3328,c2020
+Bukit Merah,1_000_1_999,4583,c2020
+Bukit Panjang,1_000_1_999,1664,c2020
+Bukit Timah,1_000_1_999,364,c2020
+Choa Chu Kang,1_000_1_999,2065,c2020
+Clementi,1_000_1_999,1656,c2020
+Downtown Core,1_000_1_999,22,c2020
+Geylang,1_000_1_999,2826,c2020
+Hougang,1_000_1_999,3992,c2020
+Jurong East,1_000_1_999,1642,c2020
+Jurong West,1_000_1_999,4460,c2020
+Kallang,1_000_1_999,3127,c2020
+Marine Parade,1_000_1_999,683,c2020
+Novena,1_000_1_999,792,c2020
+Outram,1_000_1_999,813,c2020
+Pasir Ris,1_000_1_999,1198,c2020
+Punggol,1_000_1_999,2397,c2020
+Queenstown,1_000_1_999,2398,c2020
+River Valley,1_000_1_999,80,c2020
+Sembawang,1_000_1_999,1395,c2020
+Sengkang,1_000_1_999,3166,c2020
+Serangoon,1_000_1_999,1444,c2020
+Tampines,1_000_1_999,4007,c2020
+Tanglin,1_000_1_999,84,c2020
+Toa Payoh,1_000_1_999,2987,c2020
+Woodlands,1_000_1_999,3913,c2020
+Yishun,1_000_1_999,4455,c2020
+Others,1_000_1_999,489,c2020
+Ang Mo Kio,2_000_2_999,3557,c2020
+Bedok,2_000_2_999,5220,c2020
+Bishan,2_000_2_999,910,c2020
+Bukit Batok,2_000_2_999,3006,c2020
+Bukit Merah,2_000_2_999,3464,c2020
+Bukit Panjang,2_000_2_999,2411,c2020
+Bukit Timah,2_000_2_999,455,c2020
+Choa Chu Kang,2_000_2_999,2776,c2020
+Clementi,2_000_2_999,1508,c2020
+Downtown Core,2_000_2_999,32,c2020
+Geylang,2_000_2_999,2849,c2020
+Hougang,2_000_2_999,4459,c2020
+Jurong East,2_000_2_999,1309,c2020
+Jurong West,2_000_2_999,4042,c2020
+Kallang,2_000_2_999,2379,c2020
+Marine Parade,2_000_2_999,647,c2020
+Novena,2_000_2_999,838,c2020
+Outram,2_000_2_999,504,c2020
+Pasir Ris,2_000_2_999,1398,c2020
+Punggol,2_000_2_999,2418,c2020
+Queenstown,2_000_2_999,1717,c2020
+River Valley,2_000_2_999,75,c2020
+Sembawang,2_000_2_999,1695,c2020
+Sengkang,2_000_2_999,3556,c2020
+Serangoon,2_000_2_999,1629,c2020
+Tampines,2_000_2_999,3907,c2020
+Tanglin,2_000_2_999,104,c2020
+Toa Payoh,2_000_2_999,2355,c2020
+Woodlands,2_000_2_999,4470,c2020
+Yishun,2_000_2_999,4912,c2020
+Others,2_000_2_999,576,c2020
+Ang Mo Kio,3_000_3_999,4035,c2020
+Bedok,3_000_3_999,5515,c2020
+Bishan,3_000_3_999,1252,c2020
+Bukit Batok,3_000_3_999,3160,c2020
+Bukit Merah,3_000_3_999,3463,c2020
+Bukit Panjang,3_000_3_999,2562,c2020
+Bukit Timah,3_000_3_999,349,c2020
+Choa Chu Kang,3_000_3_999,2860,c2020
+Clementi,3_000_3_999,1548,c2020
+Downtown Core,3_000_3_999,25,c2020
+Geylang,3_000_3_999,2671,c2020
+Hougang,3_000_3_999,4306,c2020
+Jurong East,3_000_3_999,1743,c2020
+Jurong West,3_000_3_999,4654,c2020
+Kallang,3_000_3_999,2041,c2020
+Marine Parade,3_000_3_999,741,c2020
+Novena,3_000_3_999,785,c2020
+Outram,3_000_3_999,392,c2020
+Pasir Ris,3_000_3_999,1701,c2020
+Punggol,3_000_3_999,3095,c2020
+Queenstown,3_000_3_999,1924,c2020
+River Valley,3_000_3_999,97,c2020
+Sembawang,3_000_3_999,2059,c2020
+Sengkang,3_000_3_999,3992,c2020
+Serangoon,3_000_3_999,1464,c2020
+Tampines,3_000_3_999,4611,c2020
+Tanglin,3_000_3_999,132,c2020
+Toa Payoh,3_000_3_999,2613,c2020
+Woodlands,3_000_3_999,5150,c2020
+Yishun,3_000_3_999,4836,c2020
+Others,3_000_3_999,398,c2020
+Ang Mo Kio,4_000_4_999,3355,c2020
+Bedok,4_000_4_999,4672,c2020
+Bishan,4_000_4_999,983,c2020
+Bukit Batok,4_000_4_999,3164,c2020
+Bukit Merah,4_000_4_999,2339,c2020
+Bukit Panjang,4_000_4_999,2496,c2020
+Bukit Timah,4_000_4_999,482,c2020
+Choa Chu Kang,4_000_4_999,3067,c2020
+Clementi,4_000_4_999,1419,c2020
+Downtown Core,4_000_4_999,47,c2020
+Geylang,4_000_4_999,2383,c2020
+Hougang,4_000_4_999,4039,c2020
+Jurong East,4_000_4_999,1635,c2020
+Jurong West,4_000_4_999,5268,c2020
+Kallang,4_000_4_999,1935,c2020
+Marine Parade,4_000_4_999,595,c2020
+Novena,4_000_4_999,726,c2020
+Outram,4_000_4_999,278,c2020
+Pasir Ris,4_000_4_999,1756,c2020
+Punggol,4_000_4_999,3060,c2020
+Queenstown,4_000_4_999,1673,c2020
+River Valley,4_000_4_999,59,c2020
+Sembawang,4_000_4_999,1958,c2020
+Sengkang,4_000_4_999,4292,c2020
+Serangoon,4_000_4_999,1415,c2020
+Tampines,4_000_4_999,4470,c2020
+Tanglin,4_000_4_999,127,c2020
+Toa Payoh,4_000_4_999,2503,c2020
+Woodlands,4_000_4_999,5015,c2020
+Yishun,4_000_4_999,4917,c2020
+Others,4_000_4_999,436,c2020
+Ang Mo Kio,5_000_5_999,3160,c2020
+Bedok,5_000_5_999,5050,c2020
+Bishan,5_000_5_999,1232,c2020
+Bukit Batok,5_000_5_999,3222,c2020
+Bukit Merah,5_000_5_999,2541,c2020
+Bukit Panjang,5_000_5_999,2626,c2020
+Bukit Timah,5_000_5_999,552,c2020
+Choa Chu Kang,5_000_5_999,3326,c2020
+Clementi,5_000_5_999,1593,c2020
+Downtown Core,5_000_5_999,48,c2020
+Geylang,5_000_5_999,2362,c2020
+Hougang,5_000_5_999,4139,c2020
+Jurong East,5_000_5_999,1737,c2020
+Jurong West,5_000_5_999,5273,c2020
+Kallang,5_000_5_999,1759,c2020
+Marine Parade,5_000_5_999,510,c2020
+Novena,5_000_5_999,721,c2020
+Outram,5_000_5_999,341,c2020
+Pasir Ris,5_000_5_999,2320,c2020
+Punggol,5_000_5_999,2974,c2020
+Queenstown,5_000_5_999,1515,c2020
+River Valley,5_000_5_999,80,c2020
+Sembawang,5_000_5_999,2097,c2020
+Sengkang,5_000_5_999,4286,c2020
+Serangoon,5_000_5_999,1769,c2020
+Tampines,5_000_5_999,4524,c2020
+Tanglin,5_000_5_999,191,c2020
+Toa Payoh,5_000_5_999,2078,c2020
+Woodlands,5_000_5_999,5568,c2020
+Yishun,5_000_5_999,5089,c2020
+Others,5_000_5_999,555,c2020
+Ang Mo Kio,6_000_6_999,2930,c2020
+Bedok,6_000_6_999,3898,c2020
+Bishan,6_000_6_999,1288,c2020
+Bukit Batok,6_000_6_999,2670,c2020
+Bukit Merah,6_000_6_999,2204,c2020
+Bukit Panjang,6_000_6_999,2543,c2020
+Bukit Timah,6_000_6_999,485,c2020
+Choa Chu Kang,6_000_6_999,3360,c2020
+Clementi,6_000_6_999,1535,c2020
+Downtown Core,6_000_6_999,45,c2020
+Geylang,6_000_6_999,2113,c2020
+Hougang,6_000_6_999,3907,c2020
+Jurong East,6_000_6_999,1591,c2020
+Jurong West,6_000_6_999,5349,c2020
+Kallang,6_000_6_999,1514,c2020
+Marine Parade,6_000_6_999,496,c2020
+Novena,6_000_6_999,568,c2020
+Outram,6_000_6_999,201,c2020
+Pasir Ris,6_000_6_999,2088,c2020
+Punggol,6_000_6_999,2988,c2020
+Queenstown,6_000_6_999,1355,c2020
+River Valley,6_000_6_999,90,c2020
+Sembawang,6_000_6_999,1924,c2020
+Sengkang,6_000_6_999,4742,c2020
+Serangoon,6_000_6_999,1578,c2020
+Tampines,6_000_6_999,4450,c2020
+Tanglin,6_000_6_999,109,c2020
+Toa Payoh,6_000_6_999,2094,c2020
+Woodlands,6_000_6_999,5199,c2020
+Yishun,6_000_6_999,4722,c2020
+Others,6_000_6_999,563,c2020
+Ang Mo Kio,7_000_7_999,2642,c2020
+Bedok,7_000_7_999,4251,c2020
+Bishan,7_000_7_999,1097,c2020
+Bukit Batok,7_000_7_999,2783,c2020
+Bukit Merah,7_000_7_999,2238,c2020
+Bukit Panjang,7_000_7_999,2438,c2020
+Bukit Timah,7_000_7_999,630,c2020
+Choa Chu Kang,7_000_7_999,3451,c2020
+Clementi,7_000_7_999,1362,c2020
+Downtown Core,7_000_7_999,20,c2020
+Geylang,7_000_7_999,1652,c2020
+Hougang,7_000_7_999,3469,c2020
+Jurong East,7_000_7_999,1403,c2020
+Jurong West,7_000_7_999,4861,c2020
+Kallang,7_000_7_999,1475,c2020
+Marine Parade,7_000_7_999,460,c2020
+Novena,7_000_7_999,587,c2020
+Outram,7_000_7_999,235,c2020
+Pasir Ris,7_000_7_999,2229,c2020
+Punggol,7_000_7_999,3256,c2020
+Queenstown,7_000_7_999,1304,c2020
+River Valley,7_000_7_999,92,c2020
+Sembawang,7_000_7_999,1940,c2020
+Sengkang,7_000_7_999,4359,c2020
+Serangoon,7_000_7_999,1776,c2020
+Tampines,7_000_7_999,4569,c2020
+Tanglin,7_000_7_999,155,c2020
+Toa Payoh,7_000_7_999,1749,c2020
+Woodlands,7_000_7_999,5039,c2020
+Yishun,7_000_7_999,4188,c2020
+Others,7_000_7_999,256,c2020
+Ang Mo Kio,8_000_8_999,2253,c2020
+Bedok,8_000_8_999,3360,c2020
+Bishan,8_000_8_999,1040,c2020
+Bukit Batok,8_000_8_999,2751,c2020
+Bukit Merah,8_000_8_999,1828,c2020
+Bukit Panjang,8_000_8_999,2536,c2020
+Bukit Timah,8_000_8_999,561,c2020
+Choa Chu Kang,8_000_8_999,3261,c2020
+Clementi,8_000_8_999,1215,c2020
+Downtown Core,8_000_8_999,49,c2020
+Geylang,8_000_8_999,1622,c2020
+Hougang,8_000_8_999,4147,c2020
+Jurong East,8_000_8_999,1223,c2020
+Jurong West,8_000_8_999,4703,c2020
+Kallang,8_000_8_999,1305,c2020
+Marine Parade,8_000_8_999,578,c2020
+Novena,8_000_8_999,732,c2020
+Outram,8_000_8_999,220,c2020
+Pasir Ris,8_000_8_999,1965,c2020
+Punggol,8_000_8_999,3290,c2020
+Queenstown,8_000_8_999,1267,c2020
+River Valley,8_000_8_999,87,c2020
+Sembawang,8_000_8_999,1844,c2020
+Sengkang,8_000_8_999,4236,c2020
+Serangoon,8_000_8_999,1539,c2020
+Tampines,8_000_8_999,3810,c2020
+Tanglin,8_000_8_999,182,c2020
+Toa Payoh,8_000_8_999,1984,c2020
+Woodlands,8_000_8_999,4605,c2020
+Yishun,8_000_8_999,3897,c2020
+Others,8_000_8_999,510,c2020
+Ang Mo Kio,9_000_9_999,2307,c2020
+Bedok,9_000_9_999,3712,c2020
+Bishan,9_000_9_999,986,c2020
+Bukit Batok,9_000_9_999,2371,c2020
+Bukit Merah,9_000_9_999,1801,c2020
+Bukit Panjang,9_000_9_999,2039,c2020
+Bukit Timah,9_000_9_999,503,c2020
+Choa Chu Kang,9_000_9_999,3095,c2020
+Clementi,9_000_9_999,1105,c2020
+Downtown Core,9_000_9_999,47,c2020
+Geylang,9_000_9_999,1616,c2020
+Hougang,9_000_9_999,3465,c2020
+Jurong East,9_000_9_999,1073,c2020
+Jurong West,9_000_9_999,4323,c2020
+Kallang,9_000_9_999,1345,c2020
+Marine Parade,9_000_9_999,439,c2020
+Novena,9_000_9_999,571,c2020
+Outram,9_000_9_999,213,c2020
+Pasir Ris,9_000_9_999,2489,c2020
+Punggol,9_000_9_999,3140,c2020
+Queenstown,9_000_9_999,1252,c2020
+River Valley,9_000_9_999,75,c2020
+Sembawang,9_000_9_999,1812,c2020
+Sengkang,9_000_9_999,4326,c2020
+Serangoon,9_000_9_999,1465,c2020
+Tampines,9_000_9_999,4037,c2020
+Tanglin,9_000_9_999,125,c2020
+Toa Payoh,9_000_9_999,1455,c2020
+Woodlands,9_000_9_999,4547,c2020
+Yishun,9_000_9_999,3430,c2020
+Others,9_000_9_999,375,c2020
+Ang Mo Kio,10_000_10_999,1923,c2020
+Bedok,10_000_10_999,3266,c2020
+Bishan,10_000_10_999,944,c2020
+Bukit Batok,10_000_10_999,2017,c2020
+Bukit Merah,10_000_10_999,1981,c2020
+Bukit Panjang,10_000_10_999,1736,c2020
+Bukit Timah,10_000_10_999,610,c2020
+Choa Chu Kang,10_000_10_999,2821,c2020
+Clementi,10_000_10_999,1194,c2020
+Downtown Core,10_000_10_999,53,c2020
+Geylang,10_000_10_999,1586,c2020
+Hougang,10_000_10_999,3056,c2020
+Jurong East,10_000_10_999,1011,c2020
+Jurong West,10_000_10_999,4121,c2020
+Kallang,10_000_10_999,1405,c2020
+Marine Parade,10_000_10_999,473,c2020
+Novena,10_000_10_999,541,c2020
+Outram,10_000_10_999,186,c2020
+Pasir Ris,10_000_10_999,2178,c2020
+Punggol,10_000_10_999,2916,c2020
+Queenstown,10_000_10_999,1144,c2020
+River Valley,10_000_10_999,74,c2020
+Sembawang,10_000_10_999,1632,c2020
+Sengkang,10_000_10_999,3842,c2020
+Serangoon,10_000_10_999,1337,c2020
+Tampines,10_000_10_999,3904,c2020
+Tanglin,10_000_10_999,183,c2020
+Toa Payoh,10_000_10_999,1474,c2020
+Woodlands,10_000_10_999,3481,c2020
+Yishun,10_000_10_999,3594,c2020
+Others,10_000_10_999,415,c2020
+Ang Mo Kio,11_000_11_999,1859,c2020
+Bedok,11_000_11_999,2685,c2020
+Bishan,11_000_11_999,970,c2020
+Bukit Batok,11_000_11_999,2197,c2020
+Bukit Merah,11_000_11_999,1704,c2020
+Bukit Panjang,11_000_11_999,1666,c2020
+Bukit Timah,11_000_11_999,530,c2020
+Choa Chu Kang,11_000_11_999,2581,c2020
+Clementi,11_000_11_999,1000,c2020
+Downtown Core,11_000_11_999,47,c2020
+Geylang,11_000_11_999,1398,c2020
+Hougang,11_000_11_999,2309,c2020
+Jurong East,11_000_11_999,945,c2020
+Jurong West,11_000_11_999,3514,c2020
+Kallang,11_000_11_999,1112,c2020
+Marine Parade,11_000_11_999,417,c2020
+Novena,11_000_11_999,501,c2020
+Outram,11_000_11_999,165,c2020
+Pasir Ris,11_000_11_999,2037,c2020
+Punggol,11_000_11_999,2598,c2020
+Queenstown,11_000_11_999,946,c2020
+River Valley,11_000_11_999,92,c2020
+Sembawang,11_000_11_999,1395,c2020
+Sengkang,11_000_11_999,3826,c2020
+Serangoon,11_000_11_999,1274,c2020
+Tampines,11_000_11_999,3382,c2020
+Tanglin,11_000_11_999,129,c2020
+Toa Payoh,11_000_11_999,1357,c2020
+Woodlands,11_000_11_999,3202,c2020
+Yishun,11_000_11_999,2961,c2020
+Others,11_000_11_999,352,c2020
+Ang Mo Kio,12_000_12_999,1332,c2020
+Bedok,12_000_12_999,2624,c2020
+Bishan,12_000_12_999,892,c2020
+Bukit Batok,12_000_12_999,1529,c2020
+Bukit Merah,12_000_12_999,1564,c2020
+Bukit Panjang,12_000_12_999,1661,c2020
+Bukit Timah,12_000_12_999,484,c2020
+Choa Chu Kang,12_000_12_999,2164,c2020
+Clementi,12_000_12_999,915,c2020
+Downtown Core,12_000_12_999,49,c2020
+Geylang,12_000_12_999,1056,c2020
+Hougang,12_000_12_999,2552,c2020
+Jurong East,12_000_12_999,812,c2020
+Jurong West,12_000_12_999,3240,c2020
+Kallang,12_000_12_999,1185,c2020
+Marine Parade,12_000_12_999,375,c2020
+Novena,12_000_12_999,404,c2020
+Outram,12_000_12_999,218,c2020
+Pasir Ris,12_000_12_999,2108,c2020
+Punggol,12_000_12_999,2487,c2020
+Queenstown,12_000_12_999,1156,c2020
+River Valley,12_000_12_999,79,c2020
+Sembawang,12_000_12_999,1218,c2020
+Sengkang,12_000_12_999,3096,c2020
+Serangoon,12_000_12_999,1045,c2020
+Tampines,12_000_12_999,3047,c2020
+Tanglin,12_000_12_999,157,c2020
+Toa Payoh,12_000_12_999,1247,c2020
+Woodlands,12_000_12_999,2799,c2020
+Yishun,12_000_12_999,2372,c2020
+Others,12_000_12_999,267,c2020
+Ang Mo Kio,13_000_13_999,1402,c2020
+Bedok,13_000_13_999,2515,c2020
+Bishan,13_000_13_999,862,c2020
+Bukit Batok,13_000_13_999,1544,c2020
+Bukit Merah,13_000_13_999,1340,c2020
+Bukit Panjang,13_000_13_999,1133,c2020
+Bukit Timah,13_000_13_999,459,c2020
+Choa Chu Kang,13_000_13_999,2075,c2020
+Clementi,13_000_13_999,917,c2020
+Downtown Core,13_000_13_999,47,c2020
+Geylang,13_000_13_999,922,c2020
+Hougang,13_000_13_999,2486,c2020
+Jurong East,13_000_13_999,688,c2020
+Jurong West,13_000_13_999,2981,c2020
+Kallang,13_000_13_999,948,c2020
+Marine Parade,13_000_13_999,294,c2020
+Novena,13_000_13_999,401,c2020
+Outram,13_000_13_999,136,c2020
+Pasir Ris,13_000_13_999,1593,c2020
+Punggol,13_000_13_999,2241,c2020
+Queenstown,13_000_13_999,906,c2020
+River Valley,13_000_13_999,54,c2020
+Sembawang,13_000_13_999,1339,c2020
+Sengkang,13_000_13_999,3019,c2020
+Serangoon,13_000_13_999,1061,c2020
+Tampines,13_000_13_999,2809,c2020
+Tanglin,13_000_13_999,142,c2020
+Toa Payoh,13_000_13_999,871,c2020
+Woodlands,13_000_13_999,2918,c2020
+Yishun,13_000_13_999,2265,c2020
+Others,13_000_13_999,106,c2020
+Ang Mo Kio,14_000_14_999,1222,c2020
+Bedok,14_000_14_999,1932,c2020
+Bishan,14_000_14_999,777,c2020
+Bukit Batok,14_000_14_999,1533,c2020
+Bukit Merah,14_000_14_999,1328,c2020
+Bukit Panjang,14_000_14_999,1135,c2020
+Bukit Timah,14_000_14_999,470,c2020
+Choa Chu Kang,14_000_14_999,2177,c2020
+Clementi,14_000_14_999,717,c2020
+Downtown Core,14_000_14_999,16,c2020
+Geylang,14_000_14_999,954,c2020
+Hougang,14_000_14_999,2129,c2020
+Jurong East,14_000_14_999,559,c2020
+Jurong West,14_000_14_999,2619,c2020
+Kallang,14_000_14_999,748,c2020
+Marine Parade,14_000_14_999,244,c2020
+Novena,14_000_14_999,299,c2020
+Outram,14_000_14_999,154,c2020
+Pasir Ris,14_000_14_999,1683,c2020
+Punggol,14_000_14_999,1772,c2020
+Queenstown,14_000_14_999,779,c2020
+River Valley,14_000_14_999,90,c2020
+Sembawang,14_000_14_999,1168,c2020
+Sengkang,14_000_14_999,2887,c2020
+Serangoon,14_000_14_999,1010,c2020
+Tampines,14_000_14_999,2351,c2020
+Tanglin,14_000_14_999,99,c2020
+Toa Payoh,14_000_14_999,893,c2020
+Woodlands,14_000_14_999,2183,c2020
+Yishun,14_000_14_999,1919,c2020
+Others,14_000_14_999,219,c2020
+Ang Mo Kio,15_000_17_499,2648,c2020
+Bedok,15_000_17_499,4056,c2020
+Bishan,15_000_17_499,1855,c2020
+Bukit Batok,15_000_17_499,2953,c2020
+Bukit Merah,15_000_17_499,3190,c2020
+Bukit Panjang,15_000_17_499,2574,c2020
+Bukit Timah,15_000_17_499,1248,c2020
+Choa Chu Kang,15_000_17_499,4052,c2020
+Clementi,15_000_17_499,1752,c2020
+Downtown Core,15_000_17_499,102,c2020
+Geylang,15_000_17_499,1764,c2020
+Hougang,15_000_17_499,3935,c2020
+Jurong East,15_000_17_499,1415,c2020
+Jurong West,15_000_17_499,5050,c2020
+Kallang,15_000_17_499,1843,c2020
+Marine Parade,15_000_17_499,792,c2020
+Novena,15_000_17_499,845,c2020
+Outram,15_000_17_499,327,c2020
+Pasir Ris,15_000_17_499,3387,c2020
+Punggol,15_000_17_499,4154,c2020
+Queenstown,15_000_17_499,2117,c2020
+River Valley,15_000_17_499,195,c2020
+Sembawang,15_000_17_499,1861,c2020
+Sengkang,15_000_17_499,6031,c2020
+Serangoon,15_000_17_499,2016,c2020
+Tampines,15_000_17_499,5335,c2020
+Tanglin,15_000_17_499,359,c2020
+Toa Payoh,15_000_17_499,2264,c2020
+Woodlands,15_000_17_499,4574,c2020
+Yishun,15_000_17_499,3720,c2020
+Others,15_000_17_499,625,c2020
+Ang Mo Kio,17_500_19_999,1815,c2020
+Bedok,17_500_19_999,3329,c2020
+Bishan,17_500_19_999,1558,c2020
+Bukit Batok,17_500_19_999,2097,c2020
+Bukit Merah,17_500_19_999,1994,c2020
+Bukit Panjang,17_500_19_999,1900,c2020
+Bukit Timah,17_500_19_999,1096,c2020
+Choa Chu Kang,17_500_19_999,2948,c2020
+Clementi,17_500_19_999,1333,c2020
+Downtown Core,17_500_19_999,70,c2020
+Geylang,17_500_19_999,1316,c2020
+Hougang,17_500_19_999,3114,c2020
+Jurong East,17_500_19_999,1007,c2020
+Jurong West,17_500_19_999,3024,c2020
+Kallang,17_500_19_999,1443,c2020
+Marine Parade,17_500_19_999,656,c2020
+Novena,17_500_19_999,706,c2020
+Outram,17_500_19_999,216,c2020
+Pasir Ris,17_500_19_999,2464,c2020
+Punggol,17_500_19_999,2833,c2020
+Queenstown,17_500_19_999,1535,c2020
+River Valley,17_500_19_999,197,c2020
+Sembawang,17_500_19_999,1537,c2020
+Sengkang,17_500_19_999,4007,c2020
+Serangoon,17_500_19_999,1816,c2020
+Tampines,17_500_19_999,3748,c2020
+Tanglin,17_500_19_999,400,c2020
+Toa Payoh,17_500_19_999,1548,c2020
+Woodlands,17_500_19_999,2687,c2020
+Yishun,17_500_19_999,2363,c2020
+Others,17_500_19_999,564,c2020
+Ang Mo Kio,20_000andOver,6532,c2020
+Bedok,20_000andOver,17168,c2020
+Bishan,20_000andOver,6896,c2020
+Bukit Batok,20_000andOver,7142,c2020
+Bukit Merah,20_000andOver,7794,c2020
+Bukit Panjang,20_000andOver,5416,c2020
+Bukit Timah,20_000andOver,11195,c2020
+Choa Chu Kang,20_000andOver,6588,c2020
+Clementi,20_000andOver,6045,c2020
+Downtown Core,20_000andOver,632,c2020
+Geylang,20_000andOver,4946,c2020
+Hougang,20_000andOver,9630,c2020
+Jurong East,20_000andOver,2614,c2020
+Jurong West,20_000andOver,6930,c2020
+Kallang,20_000andOver,5481,c2020
+Marine Parade,20_000andOver,4779,c2020
+Novena,20_000andOver,5021,c2020
+Outram,20_000andOver,868,c2020
+Pasir Ris,20_000andOver,7916,c2020
+Punggol,20_000andOver,6138,c2020
+Queenstown,20_000andOver,5516,c2020
+River Valley,20_000andOver,1860,c2020
+Sembawang,20_000andOver,2876,c2020
+Sengkang,20_000andOver,8815,c2020
+Serangoon,20_000andOver,8634,c2020
+Tampines,20_000andOver,9698,c2020
+Tanglin,20_000andOver,3977,c2020
+Toa Payoh,20_000andOver,6095,c2020
+Woodlands,20_000andOver,5064,c2020
+Yishun,20_000andOver,5515,c2020
+Others,20_000andOver,3691,c2020

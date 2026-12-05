@@ -1,0 +1,280 @@
+planning_area,category,value,source
+Ang Mo Kio,Total,132133,c2020
+Bedok,Total,218749,c2020
+Bishan,Total,69207,c2020
+Bukit Batok,Total,126128,c2020
+Bukit Merah,Total,119760,c2020
+Bukit Panjang,Total,106984,c2020
+Bukit Timah,Total,55430,c2020
+Choa Chu Kang,Total,148660,c2020
+Clementi,Total,72644,c2020
+Downtown Core,Total,2574,c2020
+Geylang,Total,89469,c2020
+Hougang,Total,178099,c2020
+Jurong East,Total,62724,c2020
+Jurong West,Total,203165,c2020
+Kallang,Total,82090,c2020
+Marine Parade,Total,34960,c2020
+Novena,Total,37018,c2020
+Outram,Total,14864,c2020
+Pasir Ris,Total,115103,c2020
+Punggol,Total,124455,c2020
+Queenstown,Total,74324,c2020
+River Valley,Total,7683,c2020
+Sembawang,Total,79446,c2020
+Sengkang,Total,186531,c2020
+Serangoon,Total,93371,c2020
+Tampines,Total,206627,c2020
+Tanglin,Total,15259,c2020
+Toa Payoh,Total,96560,c2020
+Woodlands,Total,190380,c2020
+Yishun,Total,172099,c2020
+Others,Total,23939,c2020
+Ang Mo Kio,NoQualification,20625,c2020
+Bedok,NoQualification,23987,c2020
+Bishan,NoQualification,5379,c2020
+Bukit Batok,NoQualification,12735,c2020
+Bukit Merah,NoQualification,18587,c2020
+Bukit Panjang,NoQualification,11486,c2020
+Bukit Timah,NoQualification,1895,c2020
+Choa Chu Kang,NoQualification,14196,c2020
+Clementi,NoQualification,8450,c2020
+Downtown Core,NoQualification,91,c2020
+Geylang,NoQualification,12384,c2020
+Hougang,NoQualification,20603,c2020
+Jurong East,NoQualification,8293,c2020
+Jurong West,NoQualification,24024,c2020
+Kallang,NoQualification,11979,c2020
+Marine Parade,NoQualification,2592,c2020
+Novena,NoQualification,3170,c2020
+Outram,NoQualification,2892,c2020
+Pasir Ris,NoQualification,7505,c2020
+Punggol,NoQualification,8601,c2020
+Queenstown,NoQualification,9717,c2020
+River Valley,NoQualification,97,c2020
+Sembawang,NoQualification,7036,c2020
+Sengkang,NoQualification,15853,c2020
+Serangoon,NoQualification,8673,c2020
+Tampines,NoQualification,20016,c2020
+Tanglin,NoQualification,275,c2020
+Toa Payoh,NoQualification,12462,c2020
+Woodlands,NoQualification,17982,c2020
+Yishun,NoQualification,20037,c2020
+Others,NoQualification,2199,c2020
+Ang Mo Kio,Primary,9551,c2020
+Bedok,Primary,13335,c2020
+Bishan,Primary,2374,c2020
+Bukit Batok,Primary,6954,c2020
+Bukit Merah,Primary,8076,c2020
+Bukit Panjang,Primary,6646,c2020
+Bukit Timah,Primary,857,c2020
+Choa Chu Kang,Primary,7722,c2020
+Clementi,Primary,3885,c2020
+Downtown Core,Primary,51,c2020
+Geylang,Primary,6278,c2020
+Hougang,Primary,10583,c2020
+Jurong East,Primary,4421,c2020
+Jurong West,Primary,13919,c2020
+Kallang,Primary,5788,c2020
+Marine Parade,Primary,1257,c2020
+Novena,Primary,1432,c2020
+Outram,Primary,1336,c2020
+Pasir Ris,Primary,4130,c2020
+Punggol,Primary,5214,c2020
+Queenstown,Primary,4007,c2020
+River Valley,Primary,57,c2020
+Sembawang,Primary,3806,c2020
+Sengkang,Primary,9249,c2020
+Serangoon,Primary,3945,c2020
+Tampines,Primary,10453,c2020
+Tanglin,Primary,135,c2020
+Toa Payoh,Primary,5576,c2020
+Woodlands,Primary,11809,c2020
+Yishun,Primary,10398,c2020
+Others,Primary,667,c2020
+Ang Mo Kio,LowerSecondary,12060,c2020
+Bedok,LowerSecondary,15887,c2020
+Bishan,LowerSecondary,4739,c2020
+Bukit Batok,LowerSecondary,10561,c2020
+Bukit Merah,LowerSecondary,10320,c2020
+Bukit Panjang,LowerSecondary,9501,c2020
+Bukit Timah,LowerSecondary,1587,c2020
+Choa Chu Kang,LowerSecondary,12165,c2020
+Clementi,LowerSecondary,5929,c2020
+Downtown Core,LowerSecondary,81,c2020
+Geylang,LowerSecondary,8239,c2020
+Hougang,LowerSecondary,15905,c2020
+Jurong East,LowerSecondary,6172,c2020
+Jurong West,LowerSecondary,18912,c2020
+Kallang,LowerSecondary,7785,c2020
+Marine Parade,LowerSecondary,2266,c2020
+Novena,LowerSecondary,2320,c2020
+Outram,LowerSecondary,1581,c2020
+Pasir Ris,LowerSecondary,7488,c2020
+Punggol,LowerSecondary,8595,c2020
+Queenstown,LowerSecondary,6215,c2020
+River Valley,LowerSecondary,127,c2020
+Sembawang,LowerSecondary,6632,c2020
+Sengkang,LowerSecondary,14270,c2020
+Serangoon,LowerSecondary,7145,c2020
+Tampines,LowerSecondary,16950,c2020
+Tanglin,LowerSecondary,343,c2020
+Toa Payoh,LowerSecondary,8330,c2020
+Woodlands,LowerSecondary,17673,c2020
+Yishun,LowerSecondary,16967,c2020
+Others,LowerSecondary,1393,c2020
+Ang Mo Kio,Secondary,21200,c2020
+Bedok,Secondary,36058,c2020
+Bishan,Secondary,9997,c2020
+Bukit Batok,Secondary,20076,c2020
+Bukit Merah,Secondary,17362,c2020
+Bukit Panjang,Secondary,18364,c2020
+Bukit Timah,Secondary,4420,c2020
+Choa Chu Kang,Secondary,25014,c2020
+Clementi,Secondary,10273,c2020
+Downtown Core,Secondary,153,c2020
+Geylang,Secondary,14003,c2020
+Hougang,Secondary,29994,c2020
+Jurong East,Secondary,10608,c2020
+Jurong West,Secondary,34903,c2020
+Kallang,Secondary,12015,c2020
+Marine Parade,Secondary,4647,c2020
+Novena,Secondary,4526,c2020
+Outram,Secondary,2041,c2020
+Pasir Ris,Secondary,20197,c2020
+Punggol,Secondary,18752,c2020
+Queenstown,Secondary,10389,c2020
+River Valley,Secondary,444,c2020
+Sembawang,Secondary,12253,c2020
+Sengkang,Secondary,28377,c2020
+Serangoon,Secondary,14107,c2020
+Tampines,Secondary,38437,c2020
+Tanglin,Secondary,981,c2020
+Toa Payoh,Secondary,15828,c2020
+Woodlands,Secondary,36202,c2020
+Yishun,Secondary,31231,c2020
+Others,Secondary,2712,c2020
+Ang Mo Kio,Post_Secondary_Non_Tertiary,12397,c2020
+Bedok,Post_Secondary_Non_Tertiary,22719,c2020
+Bishan,Post_Secondary_Non_Tertiary,5993,c2020
+Bukit Batok,Post_Secondary_Non_Tertiary,13684,c2020
+Bukit Merah,Post_Secondary_Non_Tertiary,10705,c2020
+Bukit Panjang,Post_Secondary_Non_Tertiary,12113,c2020
+Bukit Timah,Post_Secondary_Non_Tertiary,3999,c2020
+Choa Chu Kang,Post_Secondary_Non_Tertiary,20267,c2020
+Clementi,Post_Secondary_Non_Tertiary,6274,c2020
+Downtown Core,Post_Secondary_Non_Tertiary,154,c2020
+Geylang,Post_Secondary_Non_Tertiary,8891,c2020
+Hougang,Post_Secondary_Non_Tertiary,18891,c2020
+Jurong East,Post_Secondary_Non_Tertiary,6894,c2020
+Jurong West,Post_Secondary_Non_Tertiary,26830,c2020
+Kallang,Post_Secondary_Non_Tertiary,7066,c2020
+Marine Parade,Post_Secondary_Non_Tertiary,3097,c2020
+Novena,Post_Secondary_Non_Tertiary,3082,c2020
+Outram,Post_Secondary_Non_Tertiary,1186,c2020
+Pasir Ris,Post_Secondary_Non_Tertiary,13315,c2020
+Punggol,Post_Secondary_Non_Tertiary,13733,c2020
+Queenstown,Post_Secondary_Non_Tertiary,6238,c2020
+River Valley,Post_Secondary_Non_Tertiary,543,c2020
+Sembawang,Post_Secondary_Non_Tertiary,9356,c2020
+Sengkang,Post_Secondary_Non_Tertiary,20318,c2020
+Serangoon,Post_Secondary_Non_Tertiary,8935,c2020
+Tampines,Post_Secondary_Non_Tertiary,25158,c2020
+Tanglin,Post_Secondary_Non_Tertiary,875,c2020
+Toa Payoh,Post_Secondary_Non_Tertiary,9654,c2020
+Woodlands,Post_Secondary_Non_Tertiary,26313,c2020
+Yishun,Post_Secondary_Non_Tertiary,21503,c2020
+Others,Post_Secondary_Non_Tertiary,1702,c2020
+Ang Mo Kio,PolytechnicDiploma,10556,c2020
+Bedok,PolytechnicDiploma,17306,c2020
+Bishan,PolytechnicDiploma,5771,c2020
+Bukit Batok,PolytechnicDiploma,11727,c2020
+Bukit Merah,PolytechnicDiploma,8964,c2020
+Bukit Panjang,PolytechnicDiploma,11745,c2020
+Bukit Timah,PolytechnicDiploma,2662,c2020
+Choa Chu Kang,PolytechnicDiploma,17694,c2020
+Clementi,PolytechnicDiploma,5491,c2020
+Downtown Core,PolytechnicDiploma,152,c2020
+Geylang,PolytechnicDiploma,7173,c2020
+Hougang,PolytechnicDiploma,17296,c2020
+Jurong East,PolytechnicDiploma,5767,c2020
+Jurong West,PolytechnicDiploma,20837,c2020
+Kallang,PolytechnicDiploma,5444,c2020
+Marine Parade,PolytechnicDiploma,2032,c2020
+Novena,PolytechnicDiploma,2248,c2020
+Outram,PolytechnicDiploma,940,c2020
+Pasir Ris,PolytechnicDiploma,15053,c2020
+Punggol,PolytechnicDiploma,15455,c2020
+Queenstown,PolytechnicDiploma,5426,c2020
+River Valley,PolytechnicDiploma,307,c2020
+Sembawang,PolytechnicDiploma,9069,c2020
+Sengkang,PolytechnicDiploma,20627,c2020
+Serangoon,PolytechnicDiploma,7404,c2020
+Tampines,PolytechnicDiploma,23046,c2020
+Tanglin,PolytechnicDiploma,478,c2020
+Toa Payoh,PolytechnicDiploma,7501,c2020
+Woodlands,PolytechnicDiploma,23808,c2020
+Yishun,PolytechnicDiploma,18416,c2020
+Others,PolytechnicDiploma,1568,c2020
+Ang Mo Kio,ProfessionalQualificationandOtherDiploma,8508,c2020
+Bedok,ProfessionalQualificationandOtherDiploma,14389,c2020
+Bishan,ProfessionalQualificationandOtherDiploma,4458,c2020
+Bukit Batok,ProfessionalQualificationandOtherDiploma,8290,c2020
+Bukit Merah,ProfessionalQualificationandOtherDiploma,7289,c2020
+Bukit Panjang,ProfessionalQualificationandOtherDiploma,6300,c2020
+Bukit Timah,ProfessionalQualificationandOtherDiploma,3244,c2020
+Choa Chu Kang,ProfessionalQualificationandOtherDiploma,10582,c2020
+Clementi,ProfessionalQualificationandOtherDiploma,4306,c2020
+Downtown Core,ProfessionalQualificationandOtherDiploma,176,c2020
+Geylang,ProfessionalQualificationandOtherDiploma,5544,c2020
+Hougang,ProfessionalQualificationandOtherDiploma,12423,c2020
+Jurong East,ProfessionalQualificationandOtherDiploma,3968,c2020
+Jurong West,ProfessionalQualificationandOtherDiploma,15065,c2020
+Kallang,ProfessionalQualificationandOtherDiploma,4831,c2020
+Marine Parade,ProfessionalQualificationandOtherDiploma,2243,c2020
+Novena,ProfessionalQualificationandOtherDiploma,2522,c2020
+Outram,ProfessionalQualificationandOtherDiploma,676,c2020
+Pasir Ris,ProfessionalQualificationandOtherDiploma,8779,c2020
+Punggol,ProfessionalQualificationandOtherDiploma,10632,c2020
+Queenstown,ProfessionalQualificationandOtherDiploma,4573,c2020
+River Valley,ProfessionalQualificationandOtherDiploma,457,c2020
+Sembawang,ProfessionalQualificationandOtherDiploma,7039,c2020
+Sengkang,ProfessionalQualificationandOtherDiploma,15252,c2020
+Serangoon,ProfessionalQualificationandOtherDiploma,6085,c2020
+Tampines,ProfessionalQualificationandOtherDiploma,14477,c2020
+Tanglin,ProfessionalQualificationandOtherDiploma,915,c2020
+Toa Payoh,ProfessionalQualificationandOtherDiploma,6350,c2020
+Woodlands,ProfessionalQualificationandOtherDiploma,14688,c2020
+Yishun,ProfessionalQualificationandOtherDiploma,12736,c2020
+Others,ProfessionalQualificationandOtherDiploma,1172,c2020
+Ang Mo Kio,University,37234,c2020
+Bedok,University,75068,c2020
+Bishan,University,30497,c2020
+Bukit Batok,University,42101,c2020
+Bukit Merah,University,38458,c2020
+Bukit Panjang,University,30829,c2020
+Bukit Timah,University,36767,c2020
+Choa Chu Kang,University,41019,c2020
+Clementi,University,28038,c2020
+Downtown Core,University,1717,c2020
+Geylang,University,26956,c2020
+Hougang,University,52406,c2020
+Jurong East,University,16602,c2020
+Jurong West,University,48675,c2020
+Kallang,University,27184,c2020
+Marine Parade,University,16826,c2020
+Novena,University,17717,c2020
+Outram,University,4213,c2020
+Pasir Ris,University,38636,c2020
+Punggol,University,43473,c2020
+Queenstown,University,27759,c2020
+River Valley,University,5650,c2020
+Sembawang,University,24255,c2020
+Sengkang,University,62586,c2020
+Serangoon,University,37075,c2020
+Tampines,University,58090,c2020
+Tanglin,University,11257,c2020
+Toa Payoh,University,30858,c2020
+Woodlands,University,41904,c2020
+Yishun,University,40809,c2020
+Others,University,12527,c2020

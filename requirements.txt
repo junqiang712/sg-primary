@@ -1,0 +1,13 @@
+# 数据抓取与整理
+requests>=2.31
+pandas>=2.1
+numpy>=1.26
+beautifulsoup4>=4.12
+lxml>=5.0
+openpyxl>=3.1
+# 训练与回测
+lightgbm>=4.3
+scikit-learn>=1.4
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.8

@@ -1,0 +1,481 @@
+planning_area,category,value,source
+Ang Mo Kio,Total,86000,ghs2025
+Bedok,Total,144400,ghs2025
+Bishan,Total,44200,ghs2025
+Bukit Batok,Total,101400,ghs2025
+Bukit Merah,Total,71300,ghs2025
+Bukit Panjang,Total,80600,ghs2025
+Bukit Timah,Total,39200,ghs2025
+Choa Chu Kang,Total,110900,ghs2025
+Clementi,Total,59100,ghs2025
+Geylang,Total,70200,ghs2025
+Hougang,Total,129100,ghs2025
+Jurong East,Total,42200,ghs2025
+Jurong West,Total,152800,ghs2025
+Kallang,Total,57000,ghs2025
+Marine Parade,Total,24500,ghs2025
+Novena,Total,29000,ghs2025
+Outram,Total,6600,ghs2025
+Pasir Ris,Total,83600,ghs2025
+Punggol,Total,120100,ghs2025
+Queenstown,Total,59700,ghs2025
+Sembawang,Total,67600,ghs2025
+Sengkang,Total,168900,ghs2025
+Serangoon,Total,64100,ghs2025
+Tampines,Total,171900,ghs2025
+Tanglin,Total,11400,ghs2025
+Tengah,Total,11500,ghs2025
+Toa Payoh,Total,78400,ghs2025
+Woodlands,Total,144300,ghs2025
+Yishun,Total,125100,ghs2025
+Others,Total,23900,ghs2025
+Ang Mo Kio,Below_1_000,3900,ghs2025
+Bedok,Below_1_000,5400,ghs2025
+Bishan,Below_1_000,1500,ghs2025
+Bukit Batok,Below_1_000,4500,ghs2025
+Bukit Merah,Below_1_000,2800,ghs2025
+Bukit Panjang,Below_1_000,4100,ghs2025
+Bukit Timah,Below_1_000,1300,ghs2025
+Choa Chu Kang,Below_1_000,4800,ghs2025
+Clementi,Below_1_000,1900,ghs2025
+Geylang,Below_1_000,3000,ghs2025
+Hougang,Below_1_000,3900,ghs2025
+Jurong East,Below_1_000,1500,ghs2025
+Jurong West,Below_1_000,5700,ghs2025
+Kallang,Below_1_000,2400,ghs2025
+Marine Parade,Below_1_000,1400,ghs2025
+Novena,Below_1_000,1100,ghs2025
+Outram,Below_1_000,200,ghs2025
+Pasir Ris,Below_1_000,3600,ghs2025
+Punggol,Below_1_000,5400,ghs2025
+Queenstown,Below_1_000,2700,ghs2025
+Sembawang,Below_1_000,2700,ghs2025
+Sengkang,Below_1_000,6900,ghs2025
+Serangoon,Below_1_000,2200,ghs2025
+Tampines,Below_1_000,5300,ghs2025
+Tanglin,Below_1_000,100,ghs2025
+Tengah,Below_1_000,400,ghs2025
+Toa Payoh,Below_1_000,2100,ghs2025
+Woodlands,Below_1_000,5200,ghs2025
+Yishun,Below_1_000,5200,ghs2025
+Others,Below_1_000,1000,ghs2025
+Ang Mo Kio,1_000_1_999,11000,ghs2025
+Bedok,1_000_1_999,13200,ghs2025
+Bishan,1_000_1_999,3500,ghs2025
+Bukit Batok,1_000_1_999,8400,ghs2025
+Bukit Merah,1_000_1_999,8600,ghs2025
+Bukit Panjang,1_000_1_999,8500,ghs2025
+Bukit Timah,1_000_1_999,2100,ghs2025
+Choa Chu Kang,1_000_1_999,10000,ghs2025
+Clementi,1_000_1_999,4900,ghs2025
+Geylang,1_000_1_999,7800,ghs2025
+Hougang,1_000_1_999,14200,ghs2025
+Jurong East,1_000_1_999,5000,ghs2025
+Jurong West,1_000_1_999,15400,ghs2025
+Kallang,1_000_1_999,6300,ghs2025
+Marine Parade,1_000_1_999,2500,ghs2025
+Novena,1_000_1_999,2100,ghs2025
+Outram,1_000_1_999,1400,ghs2025
+Pasir Ris,1_000_1_999,6900,ghs2025
+Punggol,1_000_1_999,8800,ghs2025
+Queenstown,1_000_1_999,5500,ghs2025
+Sembawang,1_000_1_999,6100,ghs2025
+Sengkang,1_000_1_999,14200,ghs2025
+Serangoon,1_000_1_999,6400,ghs2025
+Tampines,1_000_1_999,14700,ghs2025
+Tanglin,1_000_1_999,400,ghs2025
+Tengah,1_000_1_999,400,ghs2025
+Toa Payoh,1_000_1_999,7500,ghs2025
+Woodlands,1_000_1_999,12800,ghs2025
+Yishun,1_000_1_999,13000,ghs2025
+Others,1_000_1_999,1600,ghs2025
+Ang Mo Kio,2_000_2_999,9300,ghs2025
+Bedok,2_000_2_999,14500,ghs2025
+Bishan,2_000_2_999,2400,ghs2025
+Bukit Batok,2_000_2_999,10200,ghs2025
+Bukit Merah,2_000_2_999,6900,ghs2025
+Bukit Panjang,2_000_2_999,9000,ghs2025
+Bukit Timah,2_000_2_999,900,ghs2025
+Choa Chu Kang,2_000_2_999,10100,ghs2025
+Clementi,2_000_2_999,4900,ghs2025
+Geylang,2_000_2_999,7600,ghs2025
+Hougang,2_000_2_999,13400,ghs2025
+Jurong East,2_000_2_999,6100,ghs2025
+Jurong West,2_000_2_999,17400,ghs2025
+Kallang,2_000_2_999,5100,ghs2025
+Marine Parade,2_000_2_999,1500,ghs2025
+Novena,2_000_2_999,1800,ghs2025
+Outram,2_000_2_999,900,ghs2025
+Pasir Ris,2_000_2_999,5400,ghs2025
+Punggol,2_000_2_999,9400,ghs2025
+Queenstown,2_000_2_999,6000,ghs2025
+Sembawang,2_000_2_999,6100,ghs2025
+Sengkang,2_000_2_999,15700,ghs2025
+Serangoon,2_000_2_999,5600,ghs2025
+Tampines,2_000_2_999,15900,ghs2025
+Tanglin,2_000_2_999,300,ghs2025
+Tengah,2_000_2_999,400,ghs2025
+Toa Payoh,2_000_2_999,6500,ghs2025
+Woodlands,2_000_2_999,16400,ghs2025
+Yishun,2_000_2_999,15400,ghs2025
+Others,2_000_2_999,1200,ghs2025
+Ang Mo Kio,3_000_3_999,9500,ghs2025
+Bedok,3_000_3_999,16800,ghs2025
+Bishan,3_000_3_999,3100,ghs2025
+Bukit Batok,3_000_3_999,11300,ghs2025
+Bukit Merah,3_000_3_999,7000,ghs2025
+Bukit Panjang,3_000_3_999,8700,ghs2025
+Bukit Timah,3_000_3_999,1500,ghs2025
+Choa Chu Kang,3_000_3_999,11200,ghs2025
+Clementi,3_000_3_999,4300,ghs2025
+Geylang,3_000_3_999,7700,ghs2025
+Hougang,3_000_3_999,13400,ghs2025
+Jurong East,3_000_3_999,4500,ghs2025
+Jurong West,3_000_3_999,19300,ghs2025
+Kallang,3_000_3_999,5200,ghs2025
+Marine Parade,3_000_3_999,2100,ghs2025
+Novena,3_000_3_999,2200,ghs2025
+Outram,3_000_3_999,500,ghs2025
+Pasir Ris,3_000_3_999,7600,ghs2025
+Punggol,3_000_3_999,11000,ghs2025
+Queenstown,3_000_3_999,3600,ghs2025
+Sembawang,3_000_3_999,7800,ghs2025
+Sengkang,3_000_3_999,17200,ghs2025
+Serangoon,3_000_3_999,5100,ghs2025
+Tampines,3_000_3_999,19000,ghs2025
+Tanglin,3_000_3_999,200,ghs2025
+Tengah,3_000_3_999,1000,ghs2025
+Toa Payoh,3_000_3_999,7000,ghs2025
+Woodlands,3_000_3_999,20000,ghs2025
+Yishun,3_000_3_999,16800,ghs2025
+Others,3_000_3_999,1600,ghs2025
+Ang Mo Kio,4_000_4_999,6900,ghs2025
+Bedok,4_000_4_999,11800,ghs2025
+Bishan,4_000_4_999,2600,ghs2025
+Bukit Batok,4_000_4_999,9900,ghs2025
+Bukit Merah,4_000_4_999,4700,ghs2025
+Bukit Panjang,4_000_4_999,6800,ghs2025
+Bukit Timah,4_000_4_999,1100,ghs2025
+Choa Chu Kang,4_000_4_999,11600,ghs2025
+Clementi,4_000_4_999,3800,ghs2025
+Geylang,4_000_4_999,5800,ghs2025
+Hougang,4_000_4_999,12700,ghs2025
+Jurong East,4_000_4_999,4000,ghs2025
+Jurong West,4_000_4_999,17700,ghs2025
+Kallang,4_000_4_999,4800,ghs2025
+Marine Parade,4_000_4_999,1500,ghs2025
+Novena,4_000_4_999,1200,ghs2025
+Outram,4_000_4_999,500,ghs2025
+Pasir Ris,4_000_4_999,7600,ghs2025
+Punggol,4_000_4_999,10800,ghs2025
+Queenstown,4_000_4_999,3700,ghs2025
+Sembawang,4_000_4_999,7000,ghs2025
+Sengkang,4_000_4_999,13800,ghs2025
+Serangoon,4_000_4_999,4200,ghs2025
+Tampines,4_000_4_999,16200,ghs2025
+Tanglin,4_000_4_999,300,ghs2025
+Tengah,4_000_4_999,500,ghs2025
+Toa Payoh,4_000_4_999,6000,ghs2025
+Woodlands,4_000_4_999,16600,ghs2025
+Yishun,4_000_4_999,13600,ghs2025
+Others,4_000_4_999,1300,ghs2025
+Ang Mo Kio,5_000_5_999,7200,ghs2025
+Bedok,5_000_5_999,10400,ghs2025
+Bishan,5_000_5_999,2500,ghs2025
+Bukit Batok,5_000_5_999,8400,ghs2025
+Bukit Merah,5_000_5_999,4400,ghs2025
+Bukit Panjang,5_000_5_999,6500,ghs2025
+Bukit Timah,5_000_5_999,2100,ghs2025
+Choa Chu Kang,5_000_5_999,10600,ghs2025
+Clementi,5_000_5_999,3600,ghs2025
+Geylang,5_000_5_999,5100,ghs2025
+Hougang,5_000_5_999,9900,ghs2025
+Jurong East,5_000_5_999,3500,ghs2025
+Jurong West,5_000_5_999,14100,ghs2025
+Kallang,5_000_5_999,4200,ghs2025
+Marine Parade,5_000_5_999,1400,ghs2025
+Novena,5_000_5_999,2000,ghs2025
+Outram,5_000_5_999,400,ghs2025
+Pasir Ris,5_000_5_999,6900,ghs2025
+Punggol,5_000_5_999,10300,ghs2025
+Queenstown,5_000_5_999,3500,ghs2025
+Sembawang,5_000_5_999,5600,ghs2025
+Sengkang,5_000_5_999,14100,ghs2025
+Serangoon,5_000_5_999,5500,ghs2025
+Tampines,5_000_5_999,15700,ghs2025
+Tanglin,5_000_5_999,500,ghs2025
+Tengah,5_000_5_999,1400,ghs2025
+Toa Payoh,5_000_5_999,5800,ghs2025
+Woodlands,5_000_5_999,15700,ghs2025
+Yishun,5_000_5_999,12100,ghs2025
+Others,5_000_5_999,1500,ghs2025
+Ang Mo Kio,6_000_6_999,5800,ghs2025
+Bedok,6_000_6_999,7900,ghs2025
+Bishan,6_000_6_999,2200,ghs2025
+Bukit Batok,6_000_6_999,7100,ghs2025
+Bukit Merah,6_000_6_999,3400,ghs2025
+Bukit Panjang,6_000_6_999,6000,ghs2025
+Bukit Timah,6_000_6_999,1100,ghs2025
+Choa Chu Kang,6_000_6_999,8600,ghs2025
+Clementi,6_000_6_999,3400,ghs2025
+Geylang,6_000_6_999,3500,ghs2025
+Hougang,6_000_6_999,8300,ghs2025
+Jurong East,6_000_6_999,3800,ghs2025
+Jurong West,6_000_6_999,12800,ghs2025
+Kallang,6_000_6_999,3300,ghs2025
+Marine Parade,6_000_6_999,1100,ghs2025
+Novena,6_000_6_999,1600,ghs2025
+Outram,6_000_6_999,300,ghs2025
+Pasir Ris,6_000_6_999,6800,ghs2025
+Punggol,6_000_6_999,9000,ghs2025
+Queenstown,6_000_6_999,3500,ghs2025
+Sembawang,6_000_6_999,6000,ghs2025
+Sengkang,6_000_6_999,12400,ghs2025
+Serangoon,6_000_6_999,3200,ghs2025
+Tampines,6_000_6_999,12700,ghs2025
+Tanglin,6_000_6_999,700,ghs2025
+Tengah,6_000_6_999,1100,ghs2025
+Toa Payoh,6_000_6_999,5900,ghs2025
+Woodlands,6_000_6_999,12200,ghs2025
+Yishun,6_000_6_999,9000,ghs2025
+Others,6_000_6_999,1100,ghs2025
+Ang Mo Kio,7_000_7_999,4200,ghs2025
+Bedok,7_000_7_999,7300,ghs2025
+Bishan,7_000_7_999,2400,ghs2025
+Bukit Batok,7_000_7_999,5600,ghs2025
+Bukit Merah,7_000_7_999,5200,ghs2025
+Bukit Panjang,7_000_7_999,4500,ghs2025
+Bukit Timah,7_000_7_999,1500,ghs2025
+Choa Chu Kang,7_000_7_999,7700,ghs2025
+Clementi,7_000_7_999,3400,ghs2025
+Geylang,7_000_7_999,3500,ghs2025
+Hougang,7_000_7_999,6300,ghs2025
+Jurong East,7_000_7_999,2100,ghs2025
+Jurong West,7_000_7_999,9800,ghs2025
+Kallang,7_000_7_999,2500,ghs2025
+Marine Parade,7_000_7_999,800,ghs2025
+Novena,7_000_7_999,700,ghs2025
+Outram,7_000_7_999,200,ghs2025
+Pasir Ris,7_000_7_999,5500,ghs2025
+Punggol,7_000_7_999,8300,ghs2025
+Queenstown,7_000_7_999,3600,ghs2025
+Sembawang,7_000_7_999,3600,ghs2025
+Sengkang,7_000_7_999,11800,ghs2025
+Serangoon,7_000_7_999,3600,ghs2025
+Tampines,7_000_7_999,11700,ghs2025
+Tanglin,7_000_7_999,600,ghs2025
+Tengah,7_000_7_999,1300,ghs2025
+Toa Payoh,7_000_7_999,4400,ghs2025
+Woodlands,7_000_7_999,8800,ghs2025
+Yishun,7_000_7_999,8000,ghs2025
+Others,7_000_7_999,700,ghs2025
+Ang Mo Kio,8_000_8_999,4400,ghs2025
+Bedok,8_000_8_999,6700,ghs2025
+Bishan,8_000_8_999,2400,ghs2025
+Bukit Batok,8_000_8_999,5500,ghs2025
+Bukit Merah,8_000_8_999,3000,ghs2025
+Bukit Panjang,8_000_8_999,4200,ghs2025
+Bukit Timah,8_000_8_999,1700,ghs2025
+Choa Chu Kang,8_000_8_999,6600,ghs2025
+Clementi,8_000_8_999,2300,ghs2025
+Geylang,8_000_8_999,3300,ghs2025
+Hougang,8_000_8_999,6700,ghs2025
+Jurong East,8_000_8_999,2200,ghs2025
+Jurong West,8_000_8_999,7800,ghs2025
+Kallang,8_000_8_999,3100,ghs2025
+Marine Parade,8_000_8_999,1200,ghs2025
+Novena,8_000_8_999,900,ghs2025
+Outram,8_000_8_999,600,ghs2025
+Pasir Ris,8_000_8_999,4200,ghs2025
+Punggol,8_000_8_999,6900,ghs2025
+Queenstown,8_000_8_999,2200,ghs2025
+Sembawang,8_000_8_999,4100,ghs2025
+Sengkang,8_000_8_999,8800,ghs2025
+Serangoon,8_000_8_999,3500,ghs2025
+Tampines,8_000_8_999,8700,ghs2025
+Tanglin,8_000_8_999,400,ghs2025
+Tengah,8_000_8_999,1500,ghs2025
+Toa Payoh,8_000_8_999,3900,ghs2025
+Woodlands,8_000_8_999,9000,ghs2025
+Yishun,8_000_8_999,6300,ghs2025
+Others,8_000_8_999,1100,ghs2025
+Ang Mo Kio,9_000_9_999,3300,ghs2025
+Bedok,9_000_9_999,5200,ghs2025
+Bishan,9_000_9_999,2000,ghs2025
+Bukit Batok,9_000_9_999,5000,ghs2025
+Bukit Merah,9_000_9_999,3200,ghs2025
+Bukit Panjang,9_000_9_999,3900,ghs2025
+Bukit Timah,9_000_9_999,900,ghs2025
+Choa Chu Kang,9_000_9_999,5700,ghs2025
+Clementi,9_000_9_999,2800,ghs2025
+Geylang,9_000_9_999,2300,ghs2025
+Hougang,9_000_9_999,5200,ghs2025
+Jurong East,9_000_9_999,1900,ghs2025
+Jurong West,9_000_9_999,5500,ghs2025
+Kallang,9_000_9_999,2400,ghs2025
+Marine Parade,9_000_9_999,800,ghs2025
+Novena,9_000_9_999,1700,ghs2025
+Outram,9_000_9_999,100,ghs2025
+Pasir Ris,9_000_9_999,5100,ghs2025
+Punggol,9_000_9_999,6100,ghs2025
+Queenstown,9_000_9_999,2800,ghs2025
+Sembawang,9_000_9_999,2700,ghs2025
+Sengkang,9_000_9_999,9100,ghs2025
+Serangoon,9_000_9_999,2500,ghs2025
+Tampines,9_000_9_999,10000,ghs2025
+Tanglin,9_000_9_999,400,ghs2025
+Tengah,9_000_9_999,900,ghs2025
+Toa Payoh,9_000_9_999,4300,ghs2025
+Woodlands,9_000_9_999,5600,ghs2025
+Yishun,9_000_9_999,4700,ghs2025
+Others,9_000_9_999,800,ghs2025
+Ang Mo Kio,10_000_10_999,3400,ghs2025
+Bedok,10_000_10_999,5400,ghs2025
+Bishan,10_000_10_999,2300,ghs2025
+Bukit Batok,10_000_10_999,4800,ghs2025
+Bukit Merah,10_000_10_999,2900,ghs2025
+Bukit Panjang,10_000_10_999,2200,ghs2025
+Bukit Timah,10_000_10_999,2100,ghs2025
+Choa Chu Kang,10_000_10_999,4400,ghs2025
+Clementi,10_000_10_999,3400,ghs2025
+Geylang,10_000_10_999,2600,ghs2025
+Hougang,10_000_10_999,5800,ghs2025
+Jurong East,10_000_10_999,1600,ghs2025
+Jurong West,10_000_10_999,6200,ghs2025
+Kallang,10_000_10_999,2200,ghs2025
+Marine Parade,10_000_10_999,1100,ghs2025
+Novena,10_000_10_999,1400,ghs2025
+Outram,10_000_10_999,100,ghs2025
+Pasir Ris,10_000_10_999,3700,ghs2025
+Punggol,10_000_10_999,6400,ghs2025
+Queenstown,10_000_10_999,3300,ghs2025
+Sembawang,10_000_10_999,3700,ghs2025
+Sengkang,10_000_10_999,8800,ghs2025
+Serangoon,10_000_10_999,2800,ghs2025
+Tampines,10_000_10_999,7100,ghs2025
+Tanglin,10_000_10_999,400,ghs2025
+Tengah,10_000_10_999,1000,ghs2025
+Toa Payoh,10_000_10_999,3600,ghs2025
+Woodlands,10_000_10_999,5300,ghs2025
+Yishun,10_000_10_999,3900,ghs2025
+Others,10_000_10_999,800,ghs2025
+Ang Mo Kio,11_000_11_999,2300,ghs2025
+Bedok,11_000_11_999,5100,ghs2025
+Bishan,11_000_11_999,2200,ghs2025
+Bukit Batok,11_000_11_999,3400,ghs2025
+Bukit Merah,11_000_11_999,2700,ghs2025
+Bukit Panjang,11_000_11_999,2900,ghs2025
+Bukit Timah,11_000_11_999,1600,ghs2025
+Choa Chu Kang,11_000_11_999,3200,ghs2025
+Clementi,11_000_11_999,2300,ghs2025
+Geylang,11_000_11_999,2400,ghs2025
+Hougang,11_000_11_999,3600,ghs2025
+Jurong East,11_000_11_999,1400,ghs2025
+Jurong West,11_000_11_999,5000,ghs2025
+Kallang,11_000_11_999,1800,ghs2025
+Marine Parade,11_000_11_999,1000,ghs2025
+Novena,11_000_11_999,1700,ghs2025
+Outram,11_000_11_999,300,ghs2025
+Pasir Ris,11_000_11_999,2500,ghs2025
+Punggol,11_000_11_999,5400,ghs2025
+Queenstown,11_000_11_999,2400,ghs2025
+Sembawang,11_000_11_999,2400,ghs2025
+Sengkang,11_000_11_999,7200,ghs2025
+Serangoon,11_000_11_999,2300,ghs2025
+Tampines,11_000_11_999,6100,ghs2025
+Tanglin,11_000_11_999,300,ghs2025
+Tengah,11_000_11_999,500,ghs2025
+Toa Payoh,11_000_11_999,2900,ghs2025
+Woodlands,11_000_11_999,3700,ghs2025
+Yishun,11_000_11_999,3600,ghs2025
+Others,11_000_11_999,700,ghs2025
+Ang Mo Kio,12_000_14_999,5600,ghs2025
+Bedok,12_000_14_999,9300,ghs2025
+Bishan,12_000_14_999,4200,ghs2025
+Bukit Batok,12_000_14_999,7200,ghs2025
+Bukit Merah,12_000_14_999,5400,ghs2025
+Bukit Panjang,12_000_14_999,6100,ghs2025
+Bukit Timah,12_000_14_999,4500,ghs2025
+Choa Chu Kang,12_000_14_999,7500,ghs2025
+Clementi,12_000_14_999,5500,ghs2025
+Geylang,12_000_14_999,6200,ghs2025
+Hougang,12_000_14_999,11400,ghs2025
+Jurong East,12_000_14_999,2500,ghs2025
+Jurong West,12_000_14_999,7700,ghs2025
+Kallang,12_000_14_999,4300,ghs2025
+Marine Parade,12_000_14_999,1500,ghs2025
+Novena,12_000_14_999,2000,ghs2025
+Outram,12_000_14_999,500,ghs2025
+Pasir Ris,12_000_14_999,7100,ghs2025
+Punggol,12_000_14_999,9800,ghs2025
+Queenstown,12_000_14_999,6700,ghs2025
+Sembawang,12_000_14_999,4800,ghs2025
+Sengkang,12_000_14_999,12600,ghs2025
+Serangoon,12_000_14_999,5600,ghs2025
+Tampines,12_000_14_999,12900,ghs2025
+Tanglin,12_000_14_999,800,ghs2025
+Tengah,12_000_14_999,700,ghs2025
+Toa Payoh,12_000_14_999,6500,ghs2025
+Woodlands,12_000_14_999,6600,ghs2025
+Yishun,12_000_14_999,6400,ghs2025
+Others,12_000_14_999,1500,ghs2025
+Ang Mo Kio,15_000_19_999,4100,ghs2025
+Bedok,15_000_19_999,10200,ghs2025
+Bishan,15_000_19_999,4800,ghs2025
+Bukit Batok,15_000_19_999,5700,ghs2025
+Bukit Merah,15_000_19_999,4800,ghs2025
+Bukit Panjang,15_000_19_999,4400,ghs2025
+Bukit Timah,15_000_19_999,5000,ghs2025
+Choa Chu Kang,15_000_19_999,5200,ghs2025
+Clementi,15_000_19_999,6300,ghs2025
+Geylang,15_000_19_999,4800,ghs2025
+Hougang,15_000_19_999,7000,ghs2025
+Jurong East,15_000_19_999,1200,ghs2025
+Jurong West,15_000_19_999,4900,ghs2025
+Kallang,15_000_19_999,3800,ghs2025
+Marine Parade,15_000_19_999,2200,ghs2025
+Novena,15_000_19_999,2900,ghs2025
+Outram,15_000_19_999,300,ghs2025
+Pasir Ris,15_000_19_999,5000,ghs2025
+Punggol,15_000_19_999,7900,ghs2025
+Queenstown,15_000_19_999,4400,ghs2025
+Sembawang,15_000_19_999,2600,ghs2025
+Sengkang,15_000_19_999,9700,ghs2025
+Serangoon,15_000_19_999,3700,ghs2025
+Tampines,15_000_19_999,7700,ghs2025
+Tanglin,15_000_19_999,1400,ghs2025
+Tengah,15_000_19_999,300,ghs2025
+Toa Payoh,15_000_19_999,6200,ghs2025
+Woodlands,15_000_19_999,4000,ghs2025
+Yishun,15_000_19_999,4600,ghs2025
+Others,15_000_19_999,2200,ghs2025
+Ang Mo Kio,20_000andOver,4900,ghs2025
+Bedok,20_000andOver,15300,ghs2025
+Bishan,20_000andOver,6200,ghs2025
+Bukit Batok,20_000andOver,4500,ghs2025
+Bukit Merah,20_000andOver,6200,ghs2025
+Bukit Panjang,20_000andOver,2900,ghs2025
+Bukit Timah,20_000andOver,11900,ghs2025
+Choa Chu Kang,20_000andOver,3500,ghs2025
+Clementi,20_000andOver,6400,ghs2025
+Geylang,20_000andOver,4800,ghs2025
+Hougang,20_000andOver,7200,ghs2025
+Jurong East,20_000andOver,1000,ghs2025
+Jurong West,20_000andOver,3500,ghs2025
+Kallang,20_000andOver,5700,ghs2025
+Marine Parade,20_000andOver,4600,ghs2025
+Novena,20_000andOver,5800,ghs2025
+Outram,20_000andOver,400,ghs2025
+Pasir Ris,20_000andOver,5900,ghs2025
+Punggol,20_000andOver,4600,ghs2025
+Queenstown,20_000andOver,5900,ghs2025
+Sembawang,20_000andOver,2400,ghs2025
+Sengkang,20_000andOver,6700,ghs2025
+Serangoon,20_000andOver,7900,ghs2025
+Tampines,20_000andOver,8000,ghs2025
+Tanglin,20_000andOver,4600,ghs2025
+Tengah,20_000andOver,100,ghs2025
+Toa Payoh,20_000andOver,5700,ghs2025
+Woodlands,20_000andOver,2500,ghs2025
+Yishun,20_000andOver,2400,ghs2025
+Others,20_000andOver,6900,ghs2025

@@ -1,0 +1,280 @@
+planning_area,category,value,source
+Ang Mo Kio,Total,60220,c2020
+Bedok,Total,97551,c2020
+Bishan,Total,29445,c2020
+Bukit Batok,Total,54297,c2020
+Bukit Merah,Total,59700,c2020
+Bukit Panjang,Total,43580,c2020
+Bukit Timah,Total,24612,c2020
+Choa Chu Kang,Total,58024,c2020
+Clementi,Total,33609,c2020
+Downtown Core,Total,1547,c2020
+Geylang,Total,42060,c2020
+Hougang,Total,75109,c2020
+Jurong East,Total,27213,c2020
+Jurong West,Total,83879,c2020
+Kallang,Total,40832,c2020
+Marine Parade,Total,17069,c2020
+Novena,Total,18281,c2020
+Outram,Total,8053,c2020
+Pasir Ris,Total,44799,c2020
+Punggol,Total,56166,c2020
+Queenstown,Total,37053,c2020
+River Valley,Total,3976,c2020
+Sembawang,Total,33049,c2020
+Sengkang,Total,79376,c2020
+Serangoon,Total,38086,c2020
+Tampines,Total,83681,c2020
+Tanglin,Total,7938,c2020
+Toa Payoh,Total,46880,c2020
+Woodlands,Total,78839,c2020
+Yishun,Total,75403,c2020
+Others,Total,12233,c2020
+Ang Mo Kio,HDBDwellings_Total,50647,c2020
+Bedok,HDBDwellings_Total,64565,c2020
+Bishan,HDBDwellings_Total,20547,c2020
+Bukit Batok,HDBDwellings_Total,43387,c2020
+Bukit Merah,HDBDwellings_Total,53875,c2020
+Bukit Panjang,HDBDwellings_Total,36120,c2020
+Bukit Timah,HDBDwellings_Total,2493,c2020
+Choa Chu Kang,HDBDwellings_Total,50018,c2020
+Clementi,HDBDwellings_Total,25820,c2020
+Downtown Core,HDBDwellings_Total,229,c2020
+Geylang,HDBDwellings_Total,30971,c2020
+Hougang,HDBDwellings_Total,57979,c2020
+Jurong East,HDBDwellings_Total,24649,c2020
+Jurong West,HDBDwellings_Total,77166,c2020
+Kallang,HDBDwellings_Total,32257,c2020
+Marine Parade,HDBDwellings_Total,7993,c2020
+Novena,HDBDwellings_Total,8370,c2020
+Outram,HDBDwellings_Total,7605,c2020
+Pasir Ris,HDBDwellings_Total,30080,c2020
+Punggol,HDBDwellings_Total,49035,c2020
+Queenstown,HDBDwellings_Total,31259,c2020
+River Valley,HDBDwellings_Total,0,c2020
+Sembawang,HDBDwellings_Total,28584,c2020
+Sengkang,HDBDwellings_Total,68180,c2020
+Serangoon,HDBDwellings_Total,22085,c2020
+Tampines,HDBDwellings_Total,72846,c2020
+Tanglin,HDBDwellings_Total,187,c2020
+Toa Payoh,HDBDwellings_Total,39272,c2020
+Woodlands,HDBDwellings_Total,72965,c2020
+Yishun,HDBDwellings_Total,66773,c2020
+Others,HDBDwellings_Total,4131,c2020
+Ang Mo Kio,HDBDwellings_1_and2_RoomFlats1,5002,c2020
+Bedok,HDBDwellings_1_and2_RoomFlats1,5391,c2020
+Bishan,HDBDwellings_1_and2_RoomFlats1,605,c2020
+Bukit Batok,HDBDwellings_1_and2_RoomFlats1,3335,c2020
+Bukit Merah,HDBDwellings_1_and2_RoomFlats1,10995,c2020
+Bukit Panjang,HDBDwellings_1_and2_RoomFlats1,1234,c2020
+Bukit Timah,HDBDwellings_1_and2_RoomFlats1,147,c2020
+Choa Chu Kang,HDBDwellings_1_and2_RoomFlats1,2088,c2020
+Clementi,HDBDwellings_1_and2_RoomFlats1,1117,c2020
+Downtown Core,HDBDwellings_1_and2_RoomFlats1,0,c2020
+Geylang,HDBDwellings_1_and2_RoomFlats1,4174,c2020
+Hougang,HDBDwellings_1_and2_RoomFlats1,3132,c2020
+Jurong East,HDBDwellings_1_and2_RoomFlats1,1090,c2020
+Jurong West,HDBDwellings_1_and2_RoomFlats1,3700,c2020
+Kallang,HDBDwellings_1_and2_RoomFlats1,6907,c2020
+Marine Parade,HDBDwellings_1_and2_RoomFlats1,1387,c2020
+Novena,HDBDwellings_1_and2_RoomFlats1,768,c2020
+Outram,HDBDwellings_1_and2_RoomFlats1,2889,c2020
+Pasir Ris,HDBDwellings_1_and2_RoomFlats1,734,c2020
+Punggol,HDBDwellings_1_and2_RoomFlats1,4364,c2020
+Queenstown,HDBDwellings_1_and2_RoomFlats1,3814,c2020
+River Valley,HDBDwellings_1_and2_RoomFlats1,0,c2020
+Sembawang,HDBDwellings_1_and2_RoomFlats1,3516,c2020
+Sengkang,HDBDwellings_1_and2_RoomFlats1,3950,c2020
+Serangoon,HDBDwellings_1_and2_RoomFlats1,664,c2020
+Tampines,HDBDwellings_1_and2_RoomFlats1,3215,c2020
+Tanglin,HDBDwellings_1_and2_RoomFlats1,0,c2020
+Toa Payoh,HDBDwellings_1_and2_RoomFlats1,4793,c2020
+Woodlands,HDBDwellings_1_and2_RoomFlats1,5299,c2020
+Yishun,HDBDwellings_1_and2_RoomFlats1,4119,c2020
+Others,HDBDwellings_1_and2_RoomFlats1,383,c2020
+Ang Mo Kio,HDBDwellings_3_RoomFlats,24087,c2020
+Bedok,HDBDwellings_3_RoomFlats,22903,c2020
+Bishan,HDBDwellings_3_RoomFlats,2334,c2020
+Bukit Batok,HDBDwellings_3_RoomFlats,11517,c2020
+Bukit Merah,HDBDwellings_3_RoomFlats,15708,c2020
+Bukit Panjang,HDBDwellings_3_RoomFlats,3638,c2020
+Bukit Timah,HDBDwellings_3_RoomFlats,469,c2020
+Choa Chu Kang,HDBDwellings_3_RoomFlats,2487,c2020
+Clementi,HDBDwellings_3_RoomFlats,11461,c2020
+Downtown Core,HDBDwellings_3_RoomFlats,0,c2020
+Geylang,HDBDwellings_3_RoomFlats,11708,c2020
+Hougang,HDBDwellings_3_RoomFlats,10958,c2020
+Jurong East,HDBDwellings_3_RoomFlats,7162,c2020
+Jurong West,HDBDwellings_3_RoomFlats,12815,c2020
+Kallang,HDBDwellings_3_RoomFlats,10940,c2020
+Marine Parade,HDBDwellings_3_RoomFlats,2946,c2020
+Novena,HDBDwellings_3_RoomFlats,3342,c2020
+Outram,HDBDwellings_3_RoomFlats,2356,c2020
+Pasir Ris,HDBDwellings_3_RoomFlats,356,c2020
+Punggol,HDBDwellings_3_RoomFlats,5404,c2020
+Queenstown,HDBDwellings_3_RoomFlats,13661,c2020
+River Valley,HDBDwellings_3_RoomFlats,0,c2020
+Sembawang,HDBDwellings_3_RoomFlats,1507,c2020
+Sengkang,HDBDwellings_3_RoomFlats,4043,c2020
+Serangoon,HDBDwellings_3_RoomFlats,4376,c2020
+Tampines,HDBDwellings_3_RoomFlats,14313,c2020
+Tanglin,HDBDwellings_3_RoomFlats,21,c2020
+Toa Payoh,HDBDwellings_3_RoomFlats,16019,c2020
+Woodlands,HDBDwellings_3_RoomFlats,7367,c2020
+Yishun,HDBDwellings_3_RoomFlats,16531,c2020
+Others,HDBDwellings_3_RoomFlats,1961,c2020
+Ang Mo Kio,HDBDwellings_4_RoomFlats,14894,c2020
+Bedok,HDBDwellings_4_RoomFlats,22045,c2020
+Bishan,HDBDwellings_4_RoomFlats,9882,c2020
+Bukit Batok,HDBDwellings_4_RoomFlats,18425,c2020
+Bukit Merah,HDBDwellings_4_RoomFlats,17382,c2020
+Bukit Panjang,HDBDwellings_4_RoomFlats,17144,c2020
+Bukit Timah,HDBDwellings_4_RoomFlats,850,c2020
+Choa Chu Kang,HDBDwellings_4_RoomFlats,24202,c2020
+Clementi,HDBDwellings_4_RoomFlats,9298,c2020
+Downtown Core,HDBDwellings_4_RoomFlats,229,c2020
+Geylang,HDBDwellings_4_RoomFlats,10424,c2020
+Hougang,HDBDwellings_4_RoomFlats,27963,c2020
+Jurong East,HDBDwellings_4_RoomFlats,8455,c2020
+Jurong West,HDBDwellings_4_RoomFlats,31404,c2020
+Kallang,HDBDwellings_4_RoomFlats,9674,c2020
+Marine Parade,HDBDwellings_4_RoomFlats,1826,c2020
+Novena,HDBDwellings_4_RoomFlats,2822,c2020
+Outram,HDBDwellings_4_RoomFlats,1735,c2020
+Pasir Ris,HDBDwellings_4_RoomFlats,11809,c2020
+Punggol,HDBDwellings_4_RoomFlats,22277,c2020
+Queenstown,HDBDwellings_4_RoomFlats,9424,c2020
+River Valley,HDBDwellings_4_RoomFlats,0,c2020
+Sembawang,HDBDwellings_4_RoomFlats,11908,c2020
+Sengkang,HDBDwellings_4_RoomFlats,31507,c2020
+Serangoon,HDBDwellings_4_RoomFlats,10514,c2020
+Tampines,HDBDwellings_4_RoomFlats,31182,c2020
+Tanglin,HDBDwellings_4_RoomFlats,79,c2020
+Toa Payoh,HDBDwellings_4_RoomFlats,11368,c2020
+Woodlands,HDBDwellings_4_RoomFlats,31978,c2020
+Yishun,HDBDwellings_4_RoomFlats,32083,c2020
+Others,HDBDwellings_4_RoomFlats,1492,c2020
+Ang Mo Kio,HDBDwellings_5_RoomandExecutiveFlats,6664,c2020
+Bedok,HDBDwellings_5_RoomandExecutiveFlats,14226,c2020
+Bishan,HDBDwellings_5_RoomandExecutiveFlats,7727,c2020
+Bukit Batok,HDBDwellings_5_RoomandExecutiveFlats,10109,c2020
+Bukit Merah,HDBDwellings_5_RoomandExecutiveFlats,9790,c2020
+Bukit Panjang,HDBDwellings_5_RoomandExecutiveFlats,14104,c2020
+Bukit Timah,HDBDwellings_5_RoomandExecutiveFlats,1027,c2020
+Choa Chu Kang,HDBDwellings_5_RoomandExecutiveFlats,21241,c2020
+Clementi,HDBDwellings_5_RoomandExecutiveFlats,3943,c2020
+Downtown Core,HDBDwellings_5_RoomandExecutiveFlats,0,c2020
+Geylang,HDBDwellings_5_RoomandExecutiveFlats,4665,c2020
+Hougang,HDBDwellings_5_RoomandExecutiveFlats,15926,c2020
+Jurong East,HDBDwellings_5_RoomandExecutiveFlats,7942,c2020
+Jurong West,HDBDwellings_5_RoomandExecutiveFlats,29247,c2020
+Kallang,HDBDwellings_5_RoomandExecutiveFlats,4736,c2020
+Marine Parade,HDBDwellings_5_RoomandExecutiveFlats,1833,c2020
+Novena,HDBDwellings_5_RoomandExecutiveFlats,1438,c2020
+Outram,HDBDwellings_5_RoomandExecutiveFlats,625,c2020
+Pasir Ris,HDBDwellings_5_RoomandExecutiveFlats,17180,c2020
+Punggol,HDBDwellings_5_RoomandExecutiveFlats,16990,c2020
+Queenstown,HDBDwellings_5_RoomandExecutiveFlats,4360,c2020
+River Valley,HDBDwellings_5_RoomandExecutiveFlats,0,c2020
+Sembawang,HDBDwellings_5_RoomandExecutiveFlats,11653,c2020
+Sengkang,HDBDwellings_5_RoomandExecutiveFlats,28680,c2020
+Serangoon,HDBDwellings_5_RoomandExecutiveFlats,6531,c2020
+Tampines,HDBDwellings_5_RoomandExecutiveFlats,24136,c2020
+Tanglin,HDBDwellings_5_RoomandExecutiveFlats,86,c2020
+Toa Payoh,HDBDwellings_5_RoomandExecutiveFlats,7092,c2020
+Woodlands,HDBDwellings_5_RoomandExecutiveFlats,28321,c2020
+Yishun,HDBDwellings_5_RoomandExecutiveFlats,14040,c2020
+Others,HDBDwellings_5_RoomandExecutiveFlats,295,c2020
+Ang Mo Kio,CondominiumsandOtherApartments,4815,c2020
+Bedok,CondominiumsandOtherApartments,20922,c2020
+Bishan,CondominiumsandOtherApartments,5786,c2020
+Bukit Batok,CondominiumsandOtherApartments,9338,c2020
+Bukit Merah,CondominiumsandOtherApartments,5429,c2020
+Bukit Panjang,CondominiumsandOtherApartments,6643,c2020
+Bukit Timah,CondominiumsandOtherApartments,12827,c2020
+Choa Chu Kang,CondominiumsandOtherApartments,7395,c2020
+Clementi,CondominiumsandOtherApartments,5988,c2020
+Downtown Core,CondominiumsandOtherApartments,1282,c2020
+Geylang,CondominiumsandOtherApartments,8880,c2020
+Hougang,CondominiumsandOtherApartments,10899,c2020
+Jurong East,CondominiumsandOtherApartments,2477,c2020
+Jurong West,CondominiumsandOtherApartments,5632,c2020
+Kallang,CondominiumsandOtherApartments,7709,c2020
+Marine Parade,CondominiumsandOtherApartments,6334,c2020
+Novena,CondominiumsandOtherApartments,7641,c2020
+Outram,CondominiumsandOtherApartments,420,c2020
+Pasir Ris,CondominiumsandOtherApartments,12814,c2020
+Punggol,CondominiumsandOtherApartments,7061,c2020
+Queenstown,CondominiumsandOtherApartments,4676,c2020
+River Valley,CondominiumsandOtherApartments,3721,c2020
+Sembawang,CondominiumsandOtherApartments,3509,c2020
+Sengkang,CondominiumsandOtherApartments,10823,c2020
+Serangoon,CondominiumsandOtherApartments,6178,c2020
+Tampines,CondominiumsandOtherApartments,9543,c2020
+Tanglin,CondominiumsandOtherApartments,6493,c2020
+Toa Payoh,CondominiumsandOtherApartments,5440,c2020
+Woodlands,CondominiumsandOtherApartments,5592,c2020
+Yishun,CondominiumsandOtherApartments,6902,c2020
+Others,CondominiumsandOtherApartments,6933,c2020
+Ang Mo Kio,LandedProperties,4433,c2020
+Bedok,LandedProperties,11545,c2020
+Bishan,LandedProperties,3040,c2020
+Bukit Batok,LandedProperties,1466,c2020
+Bukit Merah,LandedProperties,190,c2020
+Bukit Panjang,LandedProperties,817,c2020
+Bukit Timah,LandedProperties,9163,c2020
+Choa Chu Kang,LandedProperties,606,c2020
+Clementi,LandedProperties,1614,c2020
+Downtown Core,LandedProperties,0,c2020
+Geylang,LandedProperties,1864,c2020
+Hougang,LandedProperties,6073,c2020
+Jurong East,LandedProperties,0,c2020
+Jurong West,LandedProperties,1019,c2020
+Kallang,LandedProperties,509,c2020
+Marine Parade,LandedProperties,2603,c2020
+Novena,LandedProperties,2193,c2020
+Outram,LandedProperties,0,c2020
+Pasir Ris,LandedProperties,1905,c2020
+Punggol,LandedProperties,69,c2020
+Queenstown,LandedProperties,1032,c2020
+River Valley,LandedProperties,252,c2020
+Sembawang,LandedProperties,943,c2020
+Sengkang,LandedProperties,372,c2020
+Serangoon,LandedProperties,9745,c2020
+Tampines,LandedProperties,1211,c2020
+Tanglin,LandedProperties,1234,c2020
+Toa Payoh,LandedProperties,1771,c2020
+Woodlands,LandedProperties,214,c2020
+Yishun,LandedProperties,1496,c2020
+Others,LandedProperties,1045,c2020
+Ang Mo Kio,Others,325,c2020
+Bedok,Others,519,c2020
+Bishan,Others,72,c2020
+Bukit Batok,Others,106,c2020
+Bukit Merah,Others,207,c2020
+Bukit Panjang,Others,0,c2020
+Bukit Timah,Others,129,c2020
+Choa Chu Kang,Others,5,c2020
+Clementi,Others,186,c2020
+Downtown Core,Others,36,c2020
+Geylang,Others,344,c2020
+Hougang,Others,158,c2020
+Jurong East,Others,86,c2020
+Jurong West,Others,61,c2020
+Kallang,Others,357,c2020
+Marine Parade,Others,139,c2020
+Novena,Others,76,c2020
+Outram,Others,27,c2020
+Pasir Ris,Others,0,c2020
+Punggol,Others,0,c2020
+Queenstown,Others,86,c2020
+River Valley,Others,3,c2020
+Sembawang,Others,13,c2020
+Sengkang,Others,0,c2020
+Serangoon,Others,78,c2020
+Tampines,Others,81,c2020
+Tanglin,Others,25,c2020
+Toa Payoh,Others,397,c2020
+Woodlands,Others,68,c2020
+Yishun,Others,232,c2020
+Others,Others,124,c2020
