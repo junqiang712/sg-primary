@@ -1,6 +1,6 @@
 # 数据质量报告（自动生成：python src/qa.py）
 
-共 66 项：OK 59，WARN 7，FAIL 0
+共 69 项：OK 62，WARN 7，FAIL 0
 
 WARN = 已知的数据特点或来源缺陷，已在代码里标记或处理；FAIL = 必须修。
 
@@ -70,5 +70,8 @@ WARN = 已知的数据特点或来源缺陷，已在代码里标记或处理；F
 | OK | `train_school_year` | y_2C_band 只在 2019 年起有具体档位 | 2019 年前来源不公布档位 |
 | OK | `train_school_year` | label_ok / pr_cap_2C 列存在 |  |
 | OK | `train_school_year` | 规划区私宅住户占比在 0–1 | 0.00–0.91 |
+| OK | `school_composition` | 6 组占比之和 = 1 | 最大偏差 0.0002 |
+| OK | `school_composition` | 预测年每所在招学校都有 2C 结构 | 179 所 |
+| OK | `composition_validation` | 2C 档位命中率（2022–2026，按时间往前）胜过照搬去年 | 总体+学校偏移 83.9%；总体模型 80.4%；全国平均占比 75.5%；照搬去年档位 70.8% |
 | OK | `kp_articles` | 标题都解析到了 | 160 / 160 |
 | OK | `moe_official_phase` | 不再有全空列 |  |

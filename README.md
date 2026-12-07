@@ -86,6 +86,8 @@ python run_all.py --only moe      # 只跑某一步
 | `global_stats_check.csv` | 多来源交叉核对，以及各阶段"无需抽签的学校比例"复算 |
 | `sim_validation_flow.csv` / `sim_validation_bands.csv` | 模拟器复现检验：各阶段学位、是否抽签、抽签档位和中签率；后者还反推了抽签组前 / 中 / 后的人数，是训练"距离档人数结构"的标签 |
 | `sim_what_if_2027.csv` | 2026 年真实报名人数套用 2027 年规则的情景 |
+| `school_composition.csv` | 每校每年每阶段报名者的 6 组占比（公民 / 永久居民 × 1km 内 / 1–2km / 2km 外），2019–2027 |
+| `composition_validation.csv` | 上面模型的逐行检验（按时间往前预测抽签档位） |
 
 ## 已知限制
 
@@ -113,5 +115,6 @@ src/onemap.py             地址 → 坐标 → 到各校边界的距离与距�
 src/fetch_housing_detail.py  私宅地块 / 在建组屋 / 组屋出租
 src/fetch_onemap_names.py    OneMap 补公寓楼盘名（可选，需 token）
 src/simulator.py          小一报名规则模拟器（含 2027 双轨制）与历史复现检验
-src/qa.py                 数据质量检查（66 项）
+src/composition.py        第 1 步：各校报名者的身份 × 距离档结构
+src/qa.py                 数据质量检查
 ```

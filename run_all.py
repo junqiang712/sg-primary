@@ -32,6 +32,7 @@ STEPS = [
     ("features2", "build_features", "带楼盘名重新生成住宅清单"),
     ("validate", "validate", "多来源交叉核对"),
     ("simulator", "simulator", "规则模拟器：历史复现检验 + 2027 规则情景"),
+    ("composition", "composition", "第 1 步：各校报名者的身份 × 距离档结构"),
     ("qa", "qa", "数据质量检查 → data/processed/QA_REPORT.md"),
 ]
 
@@ -52,7 +53,7 @@ def main():
             if key == "p1_history":
                 sys.argv = [mod] + (["--refresh"] if a.refresh else [])
                 m.main()
-            elif key in ("features", "features2", "validate", "onemap_names", "simulator", "qa"):
+            elif key in ("features", "features2", "validate", "onemap_names", "simulator", "composition", "qa"):
                 m.main()
             else:
                 m.main(a.refresh)

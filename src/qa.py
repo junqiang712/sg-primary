@@ -215,6 +215,19 @@ def qa_train():
           f"{pas.min():.2f}–{pas.max():.2f}")
 
 
+def qa_composition():
+    c = rd("school_composition.csv")
+    sh = c[[f"share_{g}" for g in ["SC<1", "SC1-2", "SC>2", "PR<1", "PR1-2", "PR>2"]]].sum(axis=1)
+    check("school_composition", "6 组占比之和 = 1", (sh - 1).abs().max() < 0.01, f"最大偏差 {(sh - 1).abs().max():.4f}")
+    n = c[(c["year"] == c["year"].max()) & (c["phase"] == "2C")]
+    check("school_composition", "预测年每所在招学校都有 2C 结构", len(n) >= 175, f"{len(n)} 所")
+    v = rd("composition_validation.csv")
+    e = v[(v["phase"] == "2C") & (v["test_year"] >= 2022)].groupby("model")["ok"].mean()
+    check("composition_validation", "2C 档位命中率（2022–2026，按时间往前）胜过照搬去年",
+          e.get("总体+学校偏移", 0) > e.get("照搬去年档位", 1),
+          "；".join(f"{k} {x:.1%}" for k, x in e.sort_values(ascending=False).items()))
+
+
 def qa_text():
     k = rd("kp_articles.csv")
     check("kp_articles", "标题都解析到了", k["title"].notna().all(), f"{k['title'].notna().sum()} / {len(k)}")
@@ -222,7 +235,7 @@ def qa_text():
 
 
 def main():
-    for f in (qa_labels, qa_schools, qa_housing, qa_train, qa_text):
+    for f in (qa_labels, qa_schools, qa_housing, qa_train, qa_composition, qa_text):
         try:
             f()
         except Exception as e:  # noqa: BLE001
